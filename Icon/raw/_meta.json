@@ -1,0 +1,7272 @@
+{
+ "4350_74415": {
+  "cat": "00_arrow",
+  "set": "rotate_left_90",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4350_74415_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4350_74407": {
+  "cat": "00_arrow",
+  "set": "rotate_left_90",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4350_74407_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4350_74340": {
+  "cat": "00_arrow",
+  "set": "rotate_right_90",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4350_74340_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4350_74338": {
+  "cat": "00_arrow",
+  "set": "rotate_right_90",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4350_74338_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3668": {
+  "cat": "00_arrow",
+  "set": "south-east",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3668_0.svg",
+    "box": [
+     4.25,
+     4.25,
+     11.5,
+     11.5
+    ]
+   }
+  ]
+ },
+ "2853_3661": {
+  "cat": "00_arrow",
+  "set": "south-east",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3661_0.svg",
+    "box": [
+     4.25,
+     4.25,
+     11.5,
+     11.5
+    ]
+   }
+  ]
+ },
+ "2853_3636": {
+  "cat": "00_arrow",
+  "set": "upward",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3636_0.svg",
+    "box": [
+     4.25,
+     3.25,
+     11.5,
+     13.5
+    ]
+   }
+  ]
+ },
+ "2853_3628": {
+  "cat": "00_arrow",
+  "set": "upward",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3628_0.svg",
+    "box": [
+     4.25,
+     3.25,
+     11.5,
+     13.5
+    ]
+   }
+  ]
+ },
+ "2853_3606": {
+  "cat": "00_arrow",
+  "set": "south-west",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3606_0.svg",
+    "box": [
+     4.25,
+     4.25,
+     11.5,
+     11.5
+    ]
+   }
+  ]
+ },
+ "2853_3599": {
+  "cat": "00_arrow",
+  "set": "south-west",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3599_0.svg",
+    "box": [
+     4.25,
+     4.25,
+     11.5,
+     11.5
+    ]
+   }
+  ]
+ },
+ "2853_3568": {
+  "cat": "00_arrow",
+  "set": "redo",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3568_0.svg",
+    "box": [
+     3.25,
+     3.244,
+     13.5,
+     13.5
+    ]
+   }
+  ]
+ },
+ "2853_3558": {
+  "cat": "00_arrow",
+  "set": "redo",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3558_0.svg",
+    "box": [
+     3.25,
+     3.244,
+     13.5,
+     13.5
+    ]
+   }
+  ]
+ },
+ "2853_3527": {
+  "cat": "00_arrow",
+  "set": "collapse",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3527_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3517": {
+  "cat": "00_arrow",
+  "set": "collapse",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3517_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3486": {
+  "cat": "00_arrow",
+  "set": "undo",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3486_0.svg",
+    "box": [
+     3.25,
+     3.244,
+     13.5,
+     13.5
+    ]
+   }
+  ]
+ },
+ "2853_3476": {
+  "cat": "00_arrow",
+  "set": "undo",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3476_0.svg",
+    "box": [
+     3.25,
+     3.244,
+     13.5,
+     13.5
+    ]
+   }
+  ]
+ },
+ "2853_3451": {
+  "cat": "00_arrow",
+  "set": "arrow-right",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3451_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3443": {
+  "cat": "00_arrow",
+  "set": "arrow-right",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3443_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3418": {
+  "cat": "00_arrow",
+  "set": "arrow-left",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3418_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3410": {
+  "cat": "00_arrow",
+  "set": "arrow-left",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3410_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3385": {
+  "cat": "00_arrow",
+  "set": "downward",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3385_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3377": {
+  "cat": "00_arrow",
+  "set": "downward",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3377_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3346": {
+  "cat": "00_arrow",
+  "set": "expand",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3346_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3336": {
+  "cat": "00_arrow",
+  "set": "expand",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3336_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3295": {
+  "cat": "00_arrow",
+  "set": "swap-horiz",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3295_0.svg",
+    "box": [
+     3.25,
+     3.25,
+     13.5,
+     13.5
+    ]
+   }
+  ]
+ },
+ "2853_3305": {
+  "cat": "00_arrow",
+  "set": "swap-horiz",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3305_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3264": {
+  "cat": "00_arrow",
+  "set": "swap-vert",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3264_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3254": {
+  "cat": "00_arrow",
+  "set": "swap-vert",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3254_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4286_72854": {
+  "cat": "00_arrow",
+  "set": "overflow_indicator",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "4286_72854_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4286_72847": {
+  "cat": "00_arrow",
+  "set": "overflow_indicator",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "4286_72847_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3203": {
+  "cat": "00_arrow",
+  "set": "caret-right",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3203_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3196": {
+  "cat": "00_arrow",
+  "set": "caret-right",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3196_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3232": {
+  "cat": "00_arrow",
+  "set": "caret-left",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3232_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3225": {
+  "cat": "00_arrow",
+  "set": "caret-left",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3225_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3174": {
+  "cat": "00_arrow",
+  "set": "caret-down",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3174_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3167": {
+  "cat": "00_arrow",
+  "set": "caret-down",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3167_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3145": {
+  "cat": "00_arrow",
+  "set": "caret-up",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3145_0.svg",
+    "box": [
+     6.706,
+     8.208,
+     6.588,
+     3.792
+    ]
+   }
+  ]
+ },
+ "2853_3138": {
+  "cat": "00_arrow",
+  "set": "caret-up",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3138_0.svg",
+    "box": [
+     6.706,
+     8.208,
+     6.588,
+     3.792
+    ]
+   }
+  ]
+ },
+ "2853_3113": {
+  "cat": "00_arrow",
+  "set": "double-left",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3113_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3105": {
+  "cat": "00_arrow",
+  "set": "double-left",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3105_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3077": {
+  "cat": "00_arrow",
+  "set": "double-right",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3077_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3068": {
+  "cat": "00_arrow",
+  "set": "double-right",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3068_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3040": {
+  "cat": "00_arrow",
+  "set": "double-down",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3040_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3031": {
+  "cat": "00_arrow",
+  "set": "double-down",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3031_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3009": {
+  "cat": "00_arrow",
+  "set": "double-up",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_3009_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3002": {
+  "cat": "00_arrow",
+  "set": "double-up",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3002_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3828_52505": {
+  "cat": "00_arrow",
+  "set": "left",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3828_52505_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3828_52498": {
+  "cat": "00_arrow",
+  "set": "left",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "3828_52498_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3828_52490": {
+  "cat": "00_arrow",
+  "set": "right",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3828_52490_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3828_52483": {
+  "cat": "00_arrow",
+  "set": "right",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "3828_52483_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3828_52475": {
+  "cat": "00_arrow",
+  "set": "down",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3828_52475_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3828_52468": {
+  "cat": "00_arrow",
+  "set": "down",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "3828_52468_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3828_52461": {
+  "cat": "00_arrow",
+  "set": "up",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "3828_52461_0.svg",
+    "box": [
+     2.0,
+     2.0,
+     16.0,
+     16.0
+    ]
+   }
+  ]
+ },
+ "3828_52455": {
+  "cat": "00_arrow",
+  "set": "up",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "3828_52455_0.svg",
+    "box": [
+     2.0,
+     2.0,
+     16.0,
+     16.0
+    ]
+   }
+  ]
+ },
+ "2853_2980": {
+  "cat": "00_arrow",
+  "set": "left",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2980_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2973": {
+  "cat": "00_arrow",
+  "set": "left",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2973_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2951": {
+  "cat": "00_arrow",
+  "set": "right",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2951_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2944": {
+  "cat": "00_arrow",
+  "set": "right",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2944_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2922": {
+  "cat": "00_arrow",
+  "set": "down",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2922_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2915": {
+  "cat": "00_arrow",
+  "set": "down",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2915_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2896": {
+  "cat": "00_arrow",
+  "set": "up",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "2853_2896_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2890": {
+  "cat": "00_arrow",
+  "set": "up",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "2853_2890_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2509": {
+  "cat": "00_edit",
+  "set": "color-fill",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2509_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2500": {
+  "cat": "00_edit",
+  "set": "color-fill",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2500_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2478": {
+  "cat": "00_edit",
+  "set": "fontcolor",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2478_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2471": {
+  "cat": "00_edit",
+  "set": "fontcolor",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2471_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2443": {
+  "cat": "00_edit",
+  "set": "strikethrough",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2443_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2434": {
+  "cat": "00_edit",
+  "set": "strikethrough",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2434_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2412": {
+  "cat": "00_edit",
+  "set": "fontfamily",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2412_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2405": {
+  "cat": "00_edit",
+  "set": "fontfamily",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2405_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2372": {
+  "cat": "00_edit",
+  "set": "fontsize-down",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2372_0.svg",
+    "box": [
+     3.0,
+     4.166,
+     14.084,
+     11.668
+    ]
+   }
+  ]
+ },
+ "2853_2380": {
+  "cat": "00_edit",
+  "set": "fontsize-down",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2380_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2336": {
+  "cat": "00_edit",
+  "set": "fontsize-up",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2336_0.svg",
+    "box": [
+     3.0,
+     3.416,
+     14.084,
+     12.418
+    ]
+   }
+  ]
+ },
+ "2853_2344": {
+  "cat": "00_edit",
+  "set": "fontsize-up",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2344_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2314": {
+  "cat": "00_edit",
+  "set": "underline",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2314_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2308": {
+  "cat": "00_edit",
+  "set": "underline",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2308_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3487_11702": {
+  "cat": "00_edit",
+  "set": "hand",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3487_11702_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3487_11694": {
+  "cat": "00_edit",
+  "set": "hand",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "3487_11694_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2229": {
+  "cat": "00_edit",
+  "set": "hand-draw",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2229_0.svg",
+    "box": [
+     5.12,
+     2.19,
+     10.044,
+     15.33
+    ]
+   }
+  ]
+ },
+ "2853_2221": {
+  "cat": "00_edit",
+  "set": "hand-draw",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2221_0.svg",
+    "box": [
+     5.12,
+     2.19,
+     10.044,
+     15.33
+    ]
+   }
+  ]
+ },
+ "2853_2187": {
+  "cat": "00_edit",
+  "set": "lasso",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2187_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2176": {
+  "cat": "00_edit",
+  "set": "lasso",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2176_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2154": {
+  "cat": "00_edit",
+  "set": "italic",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2154_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2147": {
+  "cat": "00_edit",
+  "set": "italic",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2147_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2125": {
+  "cat": "00_edit",
+  "set": "bold",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2125_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2118": {
+  "cat": "00_edit",
+  "set": "bold",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2118_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2036": {
+  "cat": "00_edit",
+  "set": "select-all",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_2036_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_2046": {
+  "cat": "00_edit",
+  "set": "select-all",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2046_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_2005": {
+  "cat": "00_edit",
+  "set": "paragraph-justify",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_2005_0.svg",
+    "box": [
+     3.0,
+     3.778,
+     14.0,
+     12.444
+    ]
+   }
+  ]
+ },
+ "2853_1995": {
+  "cat": "00_edit",
+  "set": "paragraph-justify",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1995_0.svg",
+    "box": [
+     3.0,
+     3.778,
+     14.0,
+     12.444
+    ]
+   }
+  ]
+ },
+ "2853_1903": {
+  "cat": "00_edit",
+  "set": "paragraph-left",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_1903_0.svg",
+    "box": [
+     3.0,
+     3.778,
+     12.444,
+     12.444
+    ]
+   }
+  ]
+ },
+ "2853_1893": {
+  "cat": "00_edit",
+  "set": "paragraph-left",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1893_0.svg",
+    "box": [
+     3.0,
+     3.778,
+     12.444,
+     12.444
+    ]
+   }
+  ]
+ },
+ "2853_1862": {
+  "cat": "00_edit",
+  "set": "paragraph-center",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_1862_0.svg",
+    "box": [
+     3.778,
+     3.778,
+     12.444,
+     12.444
+    ]
+   }
+  ]
+ },
+ "2853_1852": {
+  "cat": "00_edit",
+  "set": "paragraph-center",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1852_0.svg",
+    "box": [
+     3.778,
+     3.778,
+     12.444,
+     12.444
+    ]
+   }
+  ]
+ },
+ "2853_1821": {
+  "cat": "00_edit",
+  "set": "paragraph-right",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_1821_0.svg",
+    "box": [
+     4.556,
+     3.778,
+     12.444,
+     12.444
+    ]
+   }
+  ]
+ },
+ "2853_1811": {
+  "cat": "00_edit",
+  "set": "paragraph-right",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1811_0.svg",
+    "box": [
+     4.556,
+     3.778,
+     12.444,
+     12.444
+    ]
+   }
+  ]
+ },
+ "2853_1702": {
+  "cat": "00_edit",
+  "set": "eraser-magic",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_1702_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_1689": {
+  "cat": "00_edit",
+  "set": "eraser-magic",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1689_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_1557": {
+  "cat": "00_edit",
+  "set": "eraser",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_1557_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_1549": {
+  "cat": "00_edit",
+  "set": "eraser",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1549_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3489_12808": {
+  "cat": "00_edit",
+  "set": "pen",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3489_12808_0.svg",
+    "box": [
+     5.0,
+     2.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_1447": {
+  "cat": "00_edit",
+  "set": "pen",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1447_0.svg",
+    "box": [
+     5.0,
+     2.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3489_12779": {
+  "cat": "00_edit",
+  "set": "pencil-thin",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3489_12779_0.svg",
+    "box": [
+     5.0,
+     2.5,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_1349": {
+  "cat": "00_edit",
+  "set": "pencil-thin",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1349_0.svg",
+    "box": [
+     5.0,
+     2.5,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3489_12749": {
+  "cat": "00_edit",
+  "set": "pencil",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3489_12749_0.svg",
+    "box": [
+     5.0,
+     2.5,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_1229": {
+  "cat": "00_edit",
+  "set": "pencil",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1229_0.svg",
+    "box": [
+     5.0,
+     2.5,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3489_12610": {
+  "cat": "00_edit",
+  "set": "highlighter",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3489_12610_0.svg",
+    "box": [
+     5.0,
+     1.97,
+     10.0,
+     16.03
+    ]
+   }
+  ]
+ },
+ "2853_1135": {
+  "cat": "00_edit",
+  "set": "highlighter",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1135_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_1050": {
+  "cat": "00_edit",
+  "set": "pen",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1050_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_1061": {
+  "cat": "00_edit",
+  "set": "pen",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_1061_0.svg",
+    "box": [
+     3.0,
+     2.992,
+     14.0,
+     13.964
+    ]
+   }
+  ]
+ },
+ "2853_1001": {
+  "cat": "00_edit",
+  "set": "pencil-thin",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_1001_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_992": {
+  "cat": "00_edit",
+  "set": "pencil-thin",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_992_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_936": {
+  "cat": "00_edit",
+  "set": "pencil",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_936_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_926": {
+  "cat": "00_edit",
+  "set": "pencil",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_926_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_873": {
+  "cat": "00_edit",
+  "set": "highlighter",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_873_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_864": {
+  "cat": "00_edit",
+  "set": "highlighter",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_864_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3492_9646": {
+  "cat": "00_edit",
+  "set": "Edit/color-black",
+  "variant": "",
+  "layers": [
+   {
+    "file": "3492_9646_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3492_9629": {
+  "cat": "00_edit",
+  "set": "Edit/colorpalette",
+  "variant": "",
+  "layers": [
+   {
+    "file": "3492_9629_0.svg",
+    "box": [
+     2.5,
+     2.5,
+     15.0,
+     15.0
+    ]
+   }
+  ]
+ },
+ "6142_2980": {
+  "cat": "00_general",
+  "set": "tooth",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "6142_2980_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6142_2973": {
+  "cat": "00_general",
+  "set": "tooth",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "6142_2973_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6142_2935": {
+  "cat": "00_general",
+  "set": "layout",
+  "variant": "Property 1=fill",
+  "layers": [
+   {
+    "file": "6142_2935_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "6142_2953": {
+  "cat": "00_general",
+  "set": "layout",
+  "variant": "Property 1=stroke",
+  "layers": [
+   {
+    "file": "6142_2953_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "6142_2911": {
+  "cat": "00_general",
+  "set": "layout_auto",
+  "variant": "Property 1=stroke",
+  "layers": [
+   {
+    "file": "6142_2911_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.91,
+     15.046
+    ]
+   }
+  ]
+ },
+ "6142_2896": {
+  "cat": "00_general",
+  "set": "layout_auto",
+  "variant": "Property 1=fill",
+  "layers": [
+   {
+    "file": "6142_2896_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.91,
+     15.046
+    ]
+   }
+  ]
+ },
+ "6142_2885": {
+  "cat": "00_general",
+  "set": "layout_2+1_v",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "6142_2885_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6142_2875": {
+  "cat": "00_general",
+  "set": "layout_2+1_v",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "6142_2875_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6142_2864": {
+  "cat": "00_general",
+  "set": "layout_1+2_v",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "6142_2864_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6142_2854": {
+  "cat": "00_general",
+  "set": "layout_1+2_v",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "6142_2854_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6142_2841": {
+  "cat": "00_general",
+  "set": "layout_2+1_h",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "6142_2841_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6142_2831": {
+  "cat": "00_general",
+  "set": "layout_2+1_h",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "6142_2831_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6142_2818": {
+  "cat": "00_general",
+  "set": "layout_1+2_h",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "6142_2818_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6142_2808": {
+  "cat": "00_general",
+  "set": "layout_1+2_h",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "6142_2808_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6142_2796": {
+  "cat": "00_general",
+  "set": "layout_1+1_h",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "6142_2796_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6142_2787": {
+  "cat": "00_general",
+  "set": "layout_1+1_h",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "6142_2787_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6130_16819": {
+  "cat": "00_general",
+  "set": "check_tooth",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "6130_16819_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6130_16804": {
+  "cat": "00_general",
+  "set": "check_tooth",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "6130_16804_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4487_78158": {
+  "cat": "00_general",
+  "set": "axial_clipping",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4487_78158_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4487_78156": {
+  "cat": "00_general",
+  "set": "axial_clipping",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4487_78156_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4487_78069": {
+  "cat": "00_general",
+  "set": "coronal_clipping",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4487_78069_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4487_78067": {
+  "cat": "00_general",
+  "set": "coronal_clipping",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4487_78067_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4487_77985": {
+  "cat": "00_general",
+  "set": "sagittal_clipping",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4487_77985_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4487_77983": {
+  "cat": "00_general",
+  "set": "sagittal_clipping",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4487_77983_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4487_77665": {
+  "cat": "00_general",
+  "set": "translucent",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4487_77665_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "4487_77663": {
+  "cat": "00_general",
+  "set": "translucent",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4487_77663_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "4487_77563": {
+  "cat": "00_general",
+  "set": "opaque",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4487_77563_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "4487_77561": {
+  "cat": "00_general",
+  "set": "opaque",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4487_77561_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "4448_11666": {
+  "cat": "00_general",
+  "set": "pause",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4448_11666_0.svg",
+    "box": [
+     6.0,
+     3.0,
+     8.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "4448_11664": {
+  "cat": "00_general",
+  "set": "pause",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4448_11664_0.svg",
+    "box": [
+     6.0,
+     3.0,
+     8.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "4398_75568": {
+  "cat": "00_general",
+  "set": "prev",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4398_75568_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4398_75561": {
+  "cat": "00_general",
+  "set": "prev",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4398_75561_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4448_11544": {
+  "cat": "00_general",
+  "set": "gotostart",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4448_11544_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "4448_11551": {
+  "cat": "00_general",
+  "set": "gotostart",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4448_11551_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4398_75608": {
+  "cat": "00_general",
+  "set": "gotoend",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4398_75608_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "4398_75870": {
+  "cat": "00_general",
+  "set": "gotoend",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4398_75870_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4398_75529": {
+  "cat": "00_general",
+  "set": "next",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4398_75529_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4398_75188": {
+  "cat": "00_general",
+  "set": "next",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4398_75188_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4000_65978": {
+  "cat": "00_general",
+  "set": "plane",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4000_65978_0.svg",
+    "box": [
+     0.0,
+     1.428,
+     20.0,
+     17.144
+    ]
+   }
+  ]
+ },
+ "4000_65977": {
+  "cat": "00_general",
+  "set": "plane",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4000_65977_0.svg",
+    "box": [
+     0.0,
+     1.428,
+     20.0,
+     17.144
+    ]
+   }
+  ]
+ },
+ "4010_66910": {
+  "cat": "00_general",
+  "set": "empty_state",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4010_66910_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4010_66902": {
+  "cat": "00_general",
+  "set": "empty_state",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4010_66902_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3647_51732": {
+  "cat": "00_general",
+  "set": "heart",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "3647_51732_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3647_51716": {
+  "cat": "00_general",
+  "set": "heart",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "3647_51716_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3062_42995": {
+  "cat": "00_general",
+  "set": "slice_interval",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "3062_42995_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3062_43003": {
+  "cat": "00_general",
+  "set": "slice_interval",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "3062_43003_0.svg",
+    "box": [
+     6.58,
+     3.158,
+     6.352,
+     13.684
+    ]
+   },
+   {
+    "file": "3062_43003_1.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.002
+    ]
+   }
+  ]
+ },
+ "3961_64970": {
+  "cat": "00_general",
+  "set": "textarea_resize",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "3961_64970_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3961_64966": {
+  "cat": "00_general",
+  "set": "textarea_resize",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "3961_64966_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3062_43114": {
+  "cat": "00_general",
+  "set": "thickness",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "3062_43114_0.svg",
+    "box": [
+     7.556,
+     3.158,
+     4.4,
+     13.686
+    ]
+   },
+   {
+    "file": "3062_43114_1.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.002
+    ]
+   }
+  ]
+ },
+ "3062_43100": {
+  "cat": "00_general",
+  "set": "thickness",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "3062_43100_0.svg",
+    "box": [
+     7.556,
+     3.158,
+     4.4,
+     13.686
+    ]
+   },
+   {
+    "file": "3062_43100_1.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.002
+    ]
+   }
+  ]
+ },
+ "3906_65086": {
+  "cat": "00_general",
+  "set": "new_patient",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "3906_65086_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3906_65082": {
+  "cat": "00_general",
+  "set": "new_patient",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "3906_65082_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3062_42909": {
+  "cat": "00_general",
+  "set": "invert",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "3062_42909_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3062_42897": {
+  "cat": "00_general",
+  "set": "invert",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "3062_42897_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4066_10453": {
+  "cat": "00_general",
+  "set": "window_level",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4066_10453_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4066_10437": {
+  "cat": "00_general",
+  "set": "window_level",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4066_10437_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3062_42844": {
+  "cat": "00_general",
+  "set": "brightness",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "3062_42844_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3062_42842": {
+  "cat": "00_general",
+  "set": "brightness",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "3062_42842_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_22352": {
+  "cat": "00_general",
+  "set": "logout",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22352_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_15794": {
+  "cat": "00_general",
+  "set": "logout",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_15794_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_22113": {
+  "cat": "00_general",
+  "set": "vert_bottom",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22113_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_12313": {
+  "cat": "00_general",
+  "set": "vert_bottom",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_12313_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_22088": {
+  "cat": "00_general",
+  "set": "vert_center",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22088_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_12247": {
+  "cat": "00_general",
+  "set": "vert_center",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_12247_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2898_22063": {
+  "cat": "00_general",
+  "set": "vert_top",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22063_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_12181": {
+  "cat": "00_general",
+  "set": "vert_top",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_12181_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2898_22038": {
+  "cat": "00_general",
+  "set": "horiz_right",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22038_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_12115": {
+  "cat": "00_general",
+  "set": "horiz_right",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_12115_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2898_22013": {
+  "cat": "00_general",
+  "set": "horiz_center",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22013_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_12049": {
+  "cat": "00_general",
+  "set": "horiz_center",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_12049_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2898_21988": {
+  "cat": "00_general",
+  "set": "horiz_left",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21988_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_11983": {
+  "cat": "00_general",
+  "set": "horiz_left",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_11983_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21963": {
+  "cat": "00_general",
+  "set": "flip_horiz",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21963_0.svg",
+    "box": [
+     3.0,
+     4.0,
+     14.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ "2853_11917": {
+  "cat": "00_general",
+  "set": "flip_horiz",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_11917_0.svg",
+    "box": [
+     3.0,
+     4.0,
+     14.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ "2898_21936": {
+  "cat": "00_general",
+  "set": "flip_vert",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21936_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_11835": {
+  "cat": "00_general",
+  "set": "flip_vert",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_11835_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_11507": {
+  "cat": "00_general",
+  "set": "delete",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_11507_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21907": {
+  "cat": "00_general",
+  "set": "delete",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21907_0.svg",
+    "box": [
+     3.25,
+     2.0,
+     13.5,
+     16.0
+    ]
+   }
+  ]
+ },
+ "2898_21881": {
+  "cat": "00_general",
+  "set": "table",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21881_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_11466": {
+  "cat": "00_general",
+  "set": "table",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_11466_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21851": {
+  "cat": "00_general",
+  "set": "text_list",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21851_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_11397": {
+  "cat": "00_general",
+  "set": "text_list",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_11397_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21818": {
+  "cat": "00_general",
+  "set": "cut",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21818_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_11332": {
+  "cat": "00_general",
+  "set": "cut",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_11332_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_11310": {
+  "cat": "00_general",
+  "set": "copy",
+  "variant": "State=Selected",
+  "layers": [
+   {
+    "file": "2853_11310_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_11303": {
+  "cat": "00_general",
+  "set": "copy",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_11303_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21792": {
+  "cat": "00_general",
+  "set": "image",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21792_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_11258": {
+  "cat": "00_general",
+  "set": "image",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_11258_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21765": {
+  "cat": "00_general",
+  "set": "monitor_setting",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21765_0.svg",
+    "box": [
+     1.0,
+     2.476,
+     18.0,
+     15.048
+    ]
+   }
+  ]
+ },
+ "2853_11172": {
+  "cat": "00_general",
+  "set": "monitor_setting",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_11172_0.svg",
+    "box": [
+     1.0,
+     2.476,
+     18.0,
+     15.048
+    ]
+   }
+  ]
+ },
+ "2853_11135": {
+  "cat": "00_general",
+  "set": "capture",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_11135_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_11123": {
+  "cat": "00_general",
+  "set": "capture",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_11123_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_11004": {
+  "cat": "00_general",
+  "set": "tooth_mapping",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_11004_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2898_21738": {
+  "cat": "00_general",
+  "set": "tooth_mapping",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21738_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21694": {
+  "cat": "00_general",
+  "set": "block",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21694_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10822": {
+  "cat": "00_general",
+  "set": "block",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10822_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21670": {
+  "cat": "00_general",
+  "set": "list_delete",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21670_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10789": {
+  "cat": "00_general",
+  "set": "list_delete",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10789_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21646": {
+  "cat": "00_general",
+  "set": "disagree",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21646_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10756": {
+  "cat": "00_general",
+  "set": "disagree",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10756_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10735": {
+  "cat": "00_general",
+  "set": "agree",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10735_0.svg",
+    "box": [
+     2.0,
+     2.0,
+     16.0,
+     16.0
+    ]
+   }
+  ]
+ },
+ "2898_21606": {
+  "cat": "00_general",
+  "set": "agree",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21606_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21555": {
+  "cat": "00_general",
+  "set": "reference",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21555_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10690": {
+  "cat": "00_general",
+  "set": "reference",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10690_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21529": {
+  "cat": "00_general",
+  "set": "link",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21529_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10653": {
+  "cat": "00_general",
+  "set": "link",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10653_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4280_72288": {
+  "cat": "00_general",
+  "set": "subtract",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "4280_72288_0.svg",
+    "box": [
+     3.25,
+     9.25,
+     13.5,
+     1.5
+    ]
+   }
+  ]
+ },
+ "4280_72295": {
+  "cat": "00_general",
+  "set": "subtract",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "4280_72295_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21583": {
+  "cat": "00_general",
+  "set": "check",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21583_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10556": {
+  "cat": "00_general",
+  "set": "check",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10556_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10607": {
+  "cat": "00_general",
+  "set": "add",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10607_0.svg",
+    "box": [
+     3.25,
+     3.25,
+     13.5,
+     13.5
+    ]
+   }
+  ]
+ },
+ "2898_21717": {
+  "cat": "00_general",
+  "set": "add",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21717_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2934_11106": {
+  "cat": "00_general",
+  "set": "alert_circle",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2934_11106_0.svg",
+    "box": [
+     2.0,
+     2.0,
+     16.0,
+     16.0
+    ]
+   }
+  ]
+ },
+ "2934_11098": {
+  "cat": "00_general",
+  "set": "alert_circle",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2934_11098_0.svg",
+    "box": [
+     2.0,
+     2.0,
+     16.0,
+     16.0
+    ]
+   }
+  ]
+ },
+ "3997_65474": {
+  "cat": "00_general",
+  "set": "substract_circle",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "3997_65474_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21334": {
+  "cat": "00_general",
+  "set": "substract_circle",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21334_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21504": {
+  "cat": "00_general",
+  "set": "delete_circle",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21504_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10279": {
+  "cat": "00_general",
+  "set": "delete_circle",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10279_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6291_14": {
+  "cat": "00_general",
+  "set": "emo",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "6291_14_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6291_21": {
+  "cat": "00_general",
+  "set": "emo",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "6291_21_0.svg",
+    "box": [
+     2.0,
+     2.0,
+     16.0,
+     16.0
+    ]
+   }
+  ]
+ },
+ "2898_21309": {
+  "cat": "00_general",
+  "set": "add_circle",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21309_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10180": {
+  "cat": "00_general",
+  "set": "add_circle",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10180_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21355": {
+  "cat": "00_general",
+  "set": "help_circle",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21355_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10143": {
+  "cat": "00_general",
+  "set": "help_circle",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10143_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21380": {
+  "cat": "00_general",
+  "set": "info_circle",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21380_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10102": {
+  "cat": "00_general",
+  "set": "info_circle",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10102_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21407": {
+  "cat": "00_general",
+  "set": "check_circle",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21407_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10069": {
+  "cat": "00_general",
+  "set": "check_circle",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10069_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21431": {
+  "cat": "00_general",
+  "set": "play_circle",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21431_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10036": {
+  "cat": "00_general",
+  "set": "play_circle",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10036_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21455": {
+  "cat": "00_general",
+  "set": "stop_circle",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21455_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_10003": {
+  "cat": "00_general",
+  "set": "stop_circle",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_10003_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21479": {
+  "cat": "00_general",
+  "set": "pause_circle",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21479_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_9974": {
+  "cat": "00_general",
+  "set": "pause_circle",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_9974_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21280": {
+  "cat": "00_general",
+  "set": "docs_off",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21280_0.svg",
+    "box": [
+     4.0,
+     2.0,
+     14.0,
+     16.0
+    ]
+   }
+  ]
+ },
+ "2853_9248": {
+  "cat": "00_general",
+  "set": "docs_off",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_9248_0.svg",
+    "box": [
+     4.0,
+     2.0,
+     14.0,
+     16.0
+    ]
+   }
+  ]
+ },
+ "2898_21252": {
+  "cat": "00_general",
+  "set": "docs_setting",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21252_0.svg",
+    "box": [
+     4.0,
+     2.0,
+     14.188,
+     16.5
+    ]
+   }
+  ]
+ },
+ "2853_9476": {
+  "cat": "00_general",
+  "set": "docs_setting",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_9476_0.svg",
+    "box": [
+     4.0,
+     2.0,
+     14.188,
+     16.5
+    ]
+   }
+  ]
+ },
+ "2898_21217": {
+  "cat": "00_general",
+  "set": "docs_search",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21217_0.svg",
+    "box": [
+     4.0,
+     2.0,
+     14.25,
+     16.25
+    ]
+   }
+  ]
+ },
+ "2853_9403": {
+  "cat": "00_general",
+  "set": "docs_search",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_9403_0.svg",
+    "box": [
+     4.0,
+     2.0,
+     14.25,
+     16.25
+    ]
+   }
+  ]
+ },
+ "2853_9342": {
+  "cat": "00_general",
+  "set": "docs_add",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_9342_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21185": {
+  "cat": "00_general",
+  "set": "docs_add",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21185_0.svg",
+    "box": [
+     4.0,
+     2.0,
+     14.0,
+     16.0
+    ]
+   }
+  ]
+ },
+ "2853_9308": {
+  "cat": "00_general",
+  "set": "docs_check",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_9308_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_9297": {
+  "cat": "00_general",
+  "set": "docs_check",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_9297_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21151": {
+  "cat": "00_general",
+  "set": "drag_pan",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21151_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_9179": {
+  "cat": "00_general",
+  "set": "drag_pan",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_9179_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21130": {
+  "cat": "00_general",
+  "set": "play",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21130_0.svg",
+    "box": [
+     4.0,
+     3.0,
+     12.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_9162": {
+  "cat": "00_general",
+  "set": "play",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_9162_0.svg",
+    "box": [
+     4.0,
+     3.0,
+     12.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2898_21103": {
+  "cat": "00_general",
+  "set": "shapes",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21103_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_9117": {
+  "cat": "00_general",
+  "set": "shapes",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_9117_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21074": {
+  "cat": "00_general",
+  "set": "layout_setting",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21074_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     15.436,
+     15.5
+    ]
+   }
+  ]
+ },
+ "2853_9067": {
+  "cat": "00_general",
+  "set": "layout_setting",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_9067_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     15.436,
+     15.5
+    ]
+   }
+  ]
+ },
+ "2898_21049": {
+  "cat": "00_general",
+  "set": "unlock",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21049_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8997": {
+  "cat": "00_general",
+  "set": "unlock",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8997_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20966": {
+  "cat": "00_general",
+  "set": "tag",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20966_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     13.994,
+     13.996
+    ]
+   }
+  ]
+ },
+ "2853_8931": {
+  "cat": "00_general",
+  "set": "tag",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8931_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     13.994,
+     13.996
+    ]
+   }
+  ]
+ },
+ "2898_20992": {
+  "cat": "00_general",
+  "set": "tag_add",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20992_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8817": {
+  "cat": "00_general",
+  "set": "tag_add",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8817_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20938": {
+  "cat": "00_general",
+  "set": "save_as",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20938_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8719": {
+  "cat": "00_general",
+  "set": "save_as",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8719_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20906": {
+  "cat": "00_general",
+  "set": "tooth_system",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20906_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8597": {
+  "cat": "00_general",
+  "set": "tooth_system",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8597_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20882": {
+  "cat": "00_general",
+  "set": "panorama",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20882_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8539": {
+  "cat": "00_general",
+  "set": "panorama",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8539_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8471": {
+  "cat": "00_general",
+  "set": "save",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8471_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_8482": {
+  "cat": "00_general",
+  "set": "save",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_8482_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_21024": {
+  "cat": "00_general",
+  "set": "lock",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_21024_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8379": {
+  "cat": "00_general",
+  "set": "lock",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8379_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20433": {
+  "cat": "00_general",
+  "set": "history",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20433_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8305": {
+  "cat": "00_general",
+  "set": "history",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8305_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8244": {
+  "cat": "00_general",
+  "set": "refresh",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_8244_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8236": {
+  "cat": "00_general",
+  "set": "refresh",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8236_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20408": {
+  "cat": "00_general",
+  "set": "turnleft",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20408_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8170": {
+  "cat": "00_general",
+  "set": "turnleft",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8170_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8112": {
+  "cat": "00_general",
+  "set": "turnright",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_8112_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8104": {
+  "cat": "00_general",
+  "set": "turnright",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8104_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20379": {
+  "cat": "00_general",
+  "set": "mic_etc",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20379_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_8059": {
+  "cat": "00_general",
+  "set": "mic_etc",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_8059_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20354": {
+  "cat": "00_general",
+  "set": "voice",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20354_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_7944": {
+  "cat": "00_general",
+  "set": "voice",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_7944_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_7862": {
+  "cat": "00_general",
+  "set": "stamp_done",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_7862_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20327": {
+  "cat": "00_general",
+  "set": "stamp_done",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20327_0.svg",
+    "box": [
+     4.5,
+     2.0,
+     11.0,
+     16.0
+    ]
+   }
+  ]
+ },
+ "2898_20300": {
+  "cat": "00_general",
+  "set": "stamp",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20300_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_7780": {
+  "cat": "00_general",
+  "set": "stamp",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_7780_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20272": {
+  "cat": "00_general",
+  "set": "print",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20272_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_7690": {
+  "cat": "00_general",
+  "set": "print",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_7690_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20171": {
+  "cat": "00_general",
+  "set": "favorite",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20171_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_7514": {
+  "cat": "00_general",
+  "set": "favorite",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_7514_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4038_67075": {
+  "cat": "00_general",
+  "set": "docs_Portrait",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "4038_67075_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4038_67063": {
+  "cat": "00_general",
+  "set": "docs_Portrait",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "4038_67063_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4038_67018": {
+  "cat": "00_general",
+  "set": "docs_landscape",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "4038_67018_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4038_67006": {
+  "cat": "00_general",
+  "set": "docs_landscape",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "4038_67006_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_7439": {
+  "cat": "00_general",
+  "set": "docs",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_7439_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_7428": {
+  "cat": "00_general",
+  "set": "docs",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_7428_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_7382": {
+  "cat": "00_general",
+  "set": "setting",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_7382_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_7378": {
+  "cat": "00_general",
+  "set": "setting",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_7378_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20140": {
+  "cat": "00_general",
+  "set": "search_insurance",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20140_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_7264": {
+  "cat": "00_general",
+  "set": "search_insurance",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_7264_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20227": {
+  "cat": "00_general",
+  "set": "bookmark",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20227_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_7230": {
+  "cat": "00_general",
+  "set": "bookmark",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_7230_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20248": {
+  "cat": "00_general",
+  "set": "pin",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20248_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_7172": {
+  "cat": "00_general",
+  "set": "pin",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_7172_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3463_12075": {
+  "cat": "00_general",
+  "set": "address",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3463_12075_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3463_12057": {
+  "cat": "00_general",
+  "set": "address",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "3463_12057_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2856_46672": {
+  "cat": "00_general",
+  "set": "home",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2856_46672_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2856_46581": {
+  "cat": "00_general",
+  "set": "home",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2856_46581_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20033": {
+  "cat": "00_general",
+  "set": "edit",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20033_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_6700": {
+  "cat": "00_general",
+  "set": "edit",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_6700_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_19997": {
+  "cat": "00_general",
+  "set": "next_reservation",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_19997_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_6631": {
+  "cat": "00_general",
+  "set": "next_reservation",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_6631_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2854_22859": {
+  "cat": "00_general",
+  "set": "calendar",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2854_22859_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_6580": {
+  "cat": "00_general",
+  "set": "calendar",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_6580_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_19970": {
+  "cat": "00_general",
+  "set": "folder",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_19970_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_6539": {
+  "cat": "00_general",
+  "set": "folder",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_6539_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2893_44774": {
+  "cat": "00_general",
+  "set": "recipient",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2893_44774_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_6498": {
+  "cat": "00_general",
+  "set": "recipient",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_6498_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_40146": {
+  "cat": "00_general",
+  "set": "search",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_40146_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_6467": {
+  "cat": "00_general",
+  "set": "search",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_6467_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_40172": {
+  "cat": "00_general",
+  "set": "mail",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_40172_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_6434": {
+  "cat": "00_general",
+  "set": "mail",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_6434_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_22268": {
+  "cat": "00_general",
+  "set": "statics",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22268_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_6195": {
+  "cat": "00_general",
+  "set": "statics",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_6195_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3068_11605": {
+  "cat": "00_general",
+  "set": "wifi_off",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3068_11605_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3068_11596": {
+  "cat": "00_general",
+  "set": "wifi_off",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "3068_11596_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_22216": {
+  "cat": "00_general",
+  "set": "call_missed",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22216_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5953": {
+  "cat": "00_general",
+  "set": "call_missed",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5953_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_22242": {
+  "cat": "00_general",
+  "set": "wifi",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22242_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_6027": {
+  "cat": "00_general",
+  "set": "wifi",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_6027_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_22191": {
+  "cat": "00_general",
+  "set": "call_incoming",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22191_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5920": {
+  "cat": "00_general",
+  "set": "call_incoming",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5920_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_22165": {
+  "cat": "00_general",
+  "set": "call_outgoing",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22165_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5850": {
+  "cat": "00_general",
+  "set": "call_outgoing",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5850_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5682": {
+  "cat": "00_general",
+  "set": "call",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_5682_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5675": {
+  "cat": "00_general",
+  "set": "call",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5675_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5555": {
+  "cat": "00_general",
+  "set": "family",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_5555_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5529": {
+  "cat": "00_general",
+  "set": "family",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5529_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4075_68019": {
+  "cat": "00_general",
+  "set": "card_view",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "4075_68019_0.svg",
+    "box": [
+     4.0,
+     4.0,
+     12.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ "4075_68009": {
+  "cat": "00_general",
+  "set": "card_view",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "4075_68009_0.svg",
+    "box": [
+     4.0,
+     4.0,
+     12.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ "2853_5501": {
+  "cat": "00_general",
+  "set": "grid_view",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_5501_0.svg",
+    "box": [
+     3.5,
+     3.5,
+     13.0,
+     13.0
+    ]
+   }
+  ]
+ },
+ "2853_5491": {
+  "cat": "00_general",
+  "set": "grid_view",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5491_0.svg",
+    "box": [
+     3.5,
+     3.5,
+     13.0,
+     13.0
+    ]
+   }
+  ]
+ },
+ "3528_9593": {
+  "cat": "00_general",
+  "set": "mixed_view",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3528_9593_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3528_9584": {
+  "cat": "00_general",
+  "set": "mixed_view",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "3528_9584_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5519": {
+  "cat": "00_general",
+  "set": "list_view",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_5519_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5511": {
+  "cat": "00_general",
+  "set": "list_view",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5511_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4712_81608": {
+  "cat": "00_general",
+  "set": "landmark",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "4712_81608_0.svg",
+    "box": [
+     3.4,
+     3.25,
+     12.5,
+     13.5
+    ]
+   }
+  ]
+ },
+ "4712_81626": {
+  "cat": "00_general",
+  "set": "landmark",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "4712_81626_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_22306": {
+  "cat": "00_general",
+  "set": "filter",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22306_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5418": {
+  "cat": "00_general",
+  "set": "filter",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5418_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_22327": {
+  "cat": "00_general",
+  "set": "send",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22327_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5352": {
+  "cat": "00_general",
+  "set": "send",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5352_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5330": {
+  "cat": "00_general",
+  "set": "squarebracket_left",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_5330_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5323": {
+  "cat": "00_general",
+  "set": "squarebracket_left",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5323_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5301": {
+  "cat": "00_general",
+  "set": "alphabet_S",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_5301_0.svg",
+    "box": [
+     4.824,
+     3.0,
+     10.352,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_5294": {
+  "cat": "00_general",
+  "set": "alphabet_S",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5294_0.svg",
+    "box": [
+     4.824,
+     3.0,
+     10.352,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_5272": {
+  "cat": "00_general",
+  "set": "alphabet_S",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_5272_0.svg",
+    "box": [
+     4.824,
+     3.0,
+     10.352,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_5265": {
+  "cat": "00_general",
+  "set": "alphabet_S",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5265_0.svg",
+    "box": [
+     4.824,
+     3.0,
+     10.352,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_5243": {
+  "cat": "00_general",
+  "set": "squarebracket_right",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_5243_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5236": {
+  "cat": "00_general",
+  "set": "squarebracket_right",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5236_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5214": {
+  "cat": "00_general",
+  "set": "triangle",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_5214_0.svg",
+    "box": [
+     2.296,
+     2.964,
+     15.406,
+     14.074
+    ]
+   }
+  ]
+ },
+ "2853_5207": {
+  "cat": "00_general",
+  "set": "triangle",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5207_0.svg",
+    "box": [
+     2.296,
+     2.964,
+     15.406,
+     14.074
+    ]
+   }
+  ]
+ },
+ "2853_5185": {
+  "cat": "00_general",
+  "set": "square",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_5185_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_5178": {
+  "cat": "00_general",
+  "set": "square",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5178_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2854_24457": {
+  "cat": "00_general",
+  "set": "profile",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2854_24457_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5095": {
+  "cat": "00_general",
+  "set": "profile",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5095_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_22138": {
+  "cat": "00_general",
+  "set": "talk",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_22138_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_5068": {
+  "cat": "00_general",
+  "set": "talk",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_5068_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20851": {
+  "cat": "00_general",
+  "set": "supervisor_message",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20851_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     13.998,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2853_4954": {
+  "cat": "00_general",
+  "set": "supervisor_message",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_4954_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     13.998,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2898_20825": {
+  "cat": "00_general",
+  "set": "thickness",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20825_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_4880": {
+  "cat": "00_general",
+  "set": "thickness",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_4880_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20793": {
+  "cat": "00_general",
+  "set": "e_chart",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20793_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_4758": {
+  "cat": "00_general",
+  "set": "e_chart",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_4758_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4157_74315": {
+  "cat": "00_general",
+  "set": "keypad",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "4157_74315_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4157_74326": {
+  "cat": "00_general",
+  "set": "keypad",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "4157_74326_0.svg",
+    "box": [
+     2.0,
+     4.0,
+     16.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ "3980_65295": {
+  "cat": "00_general",
+  "set": "dual_view",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3980_65295_0.svg",
+    "box": [
+     2.0,
+     4.0,
+     16.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ "3980_65288": {
+  "cat": "00_general",
+  "set": "dual_view",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "3980_65288_0.svg",
+    "box": [
+     2.0,
+     4.0,
+     16.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ "2898_20768": {
+  "cat": "00_general",
+  "set": "two_view-close",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20768_0.svg",
+    "box": [
+     2.0,
+     4.0,
+     16.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ "2853_4692": {
+  "cat": "00_general",
+  "set": "two_view-close",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_4692_0.svg",
+    "box": [
+     2.0,
+     4.0,
+     16.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ "2898_20743": {
+  "cat": "00_general",
+  "set": "two_view-open",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20743_0.svg",
+    "box": [
+     2.0,
+     4.0,
+     16.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ "2853_4626": {
+  "cat": "00_general",
+  "set": "two_view-open",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_4626_0.svg",
+    "box": [
+     2.0,
+     4.0,
+     16.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ "2853_4536": {
+  "cat": "00_general",
+  "set": "excel",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_4536_0.svg",
+    "box": [
+     3.0,
+     3.0,
+     14.0,
+     14.0
+    ]
+   }
+  ]
+ },
+ "2898_20715": {
+  "cat": "00_general",
+  "set": "excel",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20715_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20691": {
+  "cat": "00_general",
+  "set": "textarea",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20691_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_4482": {
+  "cat": "00_general",
+  "set": "textarea",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_4482_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20665": {
+  "cat": "00_general",
+  "set": "camera",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20665_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_4408": {
+  "cat": "00_general",
+  "set": "camera",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_4408_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20633": {
+  "cat": "00_general",
+  "set": "visibility_off",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20633_0.svg",
+    "box": [
+     2.0,
+     2.5,
+     16.0,
+     15.0
+    ]
+   }
+  ]
+ },
+ "2853_4286": {
+  "cat": "00_general",
+  "set": "visibility_off",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_4286_0.svg",
+    "box": [
+     2.0,
+     2.5,
+     16.0,
+     15.0
+    ]
+   }
+  ]
+ },
+ "2898_20606": {
+  "cat": "00_general",
+  "set": "visibility",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20606_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_4204": {
+  "cat": "00_general",
+  "set": "visibility",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_4204_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3757_9601": {
+  "cat": "00_general",
+  "set": "more_vert",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3757_9601_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3757_9595": {
+  "cat": "00_general",
+  "set": "more_vert",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "3757_9595_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20560": {
+  "cat": "00_general",
+  "set": "more_horiz",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20560_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_4129": {
+  "cat": "00_general",
+  "set": "more_horiz",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_4129_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6235_21": {
+  "cat": "00_general",
+  "set": "handle",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "6235_21_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6235_14": {
+  "cat": "00_general",
+  "set": "handle",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "6235_14_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20583": {
+  "cat": "00_general",
+  "set": "more_vert",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20583_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_4179": {
+  "cat": "00_general",
+  "set": "more_vert",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_4179_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20535": {
+  "cat": "00_general",
+  "set": "zoom_out",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20535_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3463_13097": {
+  "cat": "00_general",
+  "set": "zoom_out",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "3463_13097_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20510": {
+  "cat": "00_general",
+  "set": "zoom_in",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20510_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3463_13064": {
+  "cat": "00_general",
+  "set": "zoom_in",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "3463_13064_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4455_76952": {
+  "cat": "00_general",
+  "set": "upload",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "4455_76952_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "4455_76944": {
+  "cat": "00_general",
+  "set": "upload",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "4455_76944_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20459": {
+  "cat": "00_general",
+  "set": "change",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20459_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3832": {
+  "cat": "00_general",
+  "set": "change",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3832_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2898_20485": {
+  "cat": "00_general",
+  "set": "download",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2898_20485_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_3906": {
+  "cat": "00_general",
+  "set": "download",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_3906_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_40213": {
+  "cat": "00_modal",
+  "set": "warning",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_40213_0.svg",
+    "box": [
+     1.0,
+     1.0,
+     18.0,
+     18.0
+    ]
+   }
+  ]
+ },
+ "2853_40214": {
+  "cat": "00_modal",
+  "set": "warning",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_40214_0.svg",
+    "box": [
+     1.0,
+     1.0,
+     18.0,
+     18.0
+    ]
+   }
+  ]
+ },
+ "2853_40210": {
+  "cat": "00_modal",
+  "set": "question",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_40210_0.svg",
+    "box": [
+     1.0,
+     1.0,
+     18.0,
+     18.0
+    ]
+   }
+  ]
+ },
+ "2853_40211": {
+  "cat": "00_modal",
+  "set": "question",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_40211_0.svg",
+    "box": [
+     1.0,
+     1.0,
+     18.0,
+     18.0
+    ]
+   }
+  ]
+ },
+ "2853_40207": {
+  "cat": "00_modal",
+  "set": "info",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_40207_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_40208": {
+  "cat": "00_modal",
+  "set": "info",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_40208_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_40202": {
+  "cat": "00_modal",
+  "set": "alert",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_40202_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_40203": {
+  "cat": "00_modal",
+  "set": "alert",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_40203_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_40200": {
+  "cat": "00_modal",
+  "set": "check",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_40200_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "2853_40199": {
+  "cat": "00_modal",
+  "set": "check",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_40199_0.svg",
+    "box": [
+     1.0,
+     1.0,
+     18.0,
+     18.0
+    ]
+   }
+  ]
+ },
+ "6411_1130": {
+  "cat": "01_pms",
+  "set": "note",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6411_1130_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6411_1057": {
+  "cat": "01_pms",
+  "set": "reservation cell/질환",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6411_1057_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6411_1049": {
+  "cat": "01_pms",
+  "set": "medication",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6411_1049_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6411_1038": {
+  "cat": "01_pms",
+  "set": "infection",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6411_1038_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6411_1041": {
+  "cat": "01_pms",
+  "set": "lab-case",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6411_1041_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6308_95": {
+  "cat": "01_pms",
+  "set": "pms/coin",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6308_95_0.svg",
+    "box": [
+     1.666,
+     1.666,
+     16.668,
+     16.668
+    ]
+   }
+  ]
+ },
+ "6432_1295": {
+  "cat": "01_pms-lnb",
+  "set": "memo",
+  "variant": "data=false",
+  "layers": [
+   {
+    "file": "6432_1295_0.svg",
+    "box": [
+     1.666,
+     1.666,
+     16.668,
+     16.668
+    ]
+   },
+   {
+    "file": "6432_1295_1.svg",
+    "box": [
+     12.5,
+     12.5,
+     5.834,
+     5.834
+    ]
+   }
+  ]
+ },
+ "6430_13278": {
+  "cat": "01_pms-lnb",
+  "set": "memo",
+  "variant": "data=true",
+  "layers": [
+   {
+    "file": "6430_13278_0.svg",
+    "box": [
+     1.666,
+     1.666,
+     16.668,
+     16.668
+    ]
+   },
+   {
+    "file": "6430_13278_1.svg",
+    "box": [
+     12.5,
+     12.5,
+     5.834,
+     5.834
+    ]
+   }
+  ]
+ },
+ "6434_1594": {
+  "cat": "01_pms-lnb",
+  "set": "scaler",
+  "variant": "data=true",
+  "layers": [
+   {
+    "file": "6434_1594_0.svg",
+    "box": [
+     5.0,
+     0.73,
+     8.0,
+     20.266
+    ]
+   },
+   {
+    "file": "6434_1594_1.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6434_1602": {
+  "cat": "01_pms-lnb",
+  "set": "scaler",
+  "variant": "data=false",
+  "layers": [
+   {
+    "file": "6434_1602_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "6424_12685": {
+  "cat": "01_pms-lnb",
+  "set": "Group 5138598",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6424_12685_0.svg",
+    "box": [
+     1.666,
+     1.666,
+     16.668,
+     16.668
+    ]
+   }
+  ]
+ },
+ "3910_64887": {
+  "cat": "00_window",
+  "set": "Window/restore",
+  "variant": "",
+  "layers": [
+   {
+    "file": "3910_64887_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3910_64953": {
+  "cat": "00_window",
+  "set": "Window/maximize",
+  "variant": "",
+  "layers": [
+   {
+    "file": "3910_64953_0.svg",
+    "box": [
+     4.0,
+     4.0,
+     12.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ "3910_64945": {
+  "cat": "00_window",
+  "set": "Window/minimize",
+  "variant": "",
+  "layers": [
+   {
+    "file": "3910_64945_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ },
+ "3910_64961": {
+  "cat": "00_window",
+  "set": "Window/close",
+  "variant": "",
+  "layers": [
+   {
+    "file": "3910_64961_0.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ]
+ }
+}
