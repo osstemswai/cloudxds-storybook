@@ -1,41 +1,27 @@
 {
   "schemaVersion": 1,
   "source": {
-    "fileKey": "dJwm3aKPCcDIGcIwZBhZPS",
-    "exportedAt": "2026-09-29",
+    "fileKey": "k1XbKg9vNrnuGXdCAFcvQW",
+    "fileName": "Foundation",
+    "exportedAt": "2026-11-30",
     "collection": {
-      "id": "VariableCollectionId:14152:3422",
-      "key": "907b928645e38eef1b8434536ba2a86e2b50fca5",
+      "id": "VariableCollectionId:17054:264",
+      "key": "4d96cce83bcd8ab031f33c0bfa01d067d74db31e",
       "name": "typography",
-      "defaultMode": "light",
+      "defaultMode": "Mode 1",
       "modes": [
         {
-          "name": "light",
-          "modeId": "14152:3"
+          "name": "Mode 1",
+          "modeId": "17054:0"
         }
       ]
     }
   },
-  "count": 25,
+  "count": 29,
   "variables": [
     {
-      "id": "VariableID:14153:3419",
-      "key": "05e1e5325d6542a21b8d7e7ce04857b62b023cdf",
-      "name": "font-family/base",
-      "resolvedType": "STRING",
-      "description": "",
-      "scopes": [
-        "FONT_FAMILY"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "light": "Pretendard"
-      }
-    },
-    {
-      "id": "VariableID:14290:37038",
-      "key": "d7b03fd125a8d74473d611b23538d0e3b2565f7c",
+      "id": "VariableID:17053:852",
+      "key": "33d5b5925313fdffeacfbc0410bfc85e960b2a11",
       "name": "font-size/10",
       "resolvedType": "FLOAT",
       "description": "",
@@ -45,18 +31,18 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": {
+        "Mode 1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3625",
-          "key": "f23314aee711dc6a108e3cd06705687f421f4425",
+          "id": "VariableID:17053:699",
+          "key": "a43d2edd453db4a12415706f9a4d2e7f068daf31",
           "name": "number/10",
           "collection": "primitive"
         }
       }
     },
     {
-      "id": "VariableID:14152:3993",
-      "key": "ec2dc43f7ea4ec3848c84ca55520cdd54a7e3683",
+      "id": "VariableID:17053:858",
+      "key": "ad2debb6bea92b0d08eca1a34f86b4294e1145db",
       "name": "font-size/12",
       "resolvedType": "FLOAT",
       "description": "",
@@ -66,18 +52,18 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": {
+        "Mode 1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3626",
-          "key": "0e0b766e4d02af85a3010a7b1b912a3c5f1b18c1",
+          "id": "VariableID:17053:747",
+          "key": "47376916d8337ef2ceaa2c3bcf78ec908110a24c",
           "name": "number/12",
           "collection": "primitive"
         }
       }
     },
     {
-      "id": "VariableID:14152:3994",
-      "key": "20cff80ae15db78828db7711849df44bf17381b3",
+      "id": "VariableID:17053:857",
+      "key": "9f482e50be03f7c26afb8c70e70314187903afa3",
       "name": "font-size/14",
       "resolvedType": "FLOAT",
       "description": "",
@@ -87,18 +73,18 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": {
+        "Mode 1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3627",
-          "key": "ec9ad1800af098a9d72d14334fc54645d54d1606",
+          "id": "VariableID:17053:628",
+          "key": "5330ebbe9a88f2a79a1d9dc369d87b2d5cca669b",
           "name": "number/14",
           "collection": "primitive"
         }
       }
     },
     {
-      "id": "VariableID:14152:3995",
-      "key": "f588e23215b480f5f2478b1a08cbe4658d6e18ea",
+      "id": "VariableID:17053:855",
+      "key": "3e3abf08a5396e34f0b80d02043ab06218e5be53",
       "name": "font-size/16",
       "resolvedType": "FLOAT",
       "description": "",
@@ -108,18 +94,18 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": {
+        "Mode 1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3628",
-          "key": "8ab07aae2ef66b6d599b6c924436217f2832177d",
+          "id": "VariableID:17053:623",
+          "key": "5c229f839a7cd20f8a828ced0b841cef673f2d6a",
           "name": "number/16",
           "collection": "primitive"
         }
       }
     },
     {
-      "id": "VariableID:14152:3996",
-      "key": "a5c1073c1a2258b5e0158e2a5c53846b1ec35549",
+      "id": "VariableID:17053:856",
+      "key": "b3b5a3ea31c4f27b4f8cd3cee15e2106d777dcc1",
       "name": "font-size/18",
       "resolvedType": "FLOAT",
       "description": "",
@@ -129,18 +115,18 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": {
+        "Mode 1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3629",
-          "key": "7dec0956a2d2e3cc440d67cd3bbc535d9f0c0714",
+          "id": "VariableID:17053:737",
+          "key": "5c1aba84275256f7565180b1f9cb9f73aedf3c2b",
           "name": "number/18",
           "collection": "primitive"
         }
       }
     },
     {
-      "id": "VariableID:14152:3997",
-      "key": "33bbcfa1aac9a15a71e750ab7cfbbbc1ce8145f0",
+      "id": "VariableID:17053:846",
+      "key": "3984283a0f8a9016ab36bf339c3ccf32aeb69ec8",
       "name": "font-size/20",
       "resolvedType": "FLOAT",
       "description": "",
@@ -150,18 +136,18 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": {
+        "Mode 1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3630",
-          "key": "2769fbccd937baf5e9e2f3acdd4508e72693475a",
+          "id": "VariableID:17053:650",
+          "key": "38d7b76f6ba247fc120eabb0c5f1c7fa6be98d6d",
           "name": "number/20",
           "collection": "primitive"
         }
       }
     },
     {
-      "id": "VariableID:14152:3998",
-      "key": "a4a370e36f6ab3c0fd3ccd25a894dd6bf6fa8f93",
+      "id": "VariableID:17053:850",
+      "key": "30c453d9aff005e9a0c4de5139800ace80b8549a",
       "name": "font-size/24",
       "resolvedType": "FLOAT",
       "description": "",
@@ -171,18 +157,18 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": {
+        "Mode 1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3631",
-          "key": "3e9bb03afd3a7265122f7a2d0a50e909a234cc7e",
+          "id": "VariableID:17053:661",
+          "key": "fee5cc9d6bb1bb8c3ccbead0c5f77b013cd9f82a",
           "name": "number/24",
           "collection": "primitive"
         }
       }
     },
     {
-      "id": "VariableID:14152:3999",
-      "key": "0ec27636fa95c0da74e565570bf3de03dfa26b24",
+      "id": "VariableID:17053:851",
+      "key": "19c366819237eec9103314b79c68ec9d95610730",
       "name": "font-size/28",
       "resolvedType": "FLOAT",
       "description": "",
@@ -192,18 +178,18 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": {
+        "Mode 1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3633",
-          "key": "e28914ccb83678982cbcbb5aef77371f1072a30b",
+          "id": "VariableID:17053:620",
+          "key": "8c79923c72f3fe2869f7ef9590eed20b90cbc924",
           "name": "number/28",
           "collection": "primitive"
         }
       }
     },
     {
-      "id": "VariableID:14152:4000",
-      "key": "9507dd7582153aa3a91ea264eadb308835e278a6",
+      "id": "VariableID:17053:849",
+      "key": "d6a4b0acba98958e5c675c01a4a3c684d729423c",
       "name": "font-size/32",
       "resolvedType": "FLOAT",
       "description": "",
@@ -213,18 +199,275 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": {
+        "Mode 1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3635",
-          "key": "bf5e9e575ae086ae41ad9e427995f82bc7834f7f",
+          "id": "VariableID:17053:632",
+          "key": "716388a7d50e8e981027334565abca34e268a2dd",
           "name": "number/32",
           "collection": "primitive"
         }
       }
     },
     {
-      "id": "VariableID:14153:3420",
-      "key": "bac4f9e815b6506162c19919f6605c0d907b90b0",
+      "id": "VariableID:17053:848",
+      "key": "d817b031bf0d600c34dbf2d5a04a142f7bb8cdab",
+      "name": "line-height/14",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_VARIATIONS",
+        "LINE_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17053:628",
+          "key": "5330ebbe9a88f2a79a1d9dc369d87b2d5cca669b",
+          "name": "number/14",
+          "collection": "primitive"
+        }
+      }
+    },
+    {
+      "id": "VariableID:17053:847",
+      "key": "2f93f9821f377890338f91967d25bb0dd14bdd35",
+      "name": "line-height/16",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_VARIATIONS",
+        "LINE_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17053:623",
+          "key": "5c229f839a7cd20f8a828ced0b841cef673f2d6a",
+          "name": "number/16",
+          "collection": "primitive"
+        }
+      }
+    },
+    {
+      "id": "VariableID:17053:838",
+      "key": "4cdc535018c950f11630e579fbdaca206f828b30",
+      "name": "line-height/18",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_VARIATIONS",
+        "LINE_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17053:737",
+          "key": "5c1aba84275256f7565180b1f9cb9f73aedf3c2b",
+          "name": "number/18",
+          "collection": "primitive"
+        }
+      }
+    },
+    {
+      "id": "VariableID:17053:845",
+      "key": "332d74190981c75605c1237ac82634d9ea6375e3",
+      "name": "line-height/20",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_VARIATIONS",
+        "LINE_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17053:650",
+          "key": "38d7b76f6ba247fc120eabb0c5f1c7fa6be98d6d",
+          "name": "number/20",
+          "collection": "primitive"
+        }
+      }
+    },
+    {
+      "id": "VariableID:17053:844",
+      "key": "bd5e6285259267e2c75e4b0af857aa38be01e5dc",
+      "name": "line-height/24",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_VARIATIONS",
+        "LINE_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17053:661",
+          "key": "fee5cc9d6bb1bb8c3ccbead0c5f77b013cd9f82a",
+          "name": "number/24",
+          "collection": "primitive"
+        }
+      }
+    },
+    {
+      "id": "VariableID:17053:843",
+      "key": "7b0764c59d68aaf0e26f8d4a2e211a2d4c1ec9d0",
+      "name": "line-height/26",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_VARIATIONS",
+        "LINE_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17053:622",
+          "key": "0df177167c4f07f9db77c55f3a6a7d3433c2e6ba",
+          "name": "number/26",
+          "collection": "primitive"
+        }
+      }
+    },
+    {
+      "id": "VariableID:17053:840",
+      "key": "5ff401d0ccdcf5d5af187951326b4acd2e056d87",
+      "name": "line-height/28",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_VARIATIONS",
+        "LINE_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17053:620",
+          "key": "8c79923c72f3fe2869f7ef9590eed20b90cbc924",
+          "name": "number/28",
+          "collection": "primitive"
+        }
+      }
+    },
+    {
+      "id": "VariableID:17053:836",
+      "key": "f2abe974aa9ad7246de724faa1b7333aca57a78b",
+      "name": "line-height/30",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_VARIATIONS",
+        "LINE_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17053:619",
+          "key": "57b1796ec3a2800e2320e19972ed7f48c9a5326e",
+          "name": "number/30",
+          "collection": "primitive"
+        }
+      }
+    },
+    {
+      "id": "VariableID:17053:842",
+      "key": "f23ea1fcb83ade9dcd9d4f9a4402e0ce880e0f52",
+      "name": "line-height/36",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_VARIATIONS",
+        "LINE_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17053:683",
+          "key": "5a40057126d73a7084dc8a4eef95c58c6ca7a644",
+          "name": "number/36",
+          "collection": "primitive"
+        }
+      }
+    },
+    {
+      "id": "VariableID:17053:841",
+      "key": "360124c413e068473a66ca0c00d66db5114379a2",
+      "name": "line-height/40",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_VARIATIONS",
+        "LINE_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17053:621",
+          "key": "967e5eccc3228a20a586107e95db70ac20dbb81b",
+          "name": "number/40",
+          "collection": "primitive"
+        }
+      }
+    },
+    {
+      "id": "VariableID:17053:839",
+      "key": "a0255134f21277c78db355903b678b64cc301874",
+      "name": "line-height/52",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "FONT_VARIATIONS",
+        "LINE_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17053:726",
+          "key": "5d23e23e9cbd1fb5bb77356e3281981b06b93fc6",
+          "name": "number/52",
+          "collection": "primitive"
+        }
+      }
+    },
+    {
+      "id": "VariableID:17053:854",
+      "key": "dab3954467d607e54444ce5f53efc5871e4a0ee8",
+      "name": "font-family/base",
+      "resolvedType": "STRING",
+      "description": "",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": "Pretendard"
+      }
+    },
+    {
+      "id": "VariableID:17053:853",
+      "key": "a21496995963481cccabf51c46644edc36a27a5f",
       "name": "font-weight/bold",
       "resolvedType": "STRING",
       "description": "",
@@ -234,12 +477,12 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": "Bold"
+        "Mode 1": "Bold"
       }
     },
     {
-      "id": "VariableID:14153:3421",
-      "key": "c441169fc65081bb3e60080f5aa6537473f7ca98",
+      "id": "VariableID:17053:837",
+      "key": "b2842ec7a8bab1f623c17ef76e085b31bcf3e4f2",
       "name": "font-weight/medium",
       "resolvedType": "STRING",
       "description": "",
@@ -249,12 +492,12 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": "Medium"
+        "Mode 1": "Medium"
       }
     },
     {
-      "id": "VariableID:14153:3422",
-      "key": "58b9554b7e3b6b72f5f57ad74caae32c76082b9f",
+      "id": "VariableID:17053:835",
+      "key": "20967fb97435d19373a68244807781db91ace9b0",
       "name": "font-weight/regular",
       "resolvedType": "STRING",
       "description": "",
@@ -264,12 +507,12 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": "Regular"
+        "Mode 1": "Regular"
       }
     },
     {
-      "id": "VariableID:14153:3423",
-      "key": "f5d2da94e77d91fb2d0f69bf8afca8716dce5338",
+      "id": "VariableID:17053:834",
+      "key": "ff834f4732110fc33f64944775650f21d87aca27",
       "name": "font-weight/semibold",
       "resolvedType": "STRING",
       "description": "",
@@ -279,247 +522,77 @@
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": "SemiBold"
+        "Mode 1": "SemiBold"
       }
     },
     {
-      "id": "VariableID:14152:4006",
-      "key": "87cb9082fe83814739abac26a6bedbb492d1cd06",
-      "name": "line-height/14",
+      "id": "VariableID:17541:3",
+      "key": "50e3769fa0106dc9cfcf54e517f9ee1ba375071b",
+      "name": "font-family/noto-sans-sc",
+      "resolvedType": "STRING",
+      "description": "",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--font-family-noto-sans-sc)"
+      },
+      "valuesByMode": {
+        "Mode 1": "Noto Sans SC"
+      }
+    },
+    {
+      "id": "VariableID:17541:4",
+      "key": "4029dc808bc0193f36acbac453110681121f69a1",
+      "name": "font-family/noto-sans-tc",
+      "resolvedType": "STRING",
+      "description": "",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--font-family-noto-sans-tc)"
+      },
+      "valuesByMode": {
+        "Mode 1": "Noto Sans TC"
+      }
+    },
+    {
+      "id": "VariableID:17541:5",
+      "key": "420cfed0e04071fa6845dac18bf69b8b9d10bfce",
+      "name": "font-family/noto-sans-jp",
+      "resolvedType": "STRING",
+      "description": "",
+      "scopes": [
+        "FONT_FAMILY"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--font-family-noto-sans-jp)"
+      },
+      "valuesByMode": {
+        "Mode 1": "Noto Sans JP"
+      }
+    },
+    {
+      "id": "VariableID:17860:5",
+      "key": "37621bccbd6f64b6ae49455f774fe5a6bd19191b",
+      "name": "line-height/44",
       "resolvedType": "FLOAT",
       "description": "",
       "scopes": [
-        "LINE_HEIGHT",
-        "FONT_VARIATIONS"
+        "LINE_HEIGHT"
       ],
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
-        "light": {
+        "Mode 1": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3627",
-          "key": "ec9ad1800af098a9d72d14334fc54645d54d1606",
-          "name": "number/14",
-          "collection": "primitive"
-        }
-      }
-    },
-    {
-      "id": "VariableID:14152:4007",
-      "key": "1d4fc34b663d7c266bcbcd0eb4504d8d3d03abce",
-      "name": "line-height/16",
-      "resolvedType": "FLOAT",
-      "description": "",
-      "scopes": [
-        "LINE_HEIGHT",
-        "FONT_VARIATIONS"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3628",
-          "key": "8ab07aae2ef66b6d599b6c924436217f2832177d",
-          "name": "number/16",
-          "collection": "primitive"
-        }
-      }
-    },
-    {
-      "id": "VariableID:14152:4008",
-      "key": "06f972dcb269ebafcfbd2201a1c66e5f25cf298c",
-      "name": "line-height/18",
-      "resolvedType": "FLOAT",
-      "description": "",
-      "scopes": [
-        "LINE_HEIGHT",
-        "FONT_VARIATIONS"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3629",
-          "key": "7dec0956a2d2e3cc440d67cd3bbc535d9f0c0714",
-          "name": "number/18",
-          "collection": "primitive"
-        }
-      }
-    },
-    {
-      "id": "VariableID:14152:4009",
-      "key": "e3ba7be5e7cf25609e8e2f2678b8141cd264dcc1",
-      "name": "line-height/20",
-      "resolvedType": "FLOAT",
-      "description": "",
-      "scopes": [
-        "LINE_HEIGHT",
-        "FONT_VARIATIONS"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3630",
-          "key": "2769fbccd937baf5e9e2f3acdd4508e72693475a",
-          "name": "number/20",
-          "collection": "primitive"
-        }
-      }
-    },
-    {
-      "id": "VariableID:14152:4010",
-      "key": "58c69a5b77950a1dddd6f61597c329f15fd0fc34",
-      "name": "line-height/24",
-      "resolvedType": "FLOAT",
-      "description": "",
-      "scopes": [
-        "LINE_HEIGHT",
-        "FONT_VARIATIONS"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3631",
-          "key": "3e9bb03afd3a7265122f7a2d0a50e909a234cc7e",
-          "name": "number/24",
-          "collection": "primitive"
-        }
-      }
-    },
-    {
-      "id": "VariableID:14152:4011",
-      "key": "d2fdf500a691a3c1401e8eb1cf8567fa7b529029",
-      "name": "line-height/26",
-      "resolvedType": "FLOAT",
-      "description": "",
-      "scopes": [
-        "LINE_HEIGHT",
-        "FONT_VARIATIONS"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3632",
-          "key": "3d6fddfc4a84ea81fc6e780e9295a1d7a76fc495",
-          "name": "number/26",
-          "collection": "primitive"
-        }
-      }
-    },
-    {
-      "id": "VariableID:14152:4012",
-      "key": "e7071d99b851ba6bd9c09a9c7e51a2398f8dacad",
-      "name": "line-height/28",
-      "resolvedType": "FLOAT",
-      "description": "",
-      "scopes": [
-        "LINE_HEIGHT",
-        "FONT_VARIATIONS"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3633",
-          "key": "e28914ccb83678982cbcbb5aef77371f1072a30b",
-          "name": "number/28",
-          "collection": "primitive"
-        }
-      }
-    },
-    {
-      "id": "VariableID:14152:4013",
-      "key": "aca91a95a0edddc720cdeb205d20ddfbac3488db",
-      "name": "line-height/30",
-      "resolvedType": "FLOAT",
-      "description": "",
-      "scopes": [
-        "LINE_HEIGHT",
-        "FONT_VARIATIONS"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3634",
-          "key": "02d2f22936ed436c4136827e8d76bb9a1c93a6c6",
-          "name": "number/30",
-          "collection": "primitive"
-        }
-      }
-    },
-    {
-      "id": "VariableID:14152:4014",
-      "key": "a78b14e9423de3ae4e747c4ebbf8fa61ec65388d",
-      "name": "line-height/36",
-      "resolvedType": "FLOAT",
-      "description": "",
-      "scopes": [
-        "LINE_HEIGHT",
-        "FONT_VARIATIONS"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3636",
-          "key": "1be8d42701a2e826eb72f7e3b8574857c8e3d786",
-          "name": "number/36",
-          "collection": "primitive"
-        }
-      }
-    },
-    {
-      "id": "VariableID:14152:4015",
-      "key": "e447ea0d04ada7f3f35c611228094b32ce402929",
-      "name": "line-height/40",
-      "resolvedType": "FLOAT",
-      "description": "",
-      "scopes": [
-        "LINE_HEIGHT",
-        "FONT_VARIATIONS"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3637",
-          "key": "169d72bb12cea28e7946c58195fba975b593653b",
-          "name": "number/40",
-          "collection": "primitive"
-        }
-      }
-    },
-    {
-      "id": "VariableID:14152:4016",
-      "key": "11f5515a43d9c5ce4f055b40ed418e8e5e6251b6",
-      "name": "line-height/52",
-      "resolvedType": "FLOAT",
-      "description": "",
-      "scopes": [
-        "LINE_HEIGHT",
-        "FONT_VARIATIONS"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3640",
-          "key": "84dffd3be375afc570646386733338d39a7949f0",
-          "name": "number/52",
+          "id": "VariableID:17053:618",
+          "key": "b067524472e9a71b898278df04b20d3c48406fc1",
+          "name": "number/44",
           "collection": "primitive"
         }
       }

@@ -1,0 +1,734 @@
+{
+ "_설명": "코드젠(get_design_context)이 SVG로 못 주는 노드 — PNG로 나오거나(select), 다축 변형·라이브 텍스트라 분기를 못 읽는 것(01_pms-lnb 전부). Figma Plugin API exportAsync({format:'SVG', svgOutlineText:true})로 받은 원본을 raw/에 두고 여기 적는다. extract-icons.py가 _meta.json에 합치며 **코드젠보다 우선**한다. box [0,0,20,20]이면 normalize가 viewBox(24 등)를 20 박스에 맞춰 축소한다. 파일 이름은 `<노드>_x.svg` — 코드젠 다운로드(`<노드>_<겹>.svg`)와 겹치지 않게 한다(겹치면 덮어써진다).",
+ "2853_1934": {
+  "cat": "00_edit",
+  "set": "select",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1934_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23"
+ },
+ "2853_1949": {
+  "cat": "00_edit",
+  "set": "select",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "2853_1949_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23"
+ },
+ "6424_12685": {
+  "cat": "01_pms-lnb",
+  "set": "onechart",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6424_12685_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6424_12819": {
+  "cat": "01_pms-lnb",
+  "set": "medical-alert",
+  "variant": "varient=red",
+  "layers": [
+   {
+    "file": "6424_12819_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6424_12821": {
+  "cat": "01_pms-lnb",
+  "set": "medical-alert",
+  "variant": "varient=gray",
+  "layers": [
+   {
+    "file": "6424_12821_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6424_12825": {
+  "cat": "01_pms-lnb",
+  "set": "medical-alert",
+  "variant": "varient=blue",
+  "layers": [
+   {
+    "file": "6424_12825_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6432_1304": {
+  "cat": "01_pms-lnb",
+  "set": "identification",
+  "variant": "varient=after-six-month, data=true",
+  "layers": [
+   {
+    "file": "6432_1304_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6432_1308": {
+  "cat": "01_pms-lnb",
+  "set": "identification",
+  "variant": "varient=default, data=true",
+  "layers": [
+   {
+    "file": "6432_1308_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6432_1312": {
+  "cat": "01_pms-lnb",
+  "set": "identification",
+  "variant": "varient=gray, data=false",
+  "layers": [
+   {
+    "file": "6432_1312_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6432_1350": {
+  "cat": "01_pms-lnb",
+  "set": "denture",
+  "variant": "varient=all, other=false, data=true",
+  "layers": [
+   {
+    "file": "6432_1350_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6434_1471": {
+  "cat": "01_pms-lnb",
+  "set": "denture",
+  "variant": "varient=all, other=true, data=true",
+  "layers": [
+   {
+    "file": "6434_1471_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6432_1354": {
+  "cat": "01_pms-lnb",
+  "set": "denture",
+  "variant": "varient=maxilla, other=false, data=true",
+  "layers": [
+   {
+    "file": "6432_1354_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6434_1476": {
+  "cat": "01_pms-lnb",
+  "set": "denture",
+  "variant": "varient=varient5, other=true, data=true",
+  "layers": [
+   {
+    "file": "6434_1476_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6432_1358": {
+  "cat": "01_pms-lnb",
+  "set": "denture",
+  "variant": "varient=mandible, other=false, data=true",
+  "layers": [
+   {
+    "file": "6432_1358_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6434_1481": {
+  "cat": "01_pms-lnb",
+  "set": "denture",
+  "variant": "varient=mandible, other=true, data=true",
+  "layers": [
+   {
+    "file": "6434_1481_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6434_1491": {
+  "cat": "01_pms-lnb",
+  "set": "denture",
+  "variant": "varient=varient7, other=false, data=false",
+  "layers": [
+   {
+    "file": "6434_1491_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6434_1507": {
+  "cat": "01_pms-lnb",
+  "set": "implant",
+  "variant": "varient=one, other=false, data=true",
+  "layers": [
+   {
+    "file": "6434_1507_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6434_1512": {
+  "cat": "01_pms-lnb",
+  "set": "implant",
+  "variant": "varient=one, other=true, data=true",
+  "layers": [
+   {
+    "file": "6434_1512_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6434_1517": {
+  "cat": "01_pms-lnb",
+  "set": "implant",
+  "variant": "varient=two, other=false, data=true",
+  "layers": [
+   {
+    "file": "6434_1517_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6434_1522": {
+  "cat": "01_pms-lnb",
+  "set": "implant",
+  "variant": "varient=two, other=true, data=true",
+  "layers": [
+   {
+    "file": "6434_1522_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6434_1537": {
+  "cat": "01_pms-lnb",
+  "set": "implant",
+  "variant": "varient=one, other=false, data=false",
+  "layers": [
+   {
+    "file": "6434_1537_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6434_1594": {
+  "cat": "01_pms-lnb",
+  "set": "scaler",
+  "variant": "data=true",
+  "layers": [
+   {
+    "file": "6434_1594_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6434_1602": {
+  "cat": "01_pms-lnb",
+  "set": "scaler",
+  "variant": "data=false",
+  "layers": [
+   {
+    "file": "6434_1602_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6430_13278": {
+  "cat": "01_pms-lnb",
+  "set": "memo",
+  "variant": "data=true",
+  "layers": [
+   {
+    "file": "6430_13278_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "6432_1295": {
+  "cat": "01_pms-lnb",
+  "set": "memo",
+  "variant": "data=false",
+  "layers": [
+   {
+    "file": "6432_1295_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (24x24 → 20 박스 축소)"
+ },
+ "2853_1229": {
+  "cat": "00_edit",
+  "set": "pencil",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1229_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "3489_12749": {
+  "cat": "00_edit",
+  "set": "pencil",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3489_12749_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "2853_1349": {
+  "cat": "00_edit",
+  "set": "pencil-thin",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1349_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "3489_12779": {
+  "cat": "00_edit",
+  "set": "pencil-thin",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3489_12779_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "2853_1447": {
+  "cat": "00_edit",
+  "set": "pen",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "2853_1447_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "3489_12808": {
+  "cat": "00_edit",
+  "set": "pen",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "3489_12808_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "4286_72847": {
+  "cat": "00_arrow",
+  "set": "overflow_indicator",
+  "variant": "Fill=on",
+  "layers": [
+   {
+    "file": "4286_72847_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "4286_72854": {
+  "cat": "00_arrow",
+  "set": "overflow_indicator",
+  "variant": "Fill=off",
+  "layers": [
+   {
+    "file": "4286_72854_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "4000_65977": {
+  "cat": "00_general",
+  "set": "plane",
+  "variant": "fill=on",
+  "layers": [
+   {
+    "file": "4000_65977_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "4000_65978": {
+  "cat": "00_general",
+  "set": "plane",
+  "variant": "fill=off",
+  "layers": [
+   {
+    "file": "4000_65978_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "6308_95": {
+  "cat": "01_pms",
+  "set": "pms/coin",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6308_95_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "6411_1041": {
+  "cat": "01_pms",
+  "set": "lab-case",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6411_1041_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "6411_1038": {
+  "cat": "01_pms",
+  "set": "infection",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6411_1038_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "6411_1049": {
+  "cat": "01_pms",
+  "set": "medication",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6411_1049_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "6411_1057": {
+  "cat": "01_pms",
+  "set": "reservation cell/질환",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6411_1057_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "6411_1130": {
+  "cat": "01_pms",
+  "set": "note",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6411_1130_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "6779_2": {
+  "cat": "01_pms",
+  "set": "tooth-arrow",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6779_2_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ },
+ "6779_15": {
+  "cat": "01_pms",
+  "set": "tooth-check",
+  "variant": "",
+  "layers": [
+   {
+    "file": "6779_15_x.svg",
+    "box": [
+     0.0,
+     0.0,
+     20.0,
+     20.0
+    ]
+   }
+  ],
+  "source": "exportAsync 2026-10-23 (코드젠 배치·PNG·뒤집힘 문제 — Figma 렌더 대조로 확인)"
+ }
+}

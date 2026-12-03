@@ -1,11 +1,11 @@
 <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g id="copy" clip-path="url(#clip0_6446_11375)">
+<g id="copy" clip-path="url(#clip0_0_486)">
 <g id="_area">
 </g>
-<path id="Vector" d="M14 5C14.5523 5 15 5.44772 15 6V16C15 16.5523 14.5523 17 14 17H3V6C3 5.44772 3.44772 5 4 5H14ZM15.5 3C16.3284 3 17 3.67157 17 4.5V14.5C17 14.7761 16.7761 15 16.5 15C16.2239 15 16 14.7761 16 14.5V4.5C16 4.22386 15.7761 4 15.5 4H5.5C5.22386 4 5 3.77614 5 3.5C5 3.22386 5.22386 3 5.5 3H15.5Z" fill="#1D1D1D"/>
+<path id="Vector" d="M14 5C14.5523 5 15 5.44772 15 6V16C15 16.5523 14.5523 17 14 17H4C3.44772 17 3 16.5523 3 16V6C3 5.44772 3.44772 5 4 5H14ZM15.5 3C16.3284 3 17 3.67157 17 4.5V14.5C17 14.7761 16.7761 15 16.5 15C16.2239 15 16 14.7761 16 14.5V4.5C16 4.22386 15.7761 4 15.5 4H5.5C5.22386 4 5 3.77614 5 3.5C5 3.22386 5.22386 3 5.5 3H15.5Z" fill="#1D1D1D"/>
 </g>
 <defs>
-<clipPath id="clip0_6446_11375">
+<clipPath id="clip0_0_486">
 <rect width="20" height="20" fill="white"/>
 </clipPath>
 </defs>

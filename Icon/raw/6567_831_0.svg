@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="flip_horizontal">
+<g id="_area">
+</g>
+<g id="Union">
+<path d="M10.5 17H9.5V3H10.5V17Z" fill="black"/>
+<path d="M8.66699 10.333L2 16.333V4.33301L8.66699 10.333ZM3 14.0869L7.17188 10.333L3 6.57812V14.0869Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+<path d="M18 16.333L11.333 10.333L18 4.33301V16.333ZM12.8271 10.333L17 14.0869V6.57812L12.8271 10.333Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+</g>
+</g>
+</svg>

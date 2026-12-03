@@ -71,6 +71,19 @@
    ]
   },
   {
+   "set": "select",
+   "variants": [
+    {
+     "variant": "Fill=on",
+     "file": "select-fill"
+    },
+    {
+     "variant": "Fill=off",
+     "file": "select"
+    }
+   ]
+  },
+  {
    "set": "bold",
    "variants": [
     {
@@ -106,6 +119,45 @@
     {
      "variant": "Fill=off",
      "file": "lasso"
+    }
+   ]
+  },
+  {
+   "set": "textarea",
+   "variants": [
+    {
+     "variant": "Fill=on",
+     "file": "textarea-fill"
+    },
+    {
+     "variant": "Fill=off",
+     "file": "textarea"
+    }
+   ]
+  },
+  {
+   "set": "flip_horizontal",
+   "variants": [
+    {
+     "variant": "Fill=on",
+     "file": "flip_horizontal-fill"
+    },
+    {
+     "variant": "Fill=off",
+     "file": "flip_horizontal"
+    }
+   ]
+  },
+  {
+   "set": "flip_vertical",
+   "variants": [
+    {
+     "variant": "Fill=on",
+     "file": "flip_vertical-fill"
+    },
+    {
+     "variant": "Fill=off",
+     "file": "flip_vertical"
     }
    ]
   },
@@ -227,19 +279,6 @@
    ]
   },
   {
-   "set": "highlighter",
-   "variants": [
-    {
-     "variant": "Fill=off",
-     "file": "highlighter"
-    },
-    {
-     "variant": "Fill=on",
-     "file": "highlighter-fill"
-    }
-   ]
-  },
-  {
    "set": "pencil",
    "variants": [
     {
@@ -314,6 +353,19 @@
     {
      "variant": "Fill=off",
      "file": "select-all"
+    }
+   ]
+  },
+  {
+   "set": "highlighter",
+   "variants": [
+    {
+     "variant": "Fill=off",
+     "file": "highlighter"
+    },
+    {
+     "variant": "Fill=on",
+     "file": "highlighter-fill"
     }
    ]
   },
@@ -402,6 +454,24 @@
     {
      "variant": "",
      "file": "pms-coin"
+    }
+   ]
+  },
+  {
+   "set": "tooth-arrow",
+   "variants": [
+    {
+     "variant": "",
+     "file": "tooth-arrow"
+    }
+   ]
+  },
+  {
+   "set": "tooth-check",
+   "variants": [
+    {
+     "variant": "",
+     "file": "tooth-check"
     }
    ]
   },
@@ -750,6 +820,19 @@
     {
      "variant": "Fill=off",
      "file": "pin"
+    }
+   ]
+  },
+  {
+   "set": "pin-off",
+   "variants": [
+    {
+     "variant": "Fill=on",
+     "file": "pin-off-fill"
+    },
+    {
+     "variant": "Fill=off",
+     "file": "pin-off"
     }
    ]
   },
@@ -1443,15 +1526,28 @@
    ]
   },
   {
-   "set": "check_circle",
+   "set": "check-circle",
    "variants": [
     {
      "variant": "Fill=on",
-     "file": "check_circle-fill"
+     "file": "check-circle-fill"
     },
     {
      "variant": "Fill=off",
-     "file": "check_circle"
+     "file": "check-circle"
+    }
+   ]
+  },
+  {
+   "set": "check-circle-off",
+   "variants": [
+    {
+     "variant": "Fill=on",
+     "file": "check-circle-off-fill"
+    },
+    {
+     "variant": "Fill=off",
+     "file": "check-circle-off"
     }
    ]
   },
@@ -1762,8 +1858,21 @@
      "file": "copy-fill"
     },
     {
-     "variant": "State=Selected",
-     "file": "copy-state-selected"
+     "variant": "Fill=off",
+     "file": "copy"
+    }
+   ]
+  },
+  {
+   "set": "paste",
+   "variants": [
+    {
+     "variant": "Fill=on",
+     "file": "paste-fill"
+    },
+    {
+     "variant": "Fill=off",
+     "file": "paste"
     }
    ]
   },
@@ -2589,6 +2698,19 @@
    ]
   },
   {
+   "set": "double-up-off",
+   "variants": [
+    {
+     "variant": "Fill=on",
+     "file": "double-up-off-fill"
+    },
+    {
+     "variant": "Fill=off",
+     "file": "double-up-off"
+    }
+   ]
+  },
+  {
    "set": "double-down",
    "variants": [
     {
@@ -2598,6 +2720,19 @@
     {
      "variant": "Fill=off",
      "file": "double-down"
+    }
+   ]
+  },
+  {
+   "set": "double-down-off",
+   "variants": [
+    {
+     "variant": "Fill=on",
+     "file": "double-down-off-fill"
+    },
+    {
+     "variant": "Fill=off",
+     "file": "double-down-off"
     }
    ]
   },
@@ -2929,6 +3064,23 @@
  ],
  "01_pms-lnb": [
   {
+   "set": "medical-alert",
+   "variants": [
+    {
+     "variant": "varient=red",
+     "file": "medical-alert-varient-red"
+    },
+    {
+     "variant": "varient=gray",
+     "file": "medical-alert-varient-gray"
+    },
+    {
+     "variant": "varient=blue",
+     "file": "medical-alert-varient-blue"
+    }
+   ]
+  },
+  {
    "set": "memo",
    "variants": [
     {
@@ -2938,6 +3090,81 @@
     {
      "variant": "data=false",
      "file": "memo-data-false"
+    }
+   ]
+  },
+  {
+   "set": "identification",
+   "variants": [
+    {
+     "variant": "varient=after-six-month, data=true",
+     "file": "identification-varient-after-six-month_data-true"
+    },
+    {
+     "variant": "varient=default, data=true",
+     "file": "identification-varient-default_data-true"
+    },
+    {
+     "variant": "varient=gray, data=false",
+     "file": "identification-varient-gray_data-false"
+    }
+   ]
+  },
+  {
+   "set": "denture",
+   "variants": [
+    {
+     "variant": "varient=all, other=false, data=true",
+     "file": "denture-varient-all_other-false_data-true"
+    },
+    {
+     "variant": "varient=all, other=true, data=true",
+     "file": "denture-varient-all_other-true_data-true"
+    },
+    {
+     "variant": "varient=maxilla, other=false, data=true",
+     "file": "denture-varient-maxilla_other-false_data-true"
+    },
+    {
+     "variant": "varient=varient5, other=true, data=true",
+     "file": "denture-varient-varient5_other-true_data-true"
+    },
+    {
+     "variant": "varient=mandible, other=false, data=true",
+     "file": "denture-varient-mandible_other-false_data-true"
+    },
+    {
+     "variant": "varient=mandible, other=true, data=true",
+     "file": "denture-varient-mandible_other-true_data-true"
+    },
+    {
+     "variant": "varient=varient7, other=false, data=false",
+     "file": "denture-varient-varient7_other-false_data-false"
+    }
+   ]
+  },
+  {
+   "set": "implant",
+   "variants": [
+    {
+     "variant": "varient=one, other=false, data=true",
+     "file": "implant-varient-one_other-false_data-true"
+    },
+    {
+     "variant": "varient=one, other=true, data=true",
+     "file": "implant-varient-one_other-true_data-true"
+    },
+    {
+     "variant": "varient=two, other=false, data=true",
+     "file": "implant-varient-two_other-false_data-true"
+    },
+    {
+     "variant": "varient=two, other=true, data=true",
+     "file": "implant-varient-two_other-true_data-true"
+    },
+    {
+     "variant": "varient=one, other=false, data=false",
+     "file": "implant-varient-one_other-false_data-false"
     }
    ]
   },
@@ -2955,11 +3182,11 @@
    ]
   },
   {
-   "set": "Group 5138598",
+   "set": "onechart",
    "variants": [
     {
      "variant": "",
-     "file": "Group-5138598"
+     "file": "onechart"
     }
    ]
   }

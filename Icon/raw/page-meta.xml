@@ -1,9 +1,9 @@
 <canvas id="2806:36607" name="icon" x="0" y="0" width="0" height="0">
-  <frame id="6126:12075" name="_area" x="-5535" y="448" width="87" height="60">
+  <frame id="6126:12075" name="_area" x="-5182" y="422" width="87" height="60">
     <symbol id="6125:12058" name="Property 1=area" x="20" y="20" width="20" height="20" />
     <symbol id="6130:16771" name="Property 1=guide" x="50" y="20" width="20" height="20" />
   </frame>
-  <frame id="6145:1736" name="00_edit" x="-4989" y="3261" width="1941" height="600">
+  <frame id="6145:1736" name="00_edit" x="-4989" y="3261" width="2130" height="600">
     <symbol id="3492:9629" name="Edit/colorpalette" x="62.5" y="20" width="20" height="20" />
     <symbol id="3492:9646" name="Edit/color-black" x="182.5" y="40" width="20" height="20" />
     <text id="2853:857" name=".caret-up" x="42" y="52" width="60" height="17" />
@@ -67,41 +67,56 @@
     <text id="2853:1807" name=".swap-horiz" x="658.5" y="184.754150390625" width="23" height="17" />
     <text id="2853:1808" name=".italic" x="757.64892578125" y="184.754150390625" width="64.70191192626953" height="17" />
     <text id="2853:1809" name=".lasso" x="877.64892578125" y="184.754150390625" width="64.70191192626953" height="17" />
-    <frame id="2853:1810" name="paragraph-right" x="20" y="111.755126953125" width="100" height="61">
-      <symbol id="2853:1811" name="Fill=on" x="20" y="20.48974609375" width="20" height="20" />
-      <symbol id="2853:1821" name="Fill=off" x="60" y="20.48974609375" width="20" height="20" />
+    <text id="6567:762" name=".lasso" x="997.64892578125" y="184.754150390625" width="64.70191192626953" height="17" />
+    <text id="6567:834" name=".lasso" x="1116" y="184.754150390625" width="71" height="17" />
+    <text id="6567:880" name=".lasso" x="1243" y="184.754150390625" width="56" height="17" />
+    <frame id="2853:1810" name="paragraph-right" x="20" y="111" width="102" height="62">
+      <symbol id="2853:1811" name="Fill=on" x="21" y="21" width="20" height="20" />
+      <symbol id="2853:1821" name="Fill=off" x="61" y="21" width="20" height="20" />
     </frame>
-    <frame id="2853:1851" name="paragraph-center" x="140" y="111.755126953125" width="100" height="61">
-      <symbol id="2853:1852" name="Fill=on" x="20" y="20.48974609375" width="20" height="20" />
-      <symbol id="2853:1862" name="Fill=off" x="60" y="20.48974609375" width="20" height="20" />
+    <frame id="2853:1851" name="paragraph-center" x="140" y="111" width="102" height="62">
+      <symbol id="2853:1852" name="Fill=on" x="21" y="21" width="20" height="20" />
+      <symbol id="2853:1862" name="Fill=off" x="61" y="21" width="20" height="20" />
     </frame>
-    <frame id="2853:1892" name="paragraph-left" x="260" y="111.755126953125" width="100" height="61">
-      <symbol id="2853:1893" name="Fill=on" x="20" y="20.48974609375" width="20" height="20" />
-      <symbol id="2853:1903" name="Fill=off" x="60" y="20.48974609375" width="20" height="20" />
+    <frame id="2853:1892" name="paragraph-left" x="260" y="111" width="102" height="62">
+      <symbol id="2853:1893" name="Fill=on" x="21" y="21" width="20" height="20" />
+      <symbol id="2853:1903" name="Fill=off" x="61" y="21" width="20" height="20" />
     </frame>
-    <frame id="2853:1933" name="select" x="500" y="111.755126953125" width="100" height="61">
-      <symbol id="2853:1934" name="Fill=on" x="20" y="20.48974609375" width="20" height="20" />
-      <symbol id="2853:1949" name="Fill=off" x="60" y="20.48974609375" width="20" height="20" />
+    <frame id="2853:1933" name="select" x="500" y="111" width="102" height="62">
+      <symbol id="2853:1934" name="Fill=on" x="21" y="21" width="20" height="20" />
+      <symbol id="2853:1949" name="Fill=off" x="61" y="21" width="20" height="20" />
     </frame>
-    <frame id="2853:1994" name="paragraph-justify" x="380" y="111.755126953125" width="100" height="61">
-      <symbol id="2853:1995" name="Fill=on" x="20" y="20.48974609375" width="20" height="20" />
-      <symbol id="2853:2005" name="Fill=off" x="60" y="20.48974609375" width="20" height="20" />
+    <frame id="2853:1994" name="paragraph-justify" x="380" y="111" width="102" height="62">
+      <symbol id="2853:1995" name="Fill=on" x="21" y="21" width="20" height="20" />
+      <symbol id="2853:2005" name="Fill=off" x="61" y="21" width="20" height="20" />
     </frame>
     <frame id="2853:2035" name="select-all" x="740" y="363.755126953125" width="100" height="61">
       <symbol id="2853:2036" name="Fill=on" x="20" y="20.48974609375" width="20" height="20" />
       <symbol id="2853:2046" name="Fill=off" x="60" y="20.48974609375" width="20" height="20" />
     </frame>
-    <frame id="2853:2117" name="bold" x="620" y="111.755126953125" width="100" height="61">
-      <symbol id="2853:2118" name="Fill=on" x="20" y="20.48974609375" width="20" height="20" />
-      <symbol id="2853:2125" name="Fill=off" x="60" y="20.48974609375" width="20" height="20" />
+    <frame id="2853:2117" name="bold" x="620" y="111" width="102" height="62">
+      <symbol id="2853:2118" name="Fill=on" x="21" y="21" width="20" height="20" />
+      <symbol id="2853:2125" name="Fill=off" x="61" y="21" width="20" height="20" />
     </frame>
-    <frame id="2853:2146" name="italic" x="740" y="111.755126953125" width="100" height="61">
-      <symbol id="2853:2147" name="Fill=on" x="20" y="20.48974609375" width="20" height="20" />
-      <symbol id="2853:2154" name="Fill=off" x="60" y="20.48974609375" width="20" height="20" />
+    <frame id="2853:2146" name="italic" x="740" y="111" width="102" height="62">
+      <symbol id="2853:2147" name="Fill=on" x="21" y="21" width="20" height="20" />
+      <symbol id="2853:2154" name="Fill=off" x="61" y="21" width="20" height="20" />
     </frame>
-    <frame id="2853:2175" name="lasso" x="860" y="111.755126953125" width="100" height="61">
-      <symbol id="2853:2176" name="Fill=on" x="20" y="20.48974609375" width="20" height="20" />
-      <symbol id="2853:2187" name="Fill=off" x="60" y="20.48974609375" width="20" height="20" />
+    <frame id="2853:2175" name="lasso" x="860" y="111" width="102" height="62">
+      <symbol id="2853:2176" name="Fill=on" x="21" y="21" width="20" height="20" />
+      <symbol id="2853:2187" name="Fill=off" x="61" y="21" width="20" height="20" />
+    </frame>
+    <frame id="6567:763" name="textarea" x="980" y="111" width="102" height="62">
+      <symbol id="6567:764" name="Fill=on" x="21" y="21" width="20" height="20" />
+      <symbol id="6567:773" name="Fill=off" x="61" y="21" width="20" height="20" />
+    </frame>
+    <frame id="6567:827" name="flip_horizontal" x="1100" y="111" width="102" height="62">
+      <symbol id="6567:828" name="Fill=on" x="21" y="21" width="20" height="20" />
+      <symbol id="6567:831" name="Fill=off" x="61" y="21" width="20" height="20" />
+    </frame>
+    <frame id="6567:881" name="flip_vertical" x="1220" y="111" width="102" height="62">
+      <symbol id="6567:882" name="Fill=on" x="21" y="21" width="20" height="20" />
+      <symbol id="6567:886" name="Fill=off" x="61" y="21" width="20" height="20" />
     </frame>
     <frame id="2853:2220" name="hand-draw" x="860" y="237.755126953125" width="100" height="61">
       <symbol id="2853:2221" name="Fill=on" x="20" y="20.48974609375" width="20" height="20" />
@@ -149,7 +164,7 @@
       <symbol id="2853:2509" name="Fill=off" x="60" y="20.48974609375" width="20" height="20" />
     </frame>
   </frame>
-  <frame id="6145:1722" name="00_window" x="-4989" y="2881" width="1941" height="90">
+  <frame id="6145:1722" name="00_window" x="-4989" y="2881" width="2130" height="90">
     <text id="2853:12453" name="minimize" x="20" y="52" width="45" height="18" />
     <text id="2853:12454" name="restore" x="145" y="52" width="35" height="18" />
     <text id="2853:12455" name="maximize" x="258.99072265625" y="52" width="47" height="18" />
@@ -159,7 +174,7 @@
     <symbol id="3910:64953" name="Window/maximize" x="272.5" y="20" width="20" height="20" />
     <symbol id="3910:64887" name="Window/restore" x="152.5" y="20" width="20" height="20" />
   </frame>
-  <frame id="6308:42" name="01_pms" x="-2804" y="422" width="1941" height="562">
+  <frame id="6308:42" name="01_pms" x="-2750" y="422" width="1941" height="379">
     <text id="6308:43" name="coin" x="44" y="89" width="21" height="18" />
     <text id="6414:1261" name="note" x="543" y="87" width="23" height="18" />
     <text id="6414:1265" name="medical" x="435" y="87" width="39" height="18" />
@@ -172,9 +187,13 @@
     <symbol id="6411:1049" name="medication" x="344" y="60" width="20.000003655803994" height="19.99999984110707" />
     <symbol id="6411:1057" name="reservation cell/질환" x="444" y="60" width="20.000003655803994" height="19.99999984110707" />
     <symbol id="6411:1130" name="note" x="544" y="60" width="20.000003655803994" height="19.99999984110707" />
+    <symbol id="6779:2" name="tooth-arrow" x="644" y="40" width="20" height="20" />
+    <symbol id="6779:15" name="tooth-check" x="744" y="40" width="20" height="20" />
+    <text id="6779:24" name="tooth-arrow" x="624" y="87" width="60" height="18" />
+    <text id="6779:25" name="tooth-check" x="724" y="87" width="60" height="18" />
   </frame>
   <boolean-operation id="6411:1033" name="Subtract" x="-2725.5" y="403.4996337890625" width="11.000596046447754" height="11.0009765625" hidden="true" />
-  <frame id="6145:1723" name="00_modal" x="-4989" y="3051" width="1941" height="130">
+  <frame id="6145:1723" name="00_modal" x="-4989" y="3051" width="2130" height="130">
     <text id="2853:12381" name="check" x="54" y="92" width="29" height="18" />
     <text id="2853:12382" name="alert" x="173.95166015625" y="92" width="23" height="18" />
     <text id="2853:12383" name="info" x="294.95166015625" y="92" width="20" height="18" />
@@ -201,37 +220,38 @@
       <symbol id="2853:40213" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
   </frame>
-  <frame id="6145:1725" name="00_general" x="-4989" y="881" width="1941" height="1920">
-    <text id="2853:3692" name=".search" x="52.540771484375" y="92" width="34.91849136352539" height="17" />
+  <frame id="6145:1725" name="00_general" x="-4989" y="881" width="2130" height="1920">
+    <text id="2853:3692" name=".search" x="52.541015625" y="92" width="34.91849136352539" height="17" />
     <text id="2853:3693" name=".mail" x="178.70263671875" y="92" width="22.594318389892578" height="17" />
     <text id="2853:3694" name=".recipient" x="286.37841796875" y="92" width="47.2426643371582" height="17" />
     <text id="2853:3695" name=".folder" x="413.56787109375" y="92" width="32.864463806152344" height="17" />
     <text id="2853:3696" name=".calendar" x="527.40576171875" y="92" width="45.188636779785156" height="17" />
     <text id="2853:3697" name=".Next_Reservation" x="625.83837890625" y="92" width="88.3232421875" height="17" />
-    <text id="2853:3698" name=".edit" x="780.243408203125" y="92" width="19.513275146484375" height="17" />
-    <text id="2853:3699" name=".address" x="889.459716796875" y="92" width="41.0805778503418" height="17" />
+    <text id="2853:3698" name=".edit" x="780.2431640625" y="92" width="19.513275146484375" height="17" />
+    <text id="2853:3699" name=".address" x="889.4599609375" y="92" width="41.0805778503418" height="17" />
     <text id="2856:20741" name=".home" x="1009.459716796875" y="92" width="41.0805778503418" height="17" />
     <text id="2853:3700" name=".Search_insurance" x="26.85205078125" y="211" width="87.29622650146484" height="17" />
     <text id="2853:3701" name=".setting" x="1128.47314453125" y="92" width="36.97251892089844" height="17" />
     <text id="2853:3703" name=".favorite" x="1249.459716796875" y="92" width="41.0805778503418" height="17" />
     <text id="2853:3704" name=".Check_tooth" x="159.16259765625" y="211" width="63.674896240234375" height="17" />
-    <text id="2853:3705" name=".bookmark" x="284.811279296875" y="211" width="52.37773513793945" height="17" />
-    <text id="2853:3706" name=".pin" x="422.783935546875" y="211" width="16.432231903076172" height="17" />
-    <text id="2853:3707" name=".stamp" x="654.56787109375" y="211" width="32.864463806152344" height="17" />
+    <text id="2853:3705" name=".bookmark" x="284.8115234375" y="211" width="52.37773513793945" height="17" />
+    <text id="2853:3706" name=".pin" x="422.7841796875" y="211" width="16.432231903076172" height="17" />
+    <text id="6497:805" name=".pin" x="533.7841796875" y="211" width="34" height="17" />
+    <text id="2853:3707" name=".stamp" x="773.56787109375" y="211" width="32.864463806152344" height="17" />
     <text id="2853:3708" name=".camera" x="40.728515625" y="448.998046875" width="39.02655029296875" height="17" />
     <text id="2853:3709" name=".Supervisor_message / message family" x="860" y="449" width="102.70144653320312" height="34" />
-    <text id="2853:3711" name=".tooth_mapping" x="29.432861328125" y="1045.998046875" width="81.13414001464844" height="17" />
+    <text id="2853:3711" name=".tooth_mapping" x="29.4326171875" y="1045.998046875" width="81.13414001464844" height="17" />
     <text id="2853:3712" name=".capture" x="989.432861328125" y="1404.98828125" width="81.13414001464844" height="17" />
-    <text id="2853:3713" name=".call" x="180.243408203125" y="1284.98828125" width="19.513275146484375" height="17" />
-    <text id="2853:3714" name=".textarea" x="169.459716796875" y="448.998046875" width="41.0805778503418" height="18" />
+    <text id="2853:3713" name=".call" x="180.2431640625" y="1284.98828125" width="19.513275146484375" height="17" />
+    <text id="2853:3714" name=".textarea" x="169.4599609375" y="448.998046875" width="41.0805778503418" height="18" />
     <text id="2853:3715" name=".Layout_setting" x="34" y="687.994140625" width="73.94503784179688" height="17" />
     <text id="2853:3716" name=".Docs_add" x="526.3515625" y="687.994140625" width="49.29669189453125" height="17" />
-    <text id="2853:3717" name=".link" x="59.729736328125" y="926.998046875" width="20.5402889251709" height="17" />
+    <text id="2853:3717" name=".link" x="59.7294921875" y="926.998046875" width="20.5402889251709" height="17" />
     <text id="2853:3718" name=".Call_outgoing" x="274.56787109375" y="1284.98828125" width="70.86399841308594" height="17" />
     <text id="2853:3719" name=".excel" x="297.162109375" y="448.998046875" width="25.67536163330078" height="17" />
     <text id="2853:3720" name=".lock" x="779.21630859375" y="568.99609375" width="21.567302703857422" height="18" />
-    <text id="2853:3721" name=".Docs_search" x="639.676025390625" y="687.994140625" width="62.64788055419922" height="17" />
-    <text id="2853:3722" name=".cut" x="540.7568359375" y="1045.998046875" width="18.48625946044922" height="17" />
+    <text id="2853:3721" name=".Docs_search" x="639.67578125" y="687.994140625" width="62.64788055419922" height="17" />
+    <text id="2853:3722" name=".cut" x="660.7568359375" y="1045.998046875" width="18.48625946044922" height="17" />
     <text id="2853:3723" name=".call_incoming" x="394.56787109375" y="1284.98828125" width="70.86399841308594" height="18" />
     <text id="2853:3724" name=".list_view" x="394.56787109375" y="1404.98828125" width="70.86399841308594" height="18" />
     <text id="3528:9582" name=".list_view" x="521.56787109375" y="1404.98828125" width="57" height="18" />
@@ -239,34 +259,34 @@
     <text id="2853:3725" name=".family" x="895" y="1404.98828125" width="30" height="18" />
     <text id="2853:3726" name=".docs_check" x="1004" y="687.994140625" width="56" height="18" />
     <text id="2853:3727" name=".grid_view" x="274.56787109375" y="1404.98828125" width="70.86399841308594" height="18" />
-    <text id="2853:3728" name=".two_view-open" x="388.406005859375" y="448.998046875" width="83.18817138671875" height="17" />
+    <text id="2853:3728" name=".two_view-open" x="388.40625" y="448.998046875" width="83.18817138671875" height="17" />
     <text id="2853:3729" name=".unlock" x="893.55419921875" y="568.99609375" width="33.891475677490234" height="18" />
     <text id="2853:3730" name=".Docs_setting" x="759.14892578125" y="687.994140625" width="64.70191192626953" height="17" />
-    <text id="2853:3731" name=".call_missed" x="520.216552734375" y="1284.98828125" width="59.566837310791016" height="17" />
-    <text id="2853:3732" name=".wifi" x="640.216552734375" y="1284.98828125" width="59.566837310791016" height="17" />
-    <text id="3068:11594" name=".wifi_off" x="760.216552734375" y="1284.98828125" width="59.566837310791016" height="17" />
-    <text id="2853:3734" name=".statics" x="880.216552734375" y="1284.988525390625" width="59.566837310791016" height="17" />
-    <text id="2853:3735" name=".print" x="538.67578125" y="211" width="24.648345947265625" height="17" />
+    <text id="2853:3731" name=".call_missed" x="520.216796875" y="1284.98828125" width="59.566837310791016" height="17" />
+    <text id="2853:3732" name=".wifi" x="640.216796875" y="1284.98828125" width="59.566837310791016" height="17" />
+    <text id="3068:11594" name=".wifi_off" x="760.216796875" y="1284.98828125" width="59.566837310791016" height="17" />
+    <text id="2853:3734" name=".statics" x="880.216796875" y="1284.988525390625" width="59.566837310791016" height="17" />
+    <text id="2853:3735" name=".print" x="657.67578125" y="211" width="24.648345947265625" height="17" />
     <text id="2853:3736" name=".two_view-close" x="511.48681640625" y="448.998046875" width="77.02608489990234" height="18" />
     <text id="3980:65334" name=".two_view-close" x="991" y="448.998046875" width="77.02608489990234" height="18" />
     <text id="4157:74313" name=".two_view-close" x="1112" y="448.998046875" width="77.02608489990234" height="18" />
     <text id="2853:3737" name=".shapes" x="171.513671875" y="687.994140625" width="36.97251892089844" height="17" />
-    <text id="2853:3738" name=".Monitor_setting" x="149.432861328125" y="1045.998046875" width="81.13414001464844" height="17" />
+    <text id="2853:3738" name=".Monitor_setting" x="149.4326171875" y="1045.998046875" width="81.13414001464844" height="17" />
     <text id="2853:3739" name=".Flip_horiz" x="165.865234375" y="1165.9921875" width="48.26968002319336" height="17" />
     <text id="2853:3740" name=".E_chart" x="651.513671875" y="448.998046875" width="36.97251892089844" height="17" />
-    <text id="2853:3741" name=".play" x="1260.21630859375" y="807.998046875" width="21.567302703857422" height="17" />
-    <text id="4448:11689" name=".play" x="1376" y="807.998046875" width="30" height="17" />
-    <text id="4448:11801" name=".play" x="1487" y="807.998046875" width="51" height="17" />
-    <text id="4448:11802" name=".play" x="1620" y="807.998046875" width="22" height="17" />
-    <text id="4448:11803" name=".play" x="1724" y="807.998046875" width="54" height="17" />
-    <text id="4448:11804" name=".play" x="1860" y="807.998046875" width="22" height="17" />
-    <text id="2853:3742" name=".image" x="294.081298828125" y="1045.998046875" width="31.837448120117188" height="17" />
-    <text id="2853:3743" name=".text_list" x="649.459716796875" y="1045.998046875" width="41.0805778503418" height="17" />
+    <text id="2853:3741" name=".play" x="1379.21630859375" y="807.998046875" width="21.567302703857422" height="17" />
+    <text id="4448:11689" name=".play" x="1495" y="807.998046875" width="30" height="17" />
+    <text id="4448:11801" name=".play" x="1606" y="807.998046875" width="51" height="17" />
+    <text id="4448:11802" name=".play" x="1739" y="807.998046875" width="22" height="17" />
+    <text id="4448:11803" name=".play" x="1843" y="807.998046875" width="54" height="17" />
+    <text id="4448:11804" name=".play" x="1979" y="807.998046875" width="22" height="17" />
+    <text id="2853:3742" name=".image" x="294.0810546875" y="1045.998046875" width="31.837448120117188" height="17" />
+    <text id="2853:3743" name=".text_list" x="769.4599609375" y="1045.998046875" width="41.0805778503418" height="17" />
     <text id="2853:3744" name=".thickness" x="765.3515625" y="448.998046875" width="49.29669189453125" height="17" />
     <text id="2853:3745" name=".Drag_pan" x="286.3515625" y="687.994140625" width="49.29669189453125" height="17" />
-    <text id="2853:3746" name=".table" x="776.13525390625" y="1045.998046875" width="27.729389190673828" height="17" />
-    <text id="2853:3747" name=".List_delete" x="647.797607421875" y="926.998046875" width="53.40475082397461" height="17" />
-    <text id="2853:3748" name=".visibility" x="1129.4327392578125" y="211" width="43.134605407714844" height="17" />
+    <text id="2853:3746" name=".table" x="896.13525390625" y="1045.998046875" width="27.729389190673828" height="17" />
+    <text id="2853:3747" name=".List_delete" x="647.7978515625" y="926.998046875" width="53.40475082397461" height="17" />
+    <text id="2853:3748" name=".visibility" x="1241.4326171875" y="211" width="57" height="17" />
     <text id="2853:3749" name=".add_circle" x="44.32470703125" y="806.998046875" width="51.35072326660156" height="18" />
     <text id="2853:3750" name=".talk" x="59.72998046875" y="1284.98828125" width="20.5402889251709" height="17" />
     <text id="2853:3751" name=".profile" x="54" y="1404.98828125" width="32" height="17" />
@@ -295,19 +315,19 @@
     <text id="2853:3758" name=".logout" x="773.5" y="1524.98828125" width="33" height="17" />
     <text id="2853:3759" name=".send" x="778" y="1404.98828125" width="24" height="17" />
     <text id="2853:3760" name=".filter" x="178.5" y="1404.98828125" width="23" height="17" />
-    <text id="2853:3761" name=".List_delete" x="883.297607421875" y="1045.998046875" width="53.40475082397461" height="17" />
-    <text id="2853:3762" name=".Stamp_done" x="759.16259765625" y="211" width="63.674896240234375" height="17" />
-    <text id="2853:3763" name=".voice" x="896.621826171875" y="211" width="28.756404876708984" height="17" />
-    <text id="2853:3764" name=".Mic_etc" x="1011.4866943359375" y="211" width="39.02655029296875" height="17" />
+    <text id="2853:3761" name=".List_delete" x="1003.2978515625" y="1045.998046875" width="53.40475082397461" height="17" />
+    <text id="2853:3762" name=".Stamp_done" x="878.16259765625" y="211" width="63.674896240234375" height="17" />
+    <text id="2853:3763" name=".voice" x="1015.621826171875" y="211" width="28.756404876708984" height="17" />
+    <text id="2853:3764" name=".Mic_etc" x="1130.48681640625" y="211" width="39.02655029296875" height="17" />
     <text id="2853:3765" name=".turnright" x="45.265625" y="330" width="47.2426643371582" height="17" />
     <text id="2853:3766" name=".turnleft" x="169.97314453125" y="330" width="40.05356216430664" height="17" />
-    <text id="2853:3767" name=".refresh" x="291.000244140625" y="330" width="37.999534606933594" height="17" />
+    <text id="2853:3767" name=".refresh" x="291" y="330" width="37.999534606933594" height="17" />
     <text id="2853:3768" name=".history" x="411.513671875" y="330" width="36.97251892089844" height="17" />
-    <text id="2853:3769" name=".Visibility_off" x="1240.1895751953125" y="211" width="61.62086486816406" height="17" />
-    <text id="2853:3770" name=".substract_circle" x="150.973388671875" y="806.998046875" width="78.0531005859375" height="18" />
-    <text id="2853:3771" name=".delete_circle" x="992.973388671875" y="806.998046875" width="78.0531005859375" height="18" />
-    <text id="2934:11096" name=".alert_circle" x="1112.973388671875" y="806.998046875" width="78.0531005859375" height="18" />
-    <text id="2853:3772" name=".check" x="295.581298828125" y="926.998046875" width="31.837448120117188" height="17" />
+    <text id="2853:3769" name=".Visibility_off" x="1359.189453125" y="211" width="61.62086486816406" height="17" />
+    <text id="2853:3770" name=".substract_circle" x="150.9736328125" y="806.998046875" width="78.0531005859375" height="18" />
+    <text id="2853:3771" name=".delete_circle" x="1111.973388671875" y="806.998046875" width="78.0531005859375" height="18" />
+    <text id="2934:11096" name=".alert_circle" x="1231.973388671875" y="806.998046875" width="78.0531005859375" height="18" />
+    <text id="2853:3772" name=".check" x="295.5810546875" y="926.998046875" width="31.837448120117188" height="17" />
     <text id="2853:3773" name=".reference" x="164.82470703125" y="926.998046875" width="51.35072326660156" height="17" />
     <text id="2853:3774" name=".Horiz_left" x="285.865234375" y="1165.9921875" width="48.26968002319336" height="17" />
     <text id="2853:3775" name=".change" x="530.48681640625" y="330" width="39.02655029296875" height="17" />
@@ -319,29 +339,31 @@
     <text id="4455:76942" name=".upload" x="765.99609375" y="329.998046875" width="52.37773513793945" height="17" />
     <text id="2853:3781" name=".tooth_system" x="154.56787109375" y="568.99609375" width="70.86399841308594" height="17" />
     <text id="2853:3782" name=".info_circle" x="405.32470703125" y="806.998046875" width="51.35072326660156" height="18" />
-    <text id="2853:3783" name=".disagree" x="530.90576171875" y="926.998046875" width="45.188636779785156" height="17" />
-    <text id="2853:3784" name=".Horiz_right" x="521.757080078125" y="1165.9921875" width="56.48579406738281" height="17" />
-    <text id="2853:3785" name=".Zoom_in" x="888.919189453125" y="329.998046875" width="44.16162109375" height="17" />
+    <text id="2853:3783" name=".disagree" x="531" y="931" width="45.188636779785156" height="17" />
+    <text id="2853:3784" name=".Horiz_right" x="521.7568359375" y="1165.9921875" width="56.48579406738281" height="17" />
+    <text id="2853:3785" name=".Zoom_in" x="888.9189453125" y="329.998046875" width="44.16162109375" height="17" />
     <text id="2853:3786" name=".save" x="298.189453125" y="568.99609375" width="23.6213321685791" height="17" />
     <text id="2853:3787" name=".check_circle" x="520.703125" y="806.998046875" width="60.59385299682617" height="18" />
+    <text id="6497:836" name=".check_circle" x="631.703125" y="806.998046875" width="76" height="18" />
     <text id="2853:3788" name=".block" x="1023.635498046875" y="927" width="27.729389190673828" height="17" />
-    <text id="2853:3789" name=".Vert_top" x="647.919189453125" y="1165.9921875" width="44.16162109375" height="17" />
+    <text id="2853:3789" name=".Vert_top" x="647.9189453125" y="1165.9921875" width="44.16162109375" height="17" />
     <text id="2853:3790" name=".Zoom_out" x="1004.8111572265625" y="329.998046875" width="52.37773513793945" height="17" />
     <text id="2853:3791" name=".Save_as" x="410.48681640625" y="568.99609375" width="39.02655029296875" height="17" />
-    <text id="2853:3792" name=".play_circle" x="643.7841796875" y="806.998046875" width="54.431766510009766" height="17" />
+    <text id="2853:3792" name=".play_circle" x="762.7841796875" y="806.998046875" width="54.431766510009766" height="17" />
     <text id="2853:3793" name=".Add" x="784.71630859375" y="926.998046875" width="21.567302703857422" height="17" />
     <text id="4280:72286" name=".Add" x="895.71630859375" y="926.998046875" width="41" height="17" />
     <text id="2853:3794" name=".Vert_center" x="760.72998046875" y="1165.9921875" width="58.53982162475586" height="17" />
     <text id="2853:3795" name=".More_horiz" x="1122.24365234375" y="329.998046875" width="57.51280975341797" height="17" />
     <text id="2853:3796" name=".tag_add" x="648.4326171875" y="568.99609375" width="43.134605407714844" height="17" />
-    <text id="2853:3797" name=".stop_circle" x="762.757080078125" y="806.998046875" width="56.48579406738281" height="17" />
+    <text id="2853:3797" name=".stop_circle" x="881.7568359375" y="806.998046875" width="56.48579406738281" height="17" />
     <text id="2853:3798" name=".Copy" x="416.64892578125" y="1045.998046875" width="26.702375411987305" height="17" />
+    <text id="6491:1745" name=".Copy" x="541" y="1045.998046875" width="26.702375411987305" height="17" />
     <text id="2853:3799" name=".Vert_bottom" x="877.64892578125" y="1165.9921875" width="64.70191192626953" height="17" />
     <text id="2853:3800" name=".More_vert" x="1245.32470703125" y="329.998046875" width="51.35072326660156" height="17" />
     <text id="6235:28" name=".More_vert" x="1485" y="329.998046875" width="51.35072326660156" height="17" />
     <text id="3757:9593" name=".More_vert" x="1365.3245849609375" y="329.998046875" width="51.35072326660156" height="17" />
-    <text id="2853:3801" name=".tag" x="540.243408203125" y="568.99609375" width="19.513275146484375" height="17" />
-    <text id="2853:3802" name=".pause_circle" x="880.176025390625" y="806.998046875" width="62.64788055419922" height="17" />
+    <text id="2853:3801" name=".tag" x="540.2431640625" y="568.99609375" width="19.513275146484375" height="17" />
+    <text id="2853:3802" name=".pause_circle" x="999.17578125" y="806.998046875" width="62.64788055419922" height="17" />
     <frame id="2853:3905" name="download" x="620" y="258" width="100" height="60">
       <symbol id="2853:3906" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:20485" name="Fill=off" x="60" y="20" width="20" height="20" />
@@ -378,11 +400,11 @@
       <symbol id="3757:9595" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="3757:9601" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:4203" name="visibility" x="1101" y="139" width="100" height="60">
+    <frame id="2853:4203" name="visibility" x="1220" y="139" width="100" height="60">
       <symbol id="2853:4204" name="Fill=on" x="20" y="40" width="20" height="20" />
       <symbol id="2898:20606" name="Fill=off" x="60" y="40" width="20" height="20" />
     </frame>
-    <frame id="2853:4285" name="visibility_off" x="1221" y="139" width="100" height="60">
+    <frame id="2853:4285" name="visibility_off" x="1340" y="139" width="100" height="60">
       <symbol id="2853:4286" name="Fill=on" x="20" y="40" width="20" height="20" />
       <symbol id="2898:20633" name="Fill=off" x="60" y="40" width="20" height="20" />
     </frame>
@@ -560,13 +582,17 @@
       <symbol id="2853:7172" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:20248" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
+    <frame id="6497:932" name="pin-off" x="500" y="139" width="100" height="60">
+      <symbol id="6497:933" name="Fill=on" x="20" y="20" width="20" height="20" />
+      <symbol id="6497:939" name="Fill=off" x="60" y="20" width="20" height="20" />
+    </frame>
     <frame id="2853:7229" name="bookmark" x="261" y="139" width="100" height="60">
       <symbol id="2853:7230" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:20227" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
     <frame id="2853:7263" name="search_insurance" x="20" y="139" width="101" height="60">
-      <symbol id="2853:7264" name="Fill=on" x="20.111083984375" y="20" width="20" height="20" />
-      <symbol id="2898:20140" name="Fill=off" x="60.111083984375" y="20" width="20" height="20" />
+      <symbol id="2853:7264" name="Fill=on" x="20.111328125" y="20" width="20" height="20" />
+      <symbol id="2898:20140" name="Fill=off" x="60.111328125" y="20" width="20" height="20" />
     </frame>
     <frame id="2853:7377" name="setting" x="1100" y="21" width="100" height="60">
       <symbol id="2853:7378" name="Fill=on" x="20" y="20" width="20" height="20" />
@@ -591,23 +617,23 @@
       <symbol id="2853:7514" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:20171" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:7689" name="print" x="501" y="139" width="100" height="60">
+    <frame id="2853:7689" name="print" x="620" y="139" width="100" height="60">
       <symbol id="2853:7690" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:20272" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:7779" name="stamp" x="621" y="139" width="100" height="60">
+    <frame id="2853:7779" name="stamp" x="740" y="139" width="100" height="60">
       <symbol id="2853:7780" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:20300" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:7861" name="stamp_done" x="741" y="139.001953125" width="100" height="60">
+    <frame id="2853:7861" name="stamp_done" x="860" y="139.001953125" width="100" height="60">
       <symbol id="2853:7862" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:20327" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:7943" name="voice" x="861" y="139" width="100" height="60">
+    <frame id="2853:7943" name="voice" x="980" y="139" width="100" height="60">
       <symbol id="2853:7944" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:20354" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:8058" name="mic_etc" x="981" y="139" width="100" height="60">
+    <frame id="2853:8058" name="mic_etc" x="1100" y="139" width="100" height="60">
       <symbol id="2853:8059" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:20379" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
@@ -667,7 +693,7 @@
       <symbol id="2853:9117" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:21103" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:9161" name="play" x="1221" y="736" width="100" height="60">
+    <frame id="2853:9161" name="play" x="1340" y="736" width="100" height="60">
       <symbol id="2853:9162" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:21130" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
@@ -681,7 +707,7 @@
     </frame>
     <frame id="2853:9341" name="docs_add" x="501" y="615.99609375" width="100" height="60">
       <symbol id="2853:9342" name="Fill=on" x="20" y="20" width="20" height="20" />
-      <symbol id="2898:21185" name="Fill=off" x="60" y="20" width="20" height="20" />
+      <symbol id="2898:21185" name="Fill=off" x="60" y="20.00390625" width="20" height="20" />
     </frame>
     <frame id="2853:9402" name="docs_search" x="621" y="615.99609375" width="100" height="60">
       <symbol id="2853:9403" name="Fill=on" x="20" y="20" width="20" height="20" />
@@ -691,26 +717,30 @@
       <symbol id="2853:9476" name="Fill=on" x="20.625" y="20" width="20" height="20" />
       <symbol id="2898:21252" name="Fill=off" x="60.625" y="20" width="20" height="20" />
     </frame>
-    <text id="2853:3710" name=".Docs_off" x="889.919189453125" y="687.994140625" width="44.16162109375" height="17" />
+    <text id="2853:3710" name=".Docs_off" x="889.9189453125" y="687.994140625" width="44.16162109375" height="17" />
     <frame id="2853:9247" name="docs_off" x="862" y="615.99609375" width="100" height="60">
       <symbol id="2853:9248" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:21280" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:9973" name="pause_circle" x="861" y="735" width="101" height="60">
+    <frame id="2853:9973" name="pause_circle" x="980" y="735" width="101" height="60">
       <symbol id="2853:9974" name="Fill=on" x="20.625" y="20" width="20" height="20" />
       <symbol id="2898:21479" name="Fill=off" x="60.6201171875" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:10002" name="stop_circle" x="741" y="735" width="100" height="60">
+    <frame id="2853:10002" name="stop_circle" x="860" y="735" width="100" height="60">
       <symbol id="2853:10003" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:21455" name="Fill=off" x="59.9951171875" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:10035" name="play_circle" x="621" y="735" width="100" height="60">
+    <frame id="2853:10035" name="play_circle" x="740" y="735" width="100" height="60">
       <symbol id="2853:10036" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:21431" name="Fill=off" x="59.9951171875" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:10068" name="check_circle" x="501" y="735" width="100" height="60">
+    <frame id="2853:10068" name="check-circle" x="501" y="735" width="100" height="60">
       <symbol id="2853:10069" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:21407" name="Fill=off" x="59.9951171875" y="20" width="20" height="20" />
+    </frame>
+    <frame id="6497:878" name="check-circle-off" x="621" y="735" width="100" height="60">
+      <symbol id="6497:879" name="Fill=on" x="20" y="20" width="20" height="20" />
+      <symbol id="6497:885" name="Fill=off" x="59.9951171875" y="20" width="20" height="20" />
     </frame>
     <frame id="2853:10101" name="info_circle" x="381" y="735" width="100" height="60">
       <symbol id="2853:10102" name="Fill=on" x="20" y="20" width="20" height="20" />
@@ -728,7 +758,7 @@
       <symbol id="6291:14" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="6291:21" name="Fill=off" x="56" y="21" width="20" height="20" />
     </frame>
-    <frame id="2853:10278" name="delete_circle" x="982" y="735" width="100" height="60">
+    <frame id="2853:10278" name="delete_circle" x="1101" y="735" width="100" height="60">
       <symbol id="2853:10279" name="Fill=on" x="20.0001220703125" y="20" width="20" height="20" />
       <symbol id="2898:21504" name="Fill=off" x="59.9952392578125" y="20" width="20" height="20" />
     </frame>
@@ -736,7 +766,7 @@
       <symbol id="2898:21334" name="Fill=off" x="60" y="20" width="20" height="20" />
       <symbol id="3997:65474" name="Fill=on" x="20" y="20" width="20" height="20" />
     </frame>
-    <frame id="2934:11097" name="alert_circle" x="1102" y="735" width="100" height="60">
+    <frame id="2934:11097" name="alert_circle" x="1221" y="735" width="100" height="60">
       <symbol id="2934:11098" name="Fill=on" x="20.0001220703125" y="20" width="20" height="20" />
       <symbol id="2934:11106" name="Fill=off" x="59.9952392578125" y="20" width="20" height="20" />
     </frame>
@@ -794,21 +824,21 @@
     </frame>
     <frame id="2853:11302" name="copy" x="380" y="974" width="100" height="60">
       <symbol id="2853:11303" name="Fill=on" x="20" y="20" width="20" height="20" />
-      <symbol id="2853:11310" name="State=Selected" x="60" y="20" width="20" height="20" />
+      <symbol id="2853:11310" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:11331" name="cut" x="500" y="974" width="100" height="60">
+    <frame id="2853:11331" name="cut" x="620" y="974" width="100" height="60">
       <symbol id="2853:11332" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:21818" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:11396" name="text_list" x="620" y="974" width="100" height="60">
+    <frame id="2853:11396" name="text_list" x="740" y="974" width="100" height="60">
       <symbol id="2853:11397" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:21851" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:11465" name="table" x="740" y="974" width="100" height="60">
+    <frame id="2853:11465" name="table" x="860" y="974" width="100" height="60">
       <symbol id="2853:11466" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2898:21881" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:11506" name="delete" x="860" y="974" width="100" height="60">
+    <frame id="2853:11506" name="delete" x="980" y="974" width="100" height="60">
       <symbol id="2853:11507" name="Fill=on" x="20.625" y="20" width="20" height="20" />
       <symbol id="2898:21907" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
@@ -888,23 +918,23 @@
       <symbol id="4000:65977" name="fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="4000:65978" name="fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="4398:75189" name="next" x="1581" y="736" width="100" height="60">
+    <frame id="4398:75189" name="next" x="1700" y="736" width="100" height="60">
       <symbol id="4398:75188" name="fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="4398:75529" name="fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="4398:75607" name="gotoend" x="1461" y="736" width="100" height="60">
+    <frame id="4398:75607" name="gotoend" x="1580" y="736" width="100" height="60">
       <symbol id="4398:75608" name="fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="4398:75870" name="fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="4448:11543" name="gotostart" x="1701" y="737" width="100" height="60">
+    <frame id="4448:11543" name="gotostart" x="1820" y="737" width="100" height="60">
       <symbol id="4448:11544" name="fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="4448:11551" name="fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="4398:75560" name="prev" x="1821" y="737" width="100" height="60">
+    <frame id="4398:75560" name="prev" x="1940" y="737" width="100" height="60">
       <symbol id="4398:75561" name="fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="4398:75568" name="fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="4448:11665" name="pause" x="1341" y="736" width="100" height="60">
+    <frame id="4448:11665" name="pause" x="1460" y="736" width="100" height="60">
       <symbol id="4448:11664" name="fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="4448:11666" name="fill=off" x="60" y="20" width="20" height="20" />
     </frame>
@@ -972,20 +1002,27 @@
       <symbol id="6142:2973" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="6142:2980" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
+    <frame id="6494:101" name="paste" x="504" y="974" width="100" height="60">
+      <symbol id="6494:102" name="Fill=on" x="20" y="20" width="20" height="20" />
+      <symbol id="6494:110" name="Fill=off" x="60" y="20" width="20" height="20" />
+    </frame>
   </frame>
-  <frame id="6145:1729" name="00_arrow" x="-4989" y="422" width="1941" height="379">
+  <instance id="6770:3347" name="search" x="-4846" y="831" width="20" height="20" />
+  <frame id="6145:1729" name="00_arrow" x="-4989" y="422" width="2130" height="379">
     <text id="2853:2865" name=".up" x="62.29736328125" y="92" width="15.405216217041016" height="17" />
     <text id="2853:2866" name=".down" x="175.1083984375" y="92" width="29.783418655395508" height="17" />
     <text id="2853:2867" name=".right" x="296.13525390625" y="92" width="27.729389190673828" height="17" />
     <text id="2853:2868" name=".left" x="420.243408203125" y="92" width="19.513275146484375" height="17" />
-    <text id="3828:52450" name=".up" x="1007.29736328125" y="92" width="44" height="17" />
-    <text id="3828:52451" name=".down" x="1120.1083984375" y="92" width="58" height="17" />
-    <text id="3828:52452" name=".right_circle" x="1242.13525390625" y="92" width="54" height="17" />
-    <text id="3828:52453" name=".left_circle" x="1366.243408203125" y="92" width="47" height="17" />
-    <text id="2853:2869" name=".double-up" x="522.2705078125" y="92" width="55.458778381347656" height="17" />
-    <text id="2853:2870" name=".double-down" x="634.56787109375" y="92" width="70.86399841308594" height="17" />
-    <text id="2853:2871" name=".double-right" x="757.135498046875" y="92" width="65.72892761230469" height="17" />
-    <text id="2853:2872" name=".double-left" x="880.72998046875" y="92" width="58.53982162475586" height="17" />
+    <text id="3828:52450" name=".up" x="1253.29736328125" y="92" width="43" height="17" />
+    <text id="3828:52451" name=".down" x="1365.1083984375" y="92" width="58" height="17" />
+    <text id="3828:52452" name=".right_circle" x="1487" y="92" width="54" height="17" />
+    <text id="3828:52453" name=".left_circle" x="1611.243408203125" y="92" width="47" height="17" />
+    <text id="2853:2869" name=".double-up" x="514.2705078125" y="92" width="70" height="17" />
+    <text id="6491:84" name=".double-up" x="632" y="92" width="71" height="17" />
+    <text id="2853:2870" name=".double-down" x="754.56787109375" y="92" width="70.86399841308594" height="17" />
+    <text id="6497:773" name=".double-down" x="867.56787109375" y="92" width="85" height="17" />
+    <text id="2853:2871" name=".double-right" x="1002.1357421875" y="92" width="65.72892761230469" height="17" />
+    <text id="2853:2872" name=".double-left" x="1125.72998046875" y="92" width="58.53982162475586" height="17" />
     <text id="2853:2873" name=".caret-up" x="47.405517578125" y="217" width="45.188636779785156" height="17" />
     <text id="2853:2874" name=".caret-down" x="159.189697265625" y="217" width="61.62086486816406" height="17" />
     <text id="2853:2875" name=".upward" x="49.973388671875" y="342" width="40.05356216430664" height="17" />
@@ -1016,24 +1053,24 @@
       <symbol id="2853:2980" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
     <text id="2853:2885" name=".downward" x="898.5" y="342" width="23" height="17" />
-    <text id="4350:74404" name=".downward" x="993" y="342" width="75" height="17" />
-    <text id="4350:74405" name=".downward" x="1116" y="342" width="68" height="17" />
+    <text id="4350:74404" name=".downward" x="995" y="342" width="70" height="17" />
+    <text id="4350:74405" name=".downward" x="1119" y="342" width="63" height="17" />
     <text id="2853:2886" name=".downward" x="282.2705078125" y="342" width="55.458778381347656" height="17" />
     <text id="2853:2887" name=".downward" x="402.2705078125" y="342" width="55.458778381347656" height="17" />
     <text id="2853:2888" name=".collapse" x="1001.24365234375" y="217" width="57.51280975341797" height="17" />
-    <frame id="3828:52454" name="up" x="980" y="20" width="100" height="60">
+    <frame id="3828:52454" name="up" x="1225" y="20" width="100" height="60">
       <symbol id="3828:52455" name="fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="3828:52461" name="fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="3828:52467" name="down" x="1100" y="20" width="100" height="60">
+    <frame id="3828:52467" name="down" x="1345" y="20" width="100" height="60">
       <symbol id="3828:52468" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="3828:52475" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="3828:52482" name="right" x="1220" y="20" width="100" height="60">
+    <frame id="3828:52482" name="right" x="1465" y="20" width="100" height="60">
       <symbol id="3828:52483" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="3828:52490" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="3828:52497" name="left" x="1340" y="20" width="100" height="60">
+    <frame id="3828:52497" name="left" x="1585" y="20" width="100" height="60">
       <symbol id="3828:52498" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="3828:52505" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
@@ -1041,15 +1078,23 @@
       <symbol id="2853:3002" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2853:3009" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:3030" name="double-down" x="620" y="20" width="100" height="60">
+    <frame id="6491:69" name="double-up-off" x="620" y="20" width="100" height="60">
+      <symbol id="6491:70" name="Fill=on" x="20" y="20" width="20" height="20" />
+      <symbol id="6491:75" name="Fill=off" x="60" y="20" width="20" height="20" />
+    </frame>
+    <frame id="2853:3030" name="double-down" x="740" y="20" width="100" height="60">
       <symbol id="2853:3031" name="Fill=on" x="20" y="20" width="20" height="20" />
       <symbol id="2853:3040" name="Fill=off" x="60" y="20" width="20" height="20" />
     </frame>
-    <frame id="2853:3067" name="double-right" x="740" y="20" width="100" height="60">
+    <frame id="6497:774" name="double-down-off" x="860" y="20" width="100" height="60">
+      <symbol id="6497:775" name="Fill=on" x="20" y="20" width="20" height="20" />
+      <symbol id="6497:780" name="Fill=off" x="60" y="20" width="20" height="20" />
+    </frame>
+    <frame id="2853:3067" name="double-right" x="985" y="20" width="100" height="60">
       <symbol id="2853:3068" name="Fill=off" x="60" y="40" width="20" height="20" />
       <symbol id="2853:3077" name="Fill=on" x="20" y="40" width="20" height="20" />
     </frame>
-    <frame id="2853:3104" name="double-left" x="860" y="20" width="100" height="60">
+    <frame id="2853:3104" name="double-left" x="1105" y="20" width="100" height="60">
       <symbol id="2853:3105" name="Fill=on" x="20" y="40" width="20" height="20" />
       <symbol id="2853:3113" name="Fill=off" x="60" y="40" width="20" height="20" />
     </frame>
@@ -1131,10 +1176,11 @@
     </frame>
     <vector id="4350:74295" name="Ellipse 1569" x="155" y="226" width="12" height="12" />
   </frame>
+  <frame id="6492:159" name="original" x="-1969.75" y="-2405.25" width="0" height="0" hidden="true" />
   <text id="6404:99" name="Title" x="-4989" y="252" width="429" height="90" />
-  <text id="6405:15" name="Title" x="-2804" y="252" width="369" height="90" />
-  <frame id="6434:1581" name="01_pms-lnb" x="-2804" y="1046" width="1941" height="464">
-    <symbol id="6424:12685" name="Group 5138598" x="244" y="60" width="24" height="24" />
+  <text id="6405:15" name="Title" x="-2750" y="252" width="369" height="90" />
+  <frame id="6434:1581" name="01_pms-lnb" x="-2750" y="881" width="1941" height="464">
+    <symbol id="6424:12685" name="onechart" x="244" y="60" width="24" height="24" />
     <text id="6424:12718" name="onechart" x="234" y="120" width="45" height="18" />
     <text id="6432:1302" name="memo" x="364" y="120" width="32" height="18" />
     <text id="6432:1348" name="identification" x="512" y="120" width="65" height="18" />
@@ -1176,8 +1222,34 @@
       <symbol id="6430:13278" name="data=true" x="20" y="20" width="24" height="24" />
       <symbol id="6432:1295" name="data=false" x="60" y="20" width="24" height="24" />
     </frame>
-    <rounded-rectangle id="6437:105" name="image 1" x="819" y="174" width="379" height="250" />
-    <rounded-rectangle id="6437:106" name="image 2" x="40" y="174" width="771" height="250" />
+  </frame>
+  <frame id="6544:695" name="Frame 1" x="-4434" y="90" width="690" height="281" hidden="true">
+    <instance id="6497:1437" name="FloatingActions" x="416" y="34" width="108" height="30" />
+    <instance id="6542:3704" name="FloatingActions" x="416" y="132" width="108" height="30" />
+    <instance id="6514:1803" name="FloatingActions" x="416" y="83" width="108" height="30" />
+    <instance id="6514:1889" name="FloatingActions" x="416" y="202" width="108" height="30" />
+    <instance id="6514:1846" name="FloatingActions" x="535" y="83" width="108" height="30" />
+    <instance id="6514:1890" name="FloatingActions" x="535" y="132" width="108" height="30" />
+    <instance id="6514:987" name="FloatingActions" x="27" y="34" width="160" height="30" />
+    <instance id="6542:3640" name="FloatingActions" x="27" y="132" width="160" height="30" />
+    <instance id="6514:1400" name="FloatingActions" x="27" y="83" width="160" height="30" />
+    <instance id="6514:1891" name="FloatingActions" x="27" y="213" width="160" height="30" />
+    <instance id="6514:1536" name="FloatingActions" x="209" y="83" width="160" height="30" />
+    <instance id="6514:1892" name="FloatingActions" x="209" y="132" width="160" height="30" />
+    <instance id="6514:1089" name="FloatingActions" x="209" y="34" width="160" height="30" />
+    <instance id="6497:1728" name="FloatingActions" x="535" y="34" width="108" height="30" />
+  </frame>
+  <frame id="6567:696" name=".textarea" x="-4291" y="3890" width="116" height="68" hidden="true">
+    <symbol id="6567:697" name="fill=on" x="20" y="20" width="28.000001907348633" height="28" />
+    <symbol id="6567:709" name="fill=off" x="68" y="20" width="28.000001907348633" height="28" />
+  </frame>
+  <frame id="6567:719" name=".flip_horizontal" x="-4155" y="3890" width="116" height="68" hidden="true">
+    <symbol id="6567:720" name="fill=on" x="20" y="20" width="28.000001907348633" height="28" />
+    <symbol id="6567:730" name="fill=off" x="68" y="20" width="28.000001907348633" height="28" />
+  </frame>
+  <frame id="6567:740" name=".flip_vertical" x="-4019" y="3890" width="116" height="68" hidden="true">
+    <symbol id="6567:741" name="fill=on" x="20" y="20" width="28.000001907348633" height="28" />
+    <symbol id="6567:751" name="fill=off" x="68" y="20" width="28.000001907348633" height="28" />
   </frame>
 </canvas>
 IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.

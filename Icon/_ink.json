@@ -59,6 +59,14 @@
 11.5,
 12.5
 ],
+"00_arrow/double-down-off-fill": [
+15,
+15
+],
+"00_arrow/double-down-off": [
+15,
+15
+],
 "00_arrow/double-down": [
 11,
 12
@@ -82,6 +90,14 @@
 "00_arrow/double-up-fill": [
 11.5,
 12.5
+],
+"00_arrow/double-up-off-fill": [
+15,
+15
+],
+"00_arrow/double-up-off": [
+15,
+15
 ],
 "00_arrow/double-up": [
 11,
@@ -287,6 +303,22 @@
 14,
 14
 ],
+"00_edit/flip_horizontal-fill": [
+16,
+14
+],
+"00_edit/flip_horizontal": [
+16,
+14
+],
+"00_edit/flip_vertical-fill": [
+14,
+16
+],
+"00_edit/flip_vertical": [
+14,
+16
+],
 "00_edit/fontcolor-fill": [
 14,
 14
@@ -336,7 +368,7 @@
 17.5
 ],
 "00_edit/highlighter-fill": [
-10,
+10.5,
 16.3
 ],
 "00_edit/highlighter": [
@@ -392,12 +424,12 @@
 12.5
 ],
 "00_edit/pen-2": [
-11.3,
-18
+10,
+16.5
 ],
 "00_edit/pen-fill-2": [
-11.3,
-18
+10,
+16.5
 ],
 "00_edit/pen-fill": [
 14,
@@ -408,24 +440,24 @@
 14
 ],
 "00_edit/pencil-2": [
-11.3,
-17.5
+10,
+16
 ],
 "00_edit/pencil-fill-2": [
-11.3,
-17.5
+10,
+16
 ],
 "00_edit/pencil-fill": [
 14,
 14
 ],
 "00_edit/pencil-thin-2": [
-11.3,
-17.5
+10,
+16
 ],
 "00_edit/pencil-thin-fill-2": [
-11.3,
-17.5
+10,
+16
 ],
 "00_edit/pencil-thin-fill": [
 14,
@@ -447,6 +479,14 @@
 14,
 14
 ],
+"00_edit/select-fill": [
+13.5,
+14.3
+],
+"00_edit/select": [
+13.5,
+14.3
+],
 "00_edit/strikethrough-fill": [
 14,
 13.5
@@ -454,6 +494,14 @@
 "00_edit/strikethrough": [
 14,
 13.5
+],
+"00_edit/textarea-fill": [
+16,
+16
+],
+"00_edit/textarea": [
+16,
+16
 ],
 "00_edit/underline-fill": [
 14,
@@ -623,6 +671,22 @@
 13.5,
 12.5
 ],
+"00_general/check-circle-fill": [
+16,
+16
+],
+"00_general/check-circle-off-fill": [
+16,
+16
+],
+"00_general/check-circle-off": [
+16,
+16
+],
+"00_general/check-circle": [
+16,
+16
+],
 "00_general/check-fill": [
 13.5,
 9.5
@@ -630,14 +694,6 @@
 "00_general/check": [
 13,
 9
-],
-"00_general/check_circle-fill": [
-16,
-16
-],
-"00_general/check_circle": [
-16,
-16
 ],
 "00_general/check_tooth-fill": [
 14.5,
@@ -651,7 +707,7 @@
 14,
 14
 ],
-"00_general/copy-state-selected": [
+"00_general/copy": [
 14.3,
 14.3
 ],
@@ -816,12 +872,12 @@
 0
 ],
 "00_general/excel-fill": [
-7,
-14.5
+14,
+14
 ],
 "00_general/excel": [
-7,
-14.5
+14,
+14
 ],
 "00_general/family-fill": [
 16,
@@ -1199,6 +1255,14 @@
 16,
 12
 ],
+"00_general/paste-fill": [
+14,
+16
+],
+"00_general/paste": [
+14,
+16
+],
 "00_general/pause-fill": [
 8,
 14
@@ -1219,17 +1283,25 @@
 14,
 14
 ],
+"00_general/pin-off-fill": [
+15,
+15
+],
+"00_general/pin-off": [
+15,
+15
+],
 "00_general/pin": [
-8.8,
-13
+14,
+14
 ],
 "00_general/plane-fill": [
 20,
-17
+17.5
 ],
 "00_general/plane": [
 20,
-17
+17.5
 ],
 "00_general/play-fill": [
 12,
@@ -1775,8 +1847,84 @@
 14,
 12.5
 ],
-"01_pms-lnb/Group-5138598": [
+"01_pms/tooth-arrow": [
+15.8,
+14.8
+],
+"01_pms/tooth-check": [
+15.8,
+14.8
+],
+"01_pms-lnb/denture-varient-all_other-false_data-true": [
 17,
+17
+],
+"01_pms-lnb/denture-varient-all_other-true_data-true": [
+17,
+17
+],
+"01_pms-lnb/denture-varient-mandible_other-false_data-true": [
+17,
+17
+],
+"01_pms-lnb/denture-varient-mandible_other-true_data-true": [
+17,
+17
+],
+"01_pms-lnb/denture-varient-maxilla_other-false_data-true": [
+17,
+17
+],
+"01_pms-lnb/denture-varient-varient5_other-true_data-true": [
+17,
+17
+],
+"01_pms-lnb/denture-varient-varient7_other-false_data-false": [
+17,
+17
+],
+"01_pms-lnb/identification-varient-after-six-month_data-true": [
+17,
+17
+],
+"01_pms-lnb/identification-varient-default_data-true": [
+17,
+17
+],
+"01_pms-lnb/identification-varient-gray_data-false": [
+17,
+17
+],
+"01_pms-lnb/implant-varient-one_other-false_data-false": [
+17,
+17
+],
+"01_pms-lnb/implant-varient-one_other-false_data-true": [
+17,
+17
+],
+"01_pms-lnb/implant-varient-one_other-true_data-true": [
+17,
+17
+],
+"01_pms-lnb/implant-varient-two_other-false_data-true": [
+17,
+17
+],
+"01_pms-lnb/implant-varient-two_other-true_data-true": [
+17,
+17
+],
+"01_pms-lnb/medical-alert-varient-blue": [
+18.5,
+17
+],
+"01_pms-lnb/medical-alert-varient-gray": [
+18.5,
+17
+],
+"01_pms-lnb/medical-alert-varient-red": [
+18.5,
 17
 ],
 "01_pms-lnb/memo-data-false": [
@@ -1787,12 +1935,16 @@
 17,
 17
 ],
+"01_pms-lnb/onechart": [
+17,
+17
+],
 "01_pms-lnb/scaler-data-false": [
-20,
-20
+17,
+17
 ],
 "01_pms-lnb/scaler-data-true": [
-20,
-20
+17,
+17
 ]
 }
