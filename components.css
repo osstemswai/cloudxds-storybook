@@ -1,5 +1,5 @@
 /* cloudXDS 컴포넌트 CSS — tools/build/build-components-css.py 생성물. 직접 고치지 않는다.
-   원본: Component/<이름>.md `## CSS` · a859920 · 2026-12-07 기준
+   원본: Component/<이름>.md `## CSS` · 815f4e6 · 2026-12-07 기준
    먼저 tokens.css를 링크한다. 아이콘은 Icon/sprite.svg#i-<카테고리>-<이름>. */
 
 /* ══ Button ══ */
@@ -145,6 +145,44 @@
 .fnav:hover:not(:disabled)  { background: var(--color-floating-nav-bg-hover);   border-color: var(--color-floating-nav-border-hover);   color: var(--color-floating-nav-icon-hover); }
 .fnav:active:not(:disabled) { background: var(--color-floating-nav-bg-pressed); border-color: var(--color-floating-nav-border-pressed); color: var(--color-floating-nav-icon-pressed); }
 .fnav:disabled              { cursor: default; background: var(--color-floating-nav-bg-disabled); border-color: transparent; color: var(--color-floating-nav-icon-disabled); }
+
+/* ══ ToggleButton ══ */
+.toggle-button {
+  position: relative;            /* FocusRing 기준 */
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  box-sizing: border-box;
+  padding: 0;
+  border: 0;
+  background: var(--color-bg-ghost-default);
+  color: var(--color-fg-neutral-mute);
+  cursor: pointer;
+}
+.toggle-button__icon { flex: none; display: block; fill: currentColor; }
+.toggle-button[aria-pressed="false"] .toggle-button__icon[data-fill="on"],
+.toggle-button[aria-pressed="true"] .toggle-button__icon[data-fill="off"] { display: none; }
+
+.toggle-button[data-size="xs"] { width: var(--number-size-xs); height: var(--number-size-xs); border-radius: var(--number-radius-sm); }
+.toggle-button[data-size="sm"] { width: var(--number-size-sm); height: var(--number-size-sm); border-radius: var(--number-radius-sm); }
+.toggle-button[data-size="md"] { width: var(--number-size-md); height: var(--number-size-md); border-radius: var(--number-radius-sm); }
+.toggle-button[data-size="xl"] { width: var(--number-size-xl); height: var(--number-size-xl); border-radius: var(--number-radius-md); }
+
+.toggle-button[data-size="xs"] .toggle-button__icon,
+.toggle-button[data-size="sm"] .toggle-button__icon,
+.toggle-button[data-size="md"] .toggle-button__icon { width: var(--number-size-2xs); height: var(--number-size-2xs); }
+.toggle-button[data-size="xl"] .toggle-button__icon { width: var(--number-size-xs); height: var(--number-size-xs); }
+
+/* 임시 — color/palette/yellow/fg-icon 이 레포에 들어오면 그 이름으로 바꿉니다 */
+.toggle-button[data-type="favorite"][aria-pressed="true"] { color: var(--color-yellow-400); }
+.toggle-button[data-type="like"][aria-pressed="true"]     { color: var(--color-palette-red-fg); }
+.toggle-button[data-type="bookmark"][aria-pressed="true"] { color: var(--color-palette-blue-fg); }
+
+.toggle-button:hover:not(:disabled)  { background: var(--color-bg-ghost-hover); }
+.toggle-button:active:not(:disabled) { background: var(--color-bg-ghost-pressed); }
+.toggle-button[data-type]:disabled   { cursor: default; color: var(--color-fg-disabled); }
 
 /* ══ FocusRing ══ */
 .focus-ring {
