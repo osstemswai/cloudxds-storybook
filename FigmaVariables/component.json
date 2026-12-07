@@ -17,7 +17,7 @@
       ]
     }
   },
-  "count": 1689,
+  "count": 1729,
   "variables": [
     {
       "id": "VariableID:14750:284",
@@ -4858,77 +4858,6 @@
       }
     },
     {
-      "id": "VariableID:18307:19",
-      "key": "f0aaa97ea68167df645183825b003862bc0fa085",
-      "name": "color/exam-result/card/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-card-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3689",
-          "key": "4d5c8dbef1501b86874da2b68fb61e3338ae222d",
-          "name": "color/bg/surface/surface01",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18316:3",
-      "key": "6b50099c754b9c523177dc76e47a231fcb3fbef2",
-      "name": "color/exam-result/card/bg/default",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-card-bg-default)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3689",
-          "key": "4d5c8dbef1501b86874da2b68fb61e3338ae222d",
-          "name": "color/bg/surface/surface01",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18307:20",
-      "key": "7b0840ea7dba2a61c55a00f3efcf169c831dbb20",
-      "name": "color/exam-result/card/border/default",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "STROKE_COLOR"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-card-border-default)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14175:17951",
-          "key": "bdb154a08e2475f0b7ec4c09301555dc849754d1",
-          "name": "color/border/neutral-subtle",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
       "id": "VariableID:18307:21",
       "key": "822772dfae7eaaf9ad021bacd6a5c8c6c25c767a",
       "name": "color/exam-result/card/selected/border/default",
@@ -5040,52 +4969,6 @@
           "id": "VariableID:14152:3685",
           "key": "801b816d543893658ee307741c9e87274d3429d4",
           "name": "color/fg/neutral-strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18307:22",
-      "key": "e5bd57fa4bcc59aa01ae3987ac5c1afb043934a6",
-      "name": "color/exam-result/header/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-header-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3685",
-          "key": "801b816d543893658ee307741c9e87274d3429d4",
-          "name": "color/fg/neutral-strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18307:23",
-      "key": "01a5ed9a6e0cb6aa2bf1d9bec503ea0664c3802c",
-      "name": "color/exam-result/label/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-label-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3686",
-          "key": "09908ce5f1bec6b070791ab38009af3d755d7a20",
-          "name": "color/fg/neutral-subtle",
           "collection": "semantic"
         }
       }
@@ -5209,29 +5092,6 @@
       }
     },
     {
-      "id": "VariableID:18238:20",
-      "key": "1693dcb9b988d5397b7135a17bdd992aefc27f22",
-      "name": "color/exam-result/severity/high/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-severity-high-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4249",
-          "key": "42fb14bb8ecb07001189c41c722190f45e595c2d",
-          "name": "color/fg/positive",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
       "id": "VariableID:18238:15",
       "key": "8a04b7ab07a60bbfd9b43a415e4d57ce082e9e42",
       "name": "color/exam-result/severity/low/bg",
@@ -5251,29 +5111,6 @@
           "id": "VariableID:14189:4515",
           "key": "880a85cf9b45ffeb971f75ba7e6d18e3445b3fb6",
           "name": "color/bg/critical/strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:16",
-      "key": "65bc113e39db4c6250b10084d3cd082248a9caca",
-      "name": "color/exam-result/severity/low/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-severity-low-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3682",
-          "key": "f5431015437ae0882a50b1633f77b5b8a976fe3e",
-          "name": "color/fg/critical",
           "collection": "semantic"
         }
       }
@@ -5303,291 +5140,9 @@
       }
     },
     {
-      "id": "VariableID:18238:18",
-      "key": "e8d04283f891eb002762559d120a5912ab876d08",
-      "name": "color/exam-result/severity/medium/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-severity-medium-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4247",
-          "key": "90a5e66f72b225d1e3a3b5436bcda74176bffae2",
-          "name": "color/fg/warning",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18316:12",
-      "key": "295dfc466b04e96b388ba70219e7f36b1b54963b",
-      "name": "color/exam-result/status/action/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-status-action-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4515",
-          "key": "880a85cf9b45ffeb971f75ba7e6d18e3445b3fb6",
-          "name": "color/bg/critical/strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18316:13",
-      "key": "1108cea186601d2d765c2d0cdc11935ad2411cd7",
-      "name": "color/exam-result/status/action/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-status-action-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3684",
-          "key": "796c2825b0e988076d63a225ade6bb9baf53d764",
-          "name": "color/fg/inverted",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18316:10",
-      "key": "f2c59fe85ec3ffe1551bc9ca61c7b73c74cc694b",
-      "name": "color/exam-result/status/high/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-status-high-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4512",
-          "key": "d37532e53ae8b17ab42faf513bf2b952c99ca345",
-          "name": "color/bg/positive/strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18316:8",
-      "key": "f2fc1d62e0ac90bcd0ebb0b669b7f5e1af1f5fd1",
-      "name": "color/exam-result/status/low/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-status-low-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4515",
-          "key": "880a85cf9b45ffeb971f75ba7e6d18e3445b3fb6",
-          "name": "color/bg/critical/strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18316:9",
-      "key": "8d302411b66c2eedb1446e46bac04a53da168b77",
-      "name": "color/exam-result/status/medium/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-status-medium-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4514",
-          "key": "fe33e094de4a39568b5fd6a4fabe3b7f92db5853",
-          "name": "color/bg/warning/strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18307:28",
-      "key": "09bff98b5c09a1b185e6e8b3518bfac83de3bedf",
-      "name": "color/exam-result/status/negative/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-status-negative-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4517",
-          "key": "1367dcf59d25c7e4d3b250fb2e7e745fb3f3c4fd",
-          "name": "color/bg/critical/subtle",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18307:29",
-      "key": "16de5c5aa61a1553f4373d79f7298a29c8e13f46",
-      "name": "color/exam-result/status/negative/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-status-negative-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3682",
-          "key": "f5431015437ae0882a50b1633f77b5b8a976fe3e",
-          "name": "color/fg/critical",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18307:26",
-      "key": "7e4f853d03497adcb4083ba14cb20f0a35efaa0f",
-      "name": "color/exam-result/status/positive/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-status-positive-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3655",
-          "key": "df7e032f5d177cf6589a0148b3bc2eacd8b6d6a9",
-          "name": "color/bg/brand/subtle/default",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18307:27",
-      "key": "60d538c9e06c4f752550c6133d2153130fc9314d",
-      "name": "color/exam-result/status/positive/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-status-positive-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3681",
-          "key": "fdbc168c7469919212cc5b49252277d13d7e5fe7",
-          "name": "color/fg/brand",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18316:11",
-      "key": "4a71387ffad08f4858fac763109109de75146af7",
-      "name": "color/exam-result/status/strong/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-status-strong-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3684",
-          "key": "796c2825b0e988076d63a225ade6bb9baf53d764",
-          "name": "color/fg/inverted",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18307:30",
-      "key": "fc6c815f62c81e107d1b21c39843d39c4c18ba0f",
-      "name": "color/exam-result/status/text/inverted",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-status-text-inverted)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3684",
-          "key": "796c2825b0e988076d63a225ade6bb9baf53d764",
-          "name": "color/fg/inverted",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
       "id": "VariableID:18330:126",
       "key": "7d2e54ca1006ac63e964c9be367dd0c3ebb09c5b",
-      "name": "color/exam-result/tooth-card/action/bg",
+      "name": "color/exam-result/status-badge/icon/bg",
       "resolvedType": "COLOR",
       "description": "",
       "scopes": [
@@ -5596,7 +5151,7 @@
       ],
       "hiddenFromPublishing": false,
       "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-card-action-bg)"
+        "WEB": "var(--color-exam-result-status-badge-icon-bg)"
       },
       "valuesByMode": {
         "light": {
@@ -5611,7 +5166,7 @@
     {
       "id": "VariableID:18330:127",
       "key": "ff82902827889714ab3afb235940167db6a6303e",
-      "name": "color/exam-result/tooth-card/action/text",
+      "name": "color/exam-result/status-badge/icon/text",
       "resolvedType": "COLOR",
       "description": "",
       "scopes": [
@@ -5619,7 +5174,7 @@
       ],
       "hiddenFromPublishing": false,
       "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-card-action-text)"
+        "WEB": "var(--color-exam-result-status-badge-icon-text)"
       },
       "valuesByMode": {
         "light": {
@@ -5694,9 +5249,9 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:18149:4",
-          "key": "b385f3130307a384d78b92f40b2c40073376f54f",
-          "name": "color/border/selected/neutral",
+          "id": "VariableID:20126:5",
+          "key": "00a3aaca699f01ae57189329f56d61a737dc4b5d",
+          "name": "color/border/selected/brand",
           "collection": "semantic"
         }
       }
@@ -5728,7 +5283,7 @@
     {
       "id": "VariableID:18330:124",
       "key": "3292c3fb651f323fb67bec58744687d588aa2228",
-      "name": "color/exam-result/tooth-card/risk/high/bg",
+      "name": "color/exam-result/status-badge/high/bg",
       "resolvedType": "COLOR",
       "description": "",
       "scopes": [
@@ -5737,7 +5292,7 @@
       ],
       "hiddenFromPublishing": false,
       "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-card-risk-high-bg)"
+        "WEB": "var(--color-exam-result-status-badge-high-bg)"
       },
       "valuesByMode": {
         "light": {
@@ -5752,7 +5307,7 @@
     {
       "id": "VariableID:18330:122",
       "key": "a43157e7e324af47247bf79bf54905f63ec9ab28",
-      "name": "color/exam-result/tooth-card/risk/low/bg",
+      "name": "color/exam-result/status-badge/low/bg",
       "resolvedType": "COLOR",
       "description": "",
       "scopes": [
@@ -5761,7 +5316,7 @@
       ],
       "hiddenFromPublishing": false,
       "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-card-risk-low-bg)"
+        "WEB": "var(--color-exam-result-status-badge-low-bg)"
       },
       "valuesByMode": {
         "light": {
@@ -5776,7 +5331,7 @@
     {
       "id": "VariableID:18330:123",
       "key": "4c5e34fc3436378b28b28c6e0f903d46403647c2",
-      "name": "color/exam-result/tooth-card/risk/medium/bg",
+      "name": "color/exam-result/status-badge/medium/bg",
       "resolvedType": "COLOR",
       "description": "",
       "scopes": [
@@ -5785,14 +5340,14 @@
       ],
       "hiddenFromPublishing": false,
       "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-card-risk-medium-bg)"
+        "WEB": "var(--color-exam-result-status-badge-medium-bg)"
       },
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14434:291",
-          "key": "dd6e9005142cf48ba8941dc42e936d31da0431a9",
-          "name": "color/palette/yellow/bg-strong/default",
+          "id": "VariableID:21627:7",
+          "key": "ec364e61977849689a7e544bb34a4583a15290b9",
+          "name": "color/palette/chartreuse/bg-subtle/pressed",
           "collection": "semantic"
         }
       }
@@ -5800,7 +5355,7 @@
     {
       "id": "VariableID:18330:125",
       "key": "4a8db9b65536b9de9a80c06eaa0bf7d6e503423d",
-      "name": "color/exam-result/tooth-card/risk/text",
+      "name": "color/exam-result/status-badge/text/inverted",
       "resolvedType": "COLOR",
       "description": "",
       "scopes": [
@@ -5808,7 +5363,7 @@
       ],
       "hiddenFromPublishing": false,
       "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-card-risk-text)"
+        "WEB": "var(--color-exam-result-status-badge-text-inverted)"
       },
       "valuesByMode": {
         "light": {
@@ -5823,7 +5378,7 @@
     {
       "id": "VariableID:18330:120",
       "key": "d9907b6b36253fd22234e62510fe1a50040ce737",
-      "name": "color/exam-result/tooth-card/status/negative/bg",
+      "name": "color/exam-result/status-badge/negative/bg",
       "resolvedType": "COLOR",
       "description": "",
       "scopes": [
@@ -5832,14 +5387,14 @@
       ],
       "hiddenFromPublishing": false,
       "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-card-status-negative-bg)"
+        "WEB": "var(--color-exam-result-status-badge-negative-bg)"
       },
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14434:298",
-          "key": "6ccbb6aff8c0bed58a1fe77c7ad8580ab7722487",
-          "name": "color/palette/pink/bg-subtle/default",
+          "id": "VariableID:14434:286",
+          "key": "ab6a950e3405d64850ccaa6af055fa397bca351a",
+          "name": "color/palette/red/bg-subtle/default",
           "collection": "semantic"
         }
       }
@@ -5847,7 +5402,7 @@
     {
       "id": "VariableID:18330:121",
       "key": "ab38076ff5db5e1cb7787ef396eec787900a6db9",
-      "name": "color/exam-result/tooth-card/status/negative/text",
+      "name": "color/exam-result/status-badge/negative/text",
       "resolvedType": "COLOR",
       "description": "",
       "scopes": [
@@ -5855,14 +5410,14 @@
       ],
       "hiddenFromPublishing": false,
       "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-card-status-negative-text)"
+        "WEB": "var(--color-exam-result-status-badge-negative-text)"
       },
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14433:309",
-          "key": "cf41f05e82498a2421c18efaf85528942b85bf2b",
-          "name": "color/palette/pink/fg-contrast",
+          "id": "VariableID:14430:287",
+          "key": "76fdf7da698c28ed8325d2780c3b3e4dd60cba3b",
+          "name": "color/palette/red/fg-contrast",
           "collection": "semantic"
         }
       }
@@ -5870,7 +5425,7 @@
     {
       "id": "VariableID:18330:118",
       "key": "0d31e69985088e18bbb6da8943d88edfd024de1e",
-      "name": "color/exam-result/tooth-card/status/positive/bg",
+      "name": "color/exam-result/status-badge/positive/bg",
       "resolvedType": "COLOR",
       "description": "",
       "scopes": [
@@ -5879,14 +5434,14 @@
       ],
       "hiddenFromPublishing": false,
       "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-card-status-positive-bg)"
+        "WEB": "var(--color-exam-result-status-badge-positive-bg)"
       },
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14434:294",
-          "key": "6c40f07b0d029225cfc66e5e14b74fa2dced9079",
-          "name": "color/palette/cyan/bg-subtle/default",
+          "id": "VariableID:19996:3",
+          "key": "baa03cd8d222314a9bd3d30e8fa800d3bf9be13f",
+          "name": "color/palette/blue/bg-subtle/default",
           "collection": "semantic"
         }
       }
@@ -5894,7 +5449,7 @@
     {
       "id": "VariableID:18330:119",
       "key": "23d800b204372acee53d984c1c583bb004c9afee",
-      "name": "color/exam-result/tooth-card/status/positive/text",
+      "name": "color/exam-result/status-badge/positive/text",
       "resolvedType": "COLOR",
       "description": "",
       "scopes": [
@@ -5902,14 +5457,14 @@
       ],
       "hiddenFromPublishing": false,
       "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-card-status-positive-text)"
+        "WEB": "var(--color-exam-result-status-badge-positive-text)"
       },
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14433:301",
-          "key": "af1c9db02981aa33901a976e584528469f53b751",
-          "name": "color/palette/cyan/fg-contrast",
+          "id": "VariableID:19996:6",
+          "key": "c8d63db7c47d0b489ab0cc9a9043f5c3cdbe700f",
+          "name": "color/palette/blue/fg-contrast",
           "collection": "semantic"
         }
       }
@@ -5979,238 +5534,6 @@
           "id": "VariableID:14189:45027",
           "key": "a43cc2b6b9df7e92d3690baf1f5258e0d619140f",
           "name": "color/fg/link",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:3",
-      "key": "7768c0f1f49590aa84611c4b3fb46fd15e37216d",
-      "name": "color/exam-result/tooth-cell/bg/default",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-cell-bg-default)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3671",
-          "key": "059e4573c96acb574395f73a8e0fdfd1eecc4406",
-          "name": "color/bg/white/default",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:4",
-      "key": "9deca2be4b641c932355af2a295ff86dde87f3ab",
-      "name": "color/exam-result/tooth-cell/border/default",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "STROKE_COLOR"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-cell-border-default)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14175:17951",
-          "key": "bdb154a08e2475f0b7ec4c09301555dc849754d1",
-          "name": "color/border/neutral-subtle",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:5",
-      "key": "aacfc442857720917e4b633da1d1096686c8420d",
-      "name": "color/exam-result/tooth-cell/selected/border/default",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "STROKE_COLOR"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-cell-selected-border-default)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:18149:4",
-          "key": "b385f3130307a384d78b92f40b2c40073376f54f",
-          "name": "color/border/selected/neutral",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:9",
-      "key": "5326baddbb314455702af1e78aa20235cd2111d1",
-      "name": "color/exam-result/tooth-cell/input/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-cell-input-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3671",
-          "key": "059e4573c96acb574395f73a8e0fdfd1eecc4406",
-          "name": "color/bg/white/default",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:10",
-      "key": "121ed3907e926609f7e2e018dbc2600523958972",
-      "name": "color/exam-result/tooth-cell/input/border",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "STROKE_COLOR"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-cell-input-border)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14175:17951",
-          "key": "bdb154a08e2475f0b7ec4c09301555dc849754d1",
-          "name": "color/border/neutral-subtle",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:7",
-      "key": "6daf654a1ca0ce04240c03e1d0ac473141677396",
-      "name": "color/exam-result/tooth-cell/text/label",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-cell-text-label)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3686",
-          "key": "09908ce5f1bec6b070791ab38009af3d755d7a20",
-          "name": "color/fg/neutral-subtle",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:6",
-      "key": "84f51b4505e98d370f456e441992b745bba6513a",
-      "name": "color/exam-result/tooth-cell/text/tooth-number",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-cell-text-tooth-number)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3685",
-          "key": "801b816d543893658ee307741c9e87274d3429d4",
-          "name": "color/fg/neutral-strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:8",
-      "key": "5c521eedc46d7170da4994668c8e3c7d5e300d79",
-      "name": "color/exam-result/tooth-cell/text/value",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-tooth-cell-text-value)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3685",
-          "key": "801b816d543893658ee307741c9e87274d3429d4",
-          "name": "color/fg/neutral-strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18307:24",
-      "key": "75d2a85b9520b74ecef249fa95e8896eec2cd42e",
-      "name": "color/exam-result/value/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-value-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3685",
-          "key": "801b816d543893658ee307741c9e87274d3429d4",
-          "name": "color/fg/neutral-strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18307:25",
-      "key": "6fbb1b2e3be91dd1e7274ef6529a7552fe4bbd4c",
-      "name": "color/exam-result/value/selected/text/default",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-value-selected-text-default)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:18169:486",
-          "key": "d60857945286cc091bcd1e47107dfb3bdabaac78",
-          "name": "color/fg/selected/neutral",
           "collection": "semantic"
         }
       }
@@ -28884,11 +28207,10 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:b1c7e78471e99bce7ad8fa26fa093c8b6a3ebec8/17053:962",
-          "key": "b1c7e78471e99bce7ad8fa26fa093c8b6a3ebec8",
-          "name": "color/black/0",
-          "collection": "primitive",
-          "remote": true
+          "id": "VariableID:22073:2",
+          "key": "382b9201fc3fbc126329c8ae16906d739d3bd10a",
+          "name": "color/border/transparent",
+          "collection": "semantic"
         }
       }
     },
@@ -31165,30 +30487,6 @@
       }
     },
     {
-      "id": "VariableID:19963:5",
-      "key": "38ab267648ddb3dcff2f48312580dc4ea39550db",
-      "name": "color/tab/selected/border/disabled",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "STROKE_COLOR"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-tab-active-border-disabled)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:b1c7e78471e99bce7ad8fa26fa093c8b6a3ebec8/17053:962",
-          "key": "b1c7e78471e99bce7ad8fa26fa093c8b6a3ebec8",
-          "name": "color/black/0",
-          "collection": "primitive",
-          "remote": true
-        }
-      }
-    },
-    {
       "id": "VariableID:19963:6",
       "key": "9901ac2816141d5c948e32f8296cf6231acb1a93",
       "name": "color/tab/selected/indicator/disabled",
@@ -31448,31 +30746,6 @@
       }
     },
     {
-      "id": "VariableID:19996:18",
-      "key": "ec14bb4d46ecb1d0b37b3116854050ce289127dd",
-      "name": "color/lnb/badge/medical-alert/blue/bg/default",
-      "resolvedType": "COLOR",
-      "description": "LNB 환자 배지(OnePlatform-Icon 01_pms-lnb). medical-alert varient=blue 몸체",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-lnb-badge-medical-alert-blue-bg-default)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:7fc201c6733873bd079ee827265dd8b2f5215bd2/17053:980",
-          "key": "7fc201c6733873bd079ee827265dd8b2f5215bd2",
-          "name": "color/blue/700",
-          "collection": "primitive",
-          "remote": true
-        }
-      }
-    },
-    {
       "id": "VariableID:19996:19",
       "key": "ca309ea16017fd6ad7481741576e40d4312c20d3",
       "name": "color/lnb/badge/identification/bg/default",
@@ -31615,31 +30888,6 @@
       }
     },
     {
-      "id": "VariableID:19996:25",
-      "key": "bc49c8a006424cc4b400a1f719c322310f575f2f",
-      "name": "color/lnb/badge/implant/bg/default",
-      "resolvedType": "COLOR",
-      "description": "LNB 환자 배지(OnePlatform-Icon 01_pms-lnb). implant other=false 몸체",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-lnb-badge-implant-bg-default)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:dc9ba45843788278ecc38236db27d04668b18e4a/17053:992",
-          "key": "dc9ba45843788278ecc38236db27d04668b18e4a",
-          "name": "color/turquoise/500",
-          "collection": "primitive",
-          "remote": true
-        }
-      }
-    },
-    {
       "id": "VariableID:19996:26",
       "key": "5004f74f6f286e2815395382c20cd854e693902e",
       "name": "color/lnb/badge/implant/other/bg/default",
@@ -31660,56 +30908,6 @@
           "key": "92c4179fb40acc3236e3bfa51dde29bb77ed0ded",
           "name": "color/palette/turquoise/bg-subtle/default",
           "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:19996:27",
-      "key": "6b05307b5240d85920637fcb3e56854a3497d9ca",
-      "name": "color/lnb/badge/implant/other/icon/default",
-      "resolvedType": "COLOR",
-      "description": "LNB 환자 배지(OnePlatform-Icon 01_pms-lnb). implant other=true 몸체 위 그림",
-      "scopes": [
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-lnb-badge-implant-other-icon-default)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:dc9ba45843788278ecc38236db27d04668b18e4a/17053:992",
-          "key": "dc9ba45843788278ecc38236db27d04668b18e4a",
-          "name": "color/turquoise/500",
-          "collection": "primitive",
-          "remote": true
-        }
-      }
-    },
-    {
-      "id": "VariableID:19996:28",
-      "key": "c127e60c3ccdaa6bb71a3d9f8665f0e85294d4e0",
-      "name": "color/lnb/badge/scaler/bg/default",
-      "resolvedType": "COLOR",
-      "description": "LNB 환자 배지(OnePlatform-Icon 01_pms-lnb). scaler 몸체(채움·선)",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL",
-        "STROKE_COLOR"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-lnb-badge-scaler-bg-default)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:9da2e12c02f610a609b8341c8a1522a804373a3a/17053:1035",
-          "key": "9da2e12c02f610a609b8341c8a1522a804373a3a",
-          "name": "color/neutralgray/850",
-          "collection": "primitive",
-          "remote": true
         }
       }
     },
@@ -32029,11 +31227,10 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d396725c4f6c1f7cd4ad8e0569836af342e16741/17053:958",
-          "key": "d396725c4f6c1f7cd4ad8e0569836af342e16741",
-          "name": "color/black/30",
-          "collection": "primitive",
-          "remote": true
+          "id": "VariableID:22068:2",
+          "key": "88efc119897405daae15537b7fc2aa354a47de9c",
+          "name": "color/bg/dim/default",
+          "collection": "semantic"
         }
       }
     },
@@ -32054,11 +31251,10 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:1d792b2fe3c822aa5714368c3e22c93af9a38f40/17053:1031",
-          "key": "1d792b2fe3c822aa5714368c3e22c93af9a38f40",
-          "name": "color/neutralgray/1000",
-          "collection": "primitive",
-          "remote": true
+          "id": "VariableID:22068:3",
+          "key": "e154b3b477e1d02d8543b677e6333b0d7398cbd1",
+          "name": "color/bg/dim/hover",
+          "collection": "semantic"
         }
       }
     },
@@ -32079,11 +31275,10 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:1d792b2fe3c822aa5714368c3e22c93af9a38f40/17053:1031",
-          "key": "1d792b2fe3c822aa5714368c3e22c93af9a38f40",
-          "name": "color/neutralgray/1000",
-          "collection": "primitive",
-          "remote": true
+          "id": "VariableID:22068:4",
+          "key": "f5fff505cec77e487186194df745dcbe96866acb",
+          "name": "color/bg/dim/pressed",
+          "collection": "semantic"
         }
       }
     },
@@ -32312,11 +31507,10 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:d396725c4f6c1f7cd4ad8e0569836af342e16741/17053:958",
-          "key": "d396725c4f6c1f7cd4ad8e0569836af342e16741",
-          "name": "color/black/30",
-          "collection": "primitive",
-          "remote": true
+          "id": "VariableID:22068:2",
+          "key": "88efc119897405daae15537b7fc2aa354a47de9c",
+          "name": "color/bg/dim/default",
+          "collection": "semantic"
         }
       }
     },
@@ -32337,11 +31531,10 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:1d792b2fe3c822aa5714368c3e22c93af9a38f40/17053:1031",
-          "key": "1d792b2fe3c822aa5714368c3e22c93af9a38f40",
-          "name": "color/neutralgray/1000",
-          "collection": "primitive",
-          "remote": true
+          "id": "VariableID:22068:3",
+          "key": "e154b3b477e1d02d8543b677e6333b0d7398cbd1",
+          "name": "color/bg/dim/hover",
+          "collection": "semantic"
         }
       }
     },
@@ -32362,11 +31555,10 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:1d792b2fe3c822aa5714368c3e22c93af9a38f40/17053:1031",
-          "key": "1d792b2fe3c822aa5714368c3e22c93af9a38f40",
-          "name": "color/neutralgray/1000",
-          "collection": "primitive",
-          "remote": true
+          "id": "VariableID:22068:4",
+          "key": "f5fff505cec77e487186194df745dcbe96866acb",
+          "name": "color/bg/dim/pressed",
+          "collection": "semantic"
         }
       }
     },
@@ -32410,11 +31602,10 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:7e1332cea2edd266af9c85261f3d1d45dd677336/17053:965",
-          "key": "7e1332cea2edd266af9c85261f3d1d45dd677336",
-          "name": "color/white/40",
-          "collection": "primitive",
-          "remote": true
+          "id": "VariableID:22068:5",
+          "key": "95729757ac1dbf0ded9a5f888422de42df836fbe",
+          "name": "color/border/inverted-subtle",
+          "collection": "semantic"
         }
       }
     },
@@ -32434,11 +31625,10 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:7e1332cea2edd266af9c85261f3d1d45dd677336/17053:965",
-          "key": "7e1332cea2edd266af9c85261f3d1d45dd677336",
-          "name": "color/white/40",
-          "collection": "primitive",
-          "remote": true
+          "id": "VariableID:22068:5",
+          "key": "95729757ac1dbf0ded9a5f888422de42df836fbe",
+          "name": "color/border/inverted-subtle",
+          "collection": "semantic"
         }
       }
     },
@@ -32458,11 +31648,10 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:7e1332cea2edd266af9c85261f3d1d45dd677336/17053:965",
-          "key": "7e1332cea2edd266af9c85261f3d1d45dd677336",
-          "name": "color/white/40",
-          "collection": "primitive",
-          "remote": true
+          "id": "VariableID:22068:5",
+          "key": "95729757ac1dbf0ded9a5f888422de42df836fbe",
+          "name": "color/border/inverted-subtle",
+          "collection": "semantic"
         }
       }
     },
@@ -39484,6 +38673,1779 @@
           "id": "VariableID:18913:2587",
           "key": "d404473a585e4b0ca545b6fd6770859ef82c633b",
           "name": "color/border/inverted",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:434",
+      "key": "8f83aabe06f2eb9f56b903409c46cc014be5e3ab",
+      "name": "color/colorpicker/palette/neutralgray/0",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/bg/white/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-neutralgray-0)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3671",
+          "key": "059e4573c96acb574395f73a8e0fdfd1eecc4406",
+          "name": "color/bg/white/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:435",
+      "key": "ec79f0a7819b15ac2e310cf71d66e1773c3e72ba",
+      "name": "color/colorpicker/palette/neutralgray/900",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/bg/neutral/strong/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-neutralgray-900)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3664",
+          "key": "60f694d95797aab2aab9aa1ba9aad69394fb63fd",
+          "name": "color/bg/neutral/strong/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:436",
+      "key": "369dc08fb3d50469d4212cb85b2b2ada9aff86f4",
+      "name": "color/colorpicker/palette/orange/600",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/orange/bg-strong/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-orange-600)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:22054:6",
+          "key": "33bfcb96c38623b6b53e314311e71e6052959a3b",
+          "name": "color/palette/orange/bg-strong/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:437",
+      "key": "0aee001080e17e09339eda5ea43fc459fb9c0cba",
+      "name": "color/colorpicker/palette/red/600",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/red/bg-strong/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-red-600)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14434:287",
+          "key": "6b293f30f62edf71b1e494c23f8aa0df130d9ca2",
+          "name": "color/palette/red/bg-strong/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:438",
+      "key": "8928dbac9e78d19ebe6de9fe903a909af3e7e729",
+      "name": "color/colorpicker/palette/yellow/600",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/yellow/fg",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-yellow-600)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14433:292",
+          "key": "070ec6f45c73fe964cdc53869ff406b682b3ed97",
+          "name": "color/palette/yellow/fg",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:439",
+      "key": "3c641bba4a801e4c27441c6bbf3ce9fcffe3be60",
+      "name": "color/colorpicker/palette/green/600",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/green/bg-strong/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-green-600)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14434:293",
+          "key": "eaa550cb6c0a65f7a88bda6c7f6d94e29a26449b",
+          "name": "color/palette/green/bg-strong/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:440",
+      "key": "cd3a131f53b3f0f45348656a25a35f1bf62253b7",
+      "name": "color/colorpicker/palette/turquoise/600",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/turquoise/bg-strong/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-turquoise-600)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19996:7",
+          "key": "113fdfd58044ed3b27c66afe00c9c4de2e533fb9",
+          "name": "color/palette/turquoise/bg-strong/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:441",
+      "key": "2ade62f7aaf301e38773eb4fe66dc6aca9e71826",
+      "name": "color/colorpicker/palette/cyan/600",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/cyan/bg-strong/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-cyan-600)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14434:295",
+          "key": "10931af3d2d9310f4f8c99a61d64923bfcb23cb7",
+          "name": "color/palette/cyan/bg-strong/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:442",
+      "key": "93fd85e69ba01c3af1d03fc112d94803e7e97c3c",
+      "name": "color/colorpicker/palette/blue/600",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/blue/bg-strong/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-blue-600)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19996:2",
+          "key": "bd52ba64ad8d3a7eed0625565da5583edb5d11e8",
+          "name": "color/palette/blue/bg-strong/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:443",
+      "key": "1dfaaf57d470921ca8fae4e12b71c34eb8b66123",
+      "name": "color/colorpicker/palette/purple/600",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/purple/bg-strong/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-purple-600)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14434:297",
+          "key": "16545d1132e8eb7f75877d73cb486f9eadec4d42",
+          "name": "color/palette/purple/bg-strong/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:444",
+      "key": "ccc7ea75f10ddfd91f9096d389d62cfda5b16cbf",
+      "name": "color/colorpicker/palette/neutralgray/50",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/bg/layer/layer02",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-neutralgray-50)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3663",
+          "key": "7d63398901442099cf8ca28ab950cb96b2979339",
+          "name": "color/bg/layer/layer02",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:445",
+      "key": "097e024b0387854c0723518fc6f9f6e6e74044d6",
+      "name": "color/colorpicker/palette/neutralgray/500",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/fg/placeholder",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-neutralgray-500)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3687",
+          "key": "e80ee9cadc8ed6c2dfbb1d767420538438cb9013",
+          "name": "color/fg/placeholder",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:446",
+      "key": "0e21c295b194293f077639a3c3f208b4f8550d76",
+      "name": "color/colorpicker/palette/orange/100",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/orange/bg-subtle/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-orange-100)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:22054:5",
+          "key": "f9832eec3a94a17ecae78bce78609750c227495c",
+          "name": "color/palette/orange/bg-subtle/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:447",
+      "key": "a8be79913ccf53f8ccb796c0af370e88efdb7ea1",
+      "name": "color/colorpicker/palette/red/100",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/red/bg-subtle/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-red-100)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14434:286",
+          "key": "ab6a950e3405d64850ccaa6af055fa397bca351a",
+          "name": "color/palette/red/bg-subtle/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:448",
+      "key": "8d6b13f0e071a721b76a29aadeb040ba0f104fc7",
+      "name": "color/colorpicker/palette/yellow/100",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/yellow/bg-subtle/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-yellow-100)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14434:290",
+          "key": "08e9fbc87be7b815f7a613c312236bd7b101730e",
+          "name": "color/palette/yellow/bg-subtle/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:449",
+      "key": "cf2caee987ace5749230c579c1c21da9e5fbcd1e",
+      "name": "color/colorpicker/palette/green/100",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/green/bg-subtle/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-green-100)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14434:292",
+          "key": "062b08c513582ff2e5fb4e7b70a348c2d80488e4",
+          "name": "color/palette/green/bg-subtle/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:450",
+      "key": "31fbf3ec7eb3a9d3daf1dae5a7fd01fe7603f360",
+      "name": "color/colorpicker/palette/turquoise/100",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/turquoise/bg-subtle/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-turquoise-100)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19996:8",
+          "key": "92c4179fb40acc3236e3bfa51dde29bb77ed0ded",
+          "name": "color/palette/turquoise/bg-subtle/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:451",
+      "key": "6edb4d7c3af25b1430823ee0a68bd81fdcdc2514",
+      "name": "color/colorpicker/palette/cyan/100",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/cyan/bg-subtle/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-cyan-100)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14434:294",
+          "key": "6c40f07b0d029225cfc66e5e14b74fa2dced9079",
+          "name": "color/palette/cyan/bg-subtle/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:452",
+      "key": "d7f689bf4df590285d76cf01c346a81d6527f5a6",
+      "name": "color/colorpicker/palette/blue/100",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/blue/bg-subtle/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-blue-100)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19996:3",
+          "key": "baa03cd8d222314a9bd3d30e8fa800d3bf9be13f",
+          "name": "color/palette/blue/bg-subtle/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:453",
+      "key": "b84b96c8d29fdbbb72a230ae6dc8b5735b17f8e2",
+      "name": "color/colorpicker/palette/purple/100",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/purple/bg-subtle/default",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-purple-100)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14434:296",
+          "key": "4f43ce942f9fcd0d9af98270955a0af616ac1b95",
+          "name": "color/palette/purple/bg-subtle/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:454",
+      "key": "c863cd39480eb7244768fa8650aa289fcca7882f",
+      "name": "color/colorpicker/palette/neutralgray/100",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/bg/neutral/subtle/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-neutralgray-100)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3668",
+          "key": "6fb6242ebb46070cf1318682b442d098a8cd0f42",
+          "name": "color/bg/neutral/subtle/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:455",
+      "key": "339b76cb3c790bcd2209e14782352f54da2cda20",
+      "name": "color/colorpicker/palette/neutralgray/600",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/fg/neutral-mute",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-neutralgray-600)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17677:73469",
+          "key": "8cfc60cfcd2f249c5d804a08cb9a9413c1d0b853",
+          "name": "color/fg/neutral-mute",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:456",
+      "key": "ff2f16e1f92a8d8dc424156220ab2362236c5fcc",
+      "name": "color/colorpicker/palette/orange/200",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/orange/bg-subtle/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-orange-200)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:22054:9",
+          "key": "26a33b5505c9e7210455599ed1b2c32c4b688e98",
+          "name": "color/palette/orange/bg-subtle/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:457",
+      "key": "45cfc091d5e5f2598c4120ae37e21af08382b8d1",
+      "name": "color/colorpicker/palette/red/200",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/red/bg-subtle/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-red-200)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21583:4",
+          "key": "8e3fd0347a99da22e981adcbd4480e0223910d4a",
+          "name": "color/palette/red/bg-subtle/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:458",
+      "key": "9be0e270c754d34c9f749ff2a30358fd8041eede",
+      "name": "color/colorpicker/palette/yellow/200",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/yellow/bg-subtle/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-yellow-200)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21583:11",
+          "key": "bba1eed36b1264f2d900f87de9ac2851c4354879",
+          "name": "color/palette/yellow/bg-subtle/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:459",
+      "key": "c9935c8a685e00c10da416881a97093183b04c40",
+      "name": "color/colorpicker/palette/green/200",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/green/bg-subtle/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-green-200)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21583:18",
+          "key": "ab2d233cc211e3d46a51b7e7b1a145726516a017",
+          "name": "color/palette/green/bg-subtle/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:460",
+      "key": "8fbb29c7c4d0b0f932d31a49df270ce55d7d79c9",
+      "name": "color/colorpicker/palette/turquoise/200",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/turquoise/bg-subtle/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-turquoise-200)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21627:49",
+          "key": "228492ee4c8b7740cf18fd82af173b309a09c3dd",
+          "name": "color/palette/turquoise/bg-subtle/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:461",
+      "key": "b7d86cbb469a1f2e611b80e90fbdb434f01c4433",
+      "name": "color/colorpicker/palette/cyan/200",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/cyan/bg-subtle/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-cyan-200)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21583:25",
+          "key": "f2108bc620b4451a54f7e6b09de1ff03855690dd",
+          "name": "color/palette/cyan/bg-subtle/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:462",
+      "key": "859ccd325f92e5c1c2729433412d879f61de9bc8",
+      "name": "color/colorpicker/palette/blue/200",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/blue/bg-subtle/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-blue-200)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21627:59",
+          "key": "dd4806e73c23b9a8f6e30c65d307a31c76e28b05",
+          "name": "color/palette/blue/bg-subtle/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:463",
+      "key": "ffd6cbca03e5abcca36facc3c1e9ed1b07ad3c82",
+      "name": "color/colorpicker/palette/purple/200",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/purple/bg-subtle/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-purple-200)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21583:32",
+          "key": "ee819f71e67f31a632421775f8b8722864799f71",
+          "name": "color/palette/purple/bg-subtle/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:464",
+      "key": "d278594c682301eae1246db81e8b6967014b14e9",
+      "name": "color/colorpicker/palette/neutralgray/150",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/border/neutral-subtle",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-neutralgray-150)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14175:17951",
+          "key": "bdb154a08e2475f0b7ec4c09301555dc849754d1",
+          "name": "color/border/neutral-subtle",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:465",
+      "key": "050b198fbb8fe200c50e7128aa7f8f913d926105",
+      "name": "color/colorpicker/palette/neutralgray/700",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/bg/neutral/strong/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-neutralgray-700)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3666",
+          "key": "3d42de2e68cee5fc7a82f166d786c2863f405591",
+          "name": "color/bg/neutral/strong/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:466",
+      "key": "c04080544dfdc28fb8c56d67a56fd977112e3e9c",
+      "name": "color/colorpicker/palette/orange/400",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/orange/border",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-orange-400)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:22054:3",
+          "key": "b67940cf0f1a4dd2b81323feea89cc807c17f411",
+          "name": "color/palette/orange/border",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:467",
+      "key": "17d2ac2ce362a155f77d17d6bb89a7af7fb18cc4",
+      "name": "color/colorpicker/palette/red/400",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/red/border",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-red-400)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14430:302",
+          "key": "ca62c117e3b741f1002c33da95a31a38cbb5cad6",
+          "name": "color/palette/red/border",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:468",
+      "key": "00b84f00f684ef3562b92cf0e4c4608f4730d6c2",
+      "name": "color/colorpicker/palette/yellow/400",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/yellow/border",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-yellow-400)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14433:294",
+          "key": "617bdde0a92fb19adce9e13df8ba5ac7f8c21def",
+          "name": "color/palette/yellow/border",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:469",
+      "key": "96c9aa2534c1dc589b721ce4d7684b7943bd07c3",
+      "name": "color/colorpicker/palette/green/400",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/green/border",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-green-400)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14433:298",
+          "key": "8cc52a3a379609aa50c18a806faf9b819c5df954",
+          "name": "color/palette/green/border",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:470",
+      "key": "e6867536e93c430e9ff685884c354427171c945c",
+      "name": "color/colorpicker/palette/turquoise/400",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/turquoise/border",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-turquoise-400)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19996:9",
+          "key": "c68354fb0f51c050cc978742c596b1fcefa37b6f",
+          "name": "color/palette/turquoise/border",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:471",
+      "key": "235eaec7a9bf364e458a058dbd20a300f2df0b22",
+      "name": "color/colorpicker/palette/cyan/400",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/cyan/border",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-cyan-400)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14433:302",
+          "key": "11bcda0cb87f4aec962da0f75c6854f58ec7a0d0",
+          "name": "color/palette/cyan/border",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:472",
+      "key": "8443ee913c36834bd868361b02ba9cafbd2039dd",
+      "name": "color/colorpicker/palette/blue/400",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/blue/border",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-blue-400)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19996:4",
+          "key": "b1be9aa8867cebf851d59b5357251a0eae64cfbd",
+          "name": "color/palette/blue/border",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:473",
+      "key": "0747ec10b8c81aa3e00ed35ce6f834a997413909",
+      "name": "color/colorpicker/palette/purple/400",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/purple/border",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-purple-400)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14433:306",
+          "key": "1f15da52a14bdb516b25029c3e4d93ca2ea89147",
+          "name": "color/palette/purple/border",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:474",
+      "key": "0a08ec1f15fba5070f2f8b88ff55b909e542f6c3",
+      "name": "color/colorpicker/palette/neutralgray/200",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/bg/neutral/subtle/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-neutralgray-200)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3669",
+          "key": "50f2640575f081ecd9cc23c2b84aec22cb9e5225",
+          "name": "color/bg/neutral/subtle/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:475",
+      "key": "258f2e451e5256721e1f446aeee26e7a01e7941f",
+      "name": "color/colorpicker/palette/neutralgray/800",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/bg/neutral/strong/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-neutralgray-800)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3665",
+          "key": "bee6c0f797f9beee4b52f59d678dda816a89c931",
+          "name": "color/bg/neutral/strong/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:476",
+      "key": "cf79e2e6ff9ade6f241c03b3692fc53167dce368",
+      "name": "color/colorpicker/palette/orange/800",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/orange/bg-strong/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-orange-800)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:22054:8",
+          "key": "4c3f899e3faa1f47a0fc1a3967099df9fc36491d",
+          "name": "color/palette/orange/bg-strong/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:477",
+      "key": "46a98045a6e858114b902dca56c93b9059c20010",
+      "name": "color/colorpicker/palette/red/800",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/red/bg-strong/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-red-800)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21583:3",
+          "key": "724d7d3ce4d8d6d4e33c8532ee65f5b47620bb14",
+          "name": "color/palette/red/bg-strong/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:478",
+      "key": "24d07be0d64e5faf9978a541709a4cc750557bfa",
+      "name": "color/colorpicker/palette/yellow/800",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/yellow/bg-selected/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-yellow-800)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21611:7",
+          "key": "32b362439f2ac1b861ac7a4bb62c40b3e475d7a7",
+          "name": "color/palette/yellow/bg-selected/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:479",
+      "key": "04aecadaf2c8a7b3e95f96cab7fc8b7b97b46382",
+      "name": "color/colorpicker/palette/green/800",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/green/bg-strong/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-green-800)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21583:17",
+          "key": "0f3a0b207ae98969e8786f8515044b7d5dd31220",
+          "name": "color/palette/green/bg-strong/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:480",
+      "key": "12aacc8481ad4afbab6504a943c6820531fca688",
+      "name": "color/colorpicker/palette/turquoise/800",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/turquoise/bg-strong/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-turquoise-800)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21627:48",
+          "key": "850644b48e16f0cddd943664b27024b8f4fafb03",
+          "name": "color/palette/turquoise/bg-strong/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:481",
+      "key": "1e640a2eba2cf3b35b85f4a11d32e4e19013d7f1",
+      "name": "color/colorpicker/palette/cyan/800",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/cyan/bg-strong/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-cyan-800)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21583:24",
+          "key": "a5795ac8105a54cb99750ea3191e32e5fd901380",
+          "name": "color/palette/cyan/bg-strong/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:482",
+      "key": "ecbd033682d1366395aa8b49f4eb133b69168823",
+      "name": "color/colorpicker/palette/blue/800",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/blue/bg-strong/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-blue-800)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21627:58",
+          "key": "9c549e5f23bb4d8b5c58f99372e2148799f46c31",
+          "name": "color/palette/blue/bg-strong/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:483",
+      "key": "efb18649a5be109cbd744a91513bf578523f7485",
+      "name": "color/colorpicker/palette/purple/800",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/purple/bg-strong/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-purple-800)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21583:31",
+          "key": "07b7028c2a7cb5568cd124c0b5c28de398fdd632",
+          "name": "color/palette/purple/bg-strong/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:484",
+      "key": "af78c54caacdec1c940b277a4cc3916b45791eab",
+      "name": "color/colorpicker/palette/neutralgray/300",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/border/neutral-strong",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-neutralgray-300)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3678",
+          "key": "5ae4af46291d6a1057c91b5b2209299599d2707d",
+          "name": "color/border/neutral-strong",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:485",
+      "key": "0f016350cb40c3ef0fcf4019e142cfd4e597dddb",
+      "name": "color/colorpicker/palette/orange/900",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/orange/bg-selected/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-orange-900)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:22054:17",
+          "key": "b565f11f9cac12e2621ddef0b3d77aa472978cc0",
+          "name": "color/palette/orange/bg-selected/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:486",
+      "key": "dcc48bf89cb25a9875015dc5737278551d355989",
+      "name": "color/colorpicker/palette/red/900",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/red/bg-selected/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-red-900)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21611:4",
+          "key": "452c1b80060f9e05c0e82367553773bc7071d778",
+          "name": "color/palette/red/bg-selected/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:487",
+      "key": "313464d9ab43b7b459fc8ae0cb52cc9c99807acd",
+      "name": "color/colorpicker/palette/yellow/900",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/yellow/bg-selected/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-yellow-900)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21611:9",
+          "key": "618cb67bc7eac67245c3d55c77567deaf419dfc6",
+          "name": "color/palette/yellow/bg-selected/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:488",
+      "key": "a2a7a423a75c25ce01a1253b748f7f57b41e892d",
+      "name": "color/colorpicker/palette/green/900",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/green/bg-selected/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-green-900)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21611:13",
+          "key": "98c61441cf4e05dff3f8f79db04e636dee8b3f06",
+          "name": "color/palette/green/bg-selected/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:489",
+      "key": "3233105239fc3c292586b755233febc59109521a",
+      "name": "color/colorpicker/palette/turquoise/900",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/turquoise/bg-selected/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-turquoise-900)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21627:56",
+          "key": "4f1013a042151afbb269a4038fdc207e1e438214",
+          "name": "color/palette/turquoise/bg-selected/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:490",
+      "key": "aac8b5be5d92f594864094800bfb1975e67fea6c",
+      "name": "color/colorpicker/palette/cyan/900",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/cyan/bg-selected/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-cyan-900)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21611:17",
+          "key": "81ac4e029cf3223063f38e4c5cacc4e78a08b2e9",
+          "name": "color/palette/cyan/bg-selected/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:491",
+      "key": "35778e5c85df911d5c11f75fc908e1a8814c385a",
+      "name": "color/colorpicker/palette/blue/900",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/blue/bg-selected/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-blue-900)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21627:66",
+          "key": "fadeb7d8451652a945de6e774abc15c52a63eab3",
+          "name": "color/palette/blue/bg-selected/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:492",
+      "key": "c339e8bd5dd519c27c3c5ec34583b48ffef12774",
+      "name": "color/colorpicker/palette/purple/900",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/purple/bg-selected/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-purple-900)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21611:21",
+          "key": "32c7c66ba0ed3454ad07be92b40435a9bdca0471",
+          "name": "color/palette/purple/bg-selected/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:493",
+      "key": "4ca8b5a5dd2e15e135b5a4ba1a794f0ef0378b9b",
+      "name": "color/colorpicker/palette/yellow/300",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/yellow/bg-subtle/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-yellow-300)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21583:12",
+          "key": "5f46b4040f5e6df156654662374c96c96b555be1",
+          "name": "color/palette/yellow/bg-subtle/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:494",
+      "key": "410b4a5aaf8e9e3643bddd9df9c9ffce548e9a45",
+      "name": "color/colorpicker/palette/chartreuse/400",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/chartreuse/border",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-chartreuse-400)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21627:10",
+          "key": "25222f619f6716f92fa3e38ede1633f950df24ef",
+          "name": "color/palette/chartreuse/border",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22054:495",
+      "key": "ceec630670244be08afa2339ebea482391f37724",
+      "name": "color/colorpicker/palette/blue/700",
+      "resolvedType": "COLOR",
+      "description": "컬러피커 견본 색(사용자가 고르는 색) · color/palette/blue/bg-strong/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-colorpicker-palette-blue-700)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:21627:57",
+          "key": "25929053576c7f4abec9647007c5e75846c26396",
+          "name": "color/palette/blue/bg-strong/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22058:37",
+      "key": "5e0d3d7c76792acf0755764a5126d3afac4d63a6",
+      "name": "color/document-thumbnail/paper/bg/default",
+      "resolvedType": "COLOR",
+      "description": "DocumentThumbnail 종이 바탕 · color/bg/surface/surface01",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-document-thumbnail-paper-bg-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3689",
+          "key": "4d5c8dbef1501b86874da2b68fb61e3338ae222d",
+          "name": "color/bg/surface/surface01",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22058:38",
+      "key": "f6e9029eada861cca3fd5e846d3cb19c90979077",
+      "name": "color/document-thumbnail/paper/border/default",
+      "resolvedType": "COLOR",
+      "description": "DocumentThumbnail 종이 테두리 · color/border/neutral-subtle",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-document-thumbnail-paper-border-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14175:17951",
+          "key": "bdb154a08e2475f0b7ec4c09301555dc849754d1",
+          "name": "color/border/neutral-subtle",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22058:39",
+      "key": "7a77774d5a951e5d0350b99647b8c9b5ebdf7c0f",
+      "name": "color/document-thumbnail/paper/border/disabled",
+      "resolvedType": "COLOR",
+      "description": "DocumentThumbnail 비활성 종이 테두리 · color/border/disabled",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-document-thumbnail-paper-border-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3675",
+          "key": "090c69de5ded3fe9745df55cca6ad202077c3da7",
+          "name": "color/border/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22058:40",
+      "key": "5f709b0fc7e910e2525e4a0535da9d9726937ecd",
+      "name": "color/document-thumbnail/line/bg/default",
+      "resolvedType": "COLOR",
+      "description": "DocumentThumbnail 글줄 그림 · color/bg/neutral/subtle/hover",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-document-thumbnail-line-bg-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3668",
+          "key": "6fb6242ebb46070cf1318682b442d098a8cd0f42",
+          "name": "color/bg/neutral/subtle/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22058:41",
+      "key": "343a72312b7c7e993a165b7c0935a2f1356c2dcf",
+      "name": "color/document-thumbnail/line/bg/disabled",
+      "resolvedType": "COLOR",
+      "description": "DocumentThumbnail 비활성 글줄 그림 · color/bg/disabled",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-document-thumbnail-line-bg-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3658",
+          "key": "48eb8ebe8fdac282df475c3b5e91047cf6d5c645",
+          "name": "color/bg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22058:42",
+      "key": "cf37e3502ff5c7ac86e23f7cbf277fb0ff3e0134",
+      "name": "color/document-thumbnail/icon/default",
+      "resolvedType": "COLOR",
+      "description": "DocumentThumbnail 도장·체크·₩·서명·표 그림 · color/bg/neutral/subtle/pressed",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-document-thumbnail-icon-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3669",
+          "key": "50f2640575f081ecd9cc23c2b84aec22cb9e5225",
+          "name": "color/bg/neutral/subtle/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22058:43",
+      "key": "eed99f1633fd33eb95d69b672e0a11ca279eaf5c",
+      "name": "color/document-thumbnail/photo/bg/default",
+      "resolvedType": "COLOR",
+      "description": "DocumentThumbnail 사진 칸 바탕 · color/bg/surface/surface02",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-document-thumbnail-photo-bg-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14175:17952",
+          "key": "7730e57c33f4f2abb0135730e8d23f2d28879bb6",
+          "name": "color/bg/surface/surface02",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22058:44",
+      "key": "eb45cb9657dc74a154967018927492ef76507e82",
+      "name": "color/document-thumbnail/photo/border/default",
+      "resolvedType": "COLOR",
+      "description": "DocumentThumbnail 사진 칸 테두리 · color/border/neutral-subtle",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-document-thumbnail-photo-border-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14175:17951",
+          "key": "bdb154a08e2475f0b7ec4c09301555dc849754d1",
+          "name": "color/border/neutral-subtle",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22058:45",
+      "key": "03a12b488045f0084bb4eac8226055f24b09e279",
+      "name": "color/document-thumbnail/tooth/bg/default",
+      "resolvedType": "COLOR",
+      "description": "DocumentThumbnail 치아 그림 · color/bg/surface/surface05",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-document-thumbnail-tooth-bg-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14187:4247",
+          "key": "e42ef602dd0538a9aa21e167a5857b41d3a09417",
+          "name": "color/bg/surface/surface05",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22058:46",
+      "key": "0322127a35d092e43b9d8fc92d3646f1154cd57b",
+      "name": "color/document-thumbnail/tooth/emphasis/bg/default",
+      "resolvedType": "COLOR",
+      "description": "DocumentThumbnail 강조 치아 · 임플란트 그림 · color/bg/neutral/subtle/pressed",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-document-thumbnail-tooth-emphasis-bg-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3669",
+          "key": "50f2640575f081ecd9cc23c2b84aec22cb9e5225",
+          "name": "color/bg/neutral/subtle/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22062:2",
+      "key": "572bcedefefca24579dbf8d87ec5c3ba18b98ef4",
+      "name": "color/document-preview/bg/default",
+      "resolvedType": "COLOR",
+      "description": "이미지보기(서류 미리보기 칸) 바탕 · color/bg/surface/surface01",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-document-preview-bg-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3689",
+          "key": "4d5c8dbef1501b86874da2b68fb61e3338ae222d",
+          "name": "color/bg/surface/surface01",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22078:77",
+      "key": "fd1178650c9f1c250c392338e260a19fa1a58139",
+      "name": "color/exam-result/tooth-card/selected/text/tooth",
+      "resolvedType": "COLOR",
+      "description": "선택한 카드의 치아 번호(기획서: 선택 시 주황) · color/fg/selected/brand",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-exam-result-tooth-card-selected-text-tooth)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18183:3",
+          "key": "4acd3a406c7f89533da202a0e59a4e379d4eeae8",
+          "name": "color/fg/selected/brand",
           "collection": "semantic"
         }
       }
