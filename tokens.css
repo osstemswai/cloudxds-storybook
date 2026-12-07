@@ -502,7 +502,7 @@
   --number-spacing-x6: 12px;
   --number-spacing-x8: 16px;
 
-  /* ── component — 컴포넌트 스코프 (1678) ── */
+  /* ── component — 컴포넌트 스코프 (1689) ── */
   --color-accordion-item-bg: #F4F4F4;
   --color-accordion-item-border: #DDDDDD;
   --color-accordion-item-icon-default: #393939;
@@ -515,6 +515,7 @@
   --color-avatar-illust-male: #C7DFFE;
   --color-avatar-initials-text: #727272;
   --color-badge-bg-default: #D3301F;
+  --color-badge-border: #FFFFFF;
   --color-badge-text-default: #FFFFFF;
   --color-button-group-bg-default: #FFFFFF;
   --color-button-group-border-default: #BCBCBC;
@@ -684,6 +685,7 @@
   --color-date-index-month-bg-default: rgba(0, 0, 0, 0);
   --color-date-index-month-bg-hover: #EEEEEE;
   --color-date-index-month-bg-pressed: #D2D2D2;
+  --color-date-index-month-focus-ring-inner: #FFFFFF;
   --color-date-index-month-selected-bg-default: #EB6100;
   --color-date-index-month-selected-text-default: #FFFFFF;
   --color-date-index-month-text-default: #1D1D1D;
@@ -988,6 +990,7 @@
   --color-pagination-item-bg-disabled: rgba(0, 0, 0, 0);
   --color-pagination-item-bg-hover: #EEEEEE;
   --color-pagination-item-bg-pressed: #D2D2D2;
+  --color-pagination-item-focus-ring-inner: #FFFFFF;
   --color-pagination-item-selected-bg-default: #EB6100;
   --color-pagination-item-selected-bg-hover: #D55800;
   --color-pagination-item-selected-text-default: #FFFFFF;
@@ -1059,6 +1062,7 @@
   --color-radio-text-hover: #393939;
   --color-radio-text-pressed: #393939;
   --color-reservation-cell-border: #E9E9E9;
+  --color-reservation-cell-card-border: #BCBCBC;
   --color-reservation-cell-card-confirm-bg: #EB6100;
   --color-reservation-cell-card-dayoff-bg: #F9F9F9;
   --color-reservation-cell-card-tag-bg: #FFFFFF;
@@ -1722,6 +1726,7 @@
   --number-colorpicker-swatch-radius: 2px;
   --number-colorpicker-swatch-selected-border: 2px;
   --number-colorpicker-swatch-size: 20px;
+  --number-date-index-border: 1px;
   --number-date-index-gap: 8px;
   --number-date-index-month-height: 28px;
   --number-date-index-month-padding-x: 4px;
@@ -1764,6 +1769,7 @@
   --number-floating-action-height: 24px;
   --number-floating-action-padding-x: 8px;
   --number-floating-action-radius: 4px;
+  --number-floating-actions-border: 1px;
   --number-floating-actions-gap: 2px;
   --number-floating-actions-padding: 2px;
   --number-floating-actions-radius: 6px;
@@ -1916,6 +1922,8 @@
   --number-patient-tag-overlap: 4px;
   --number-patient-tag-radius: 999px;
   --number-patient-tag-size: 16px;
+  --number-periodontal-chart-arch-gap: 8px;
+  --number-periodontal-chart-gap: 8px;
   --number-quantity-stepper-border-default: 1px;
   --number-quantity-stepper-border-error: 1.5px;
   --number-quantity-stepper-md-border: 1px;
@@ -1970,8 +1978,10 @@
   --number-reservation-cell-card-tx-info-gap: 4px;
   --number-reservation-cell-padding-x: 2px;
   --number-reservation-cell-padding-y: 2px;
+  --number-reservation-header-border: 1px;
   --number-reservation-header-padding-x: 8px;
   --number-reservation-header-padding-y: 4px;
+  --number-reservation-time-border: 1px;
   --number-segmented-control-group-border: 1px;
   --number-segmented-control-md-height: 32px;
   --number-segmented-control-md-icon-size: 20px;
@@ -1998,7 +2008,7 @@
   --number-slider-step-border: 1px;
   --number-slider-step-radius: 999px;
   --number-slider-step-size: 8px;
-  --number-slider-track-sm-padding-x: 14px;
+  --number-slider-track-sm-padding-x: 16px;
   --number-slider-track-xs-padding-x: 12px;
   --number-stepper-quantity-action-inner-radius: 0px;
   --number-stepper-quantity-action-md-border: 1px;
@@ -2119,6 +2129,7 @@
   --number-textarea-xl-padding-x: 12px;
   --number-textarea-xl-padding-y: 8px;
   --number-textarea-xl-radius: 6px;
+  --number-time-button-selected-border: 1.5px;
   --number-time-indicator-gap: 1px;
   --number-time-indicator-label-padding: 2px;
   --number-toast-gap: 8px;

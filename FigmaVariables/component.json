@@ -3,7 +3,7 @@
   "source": {
     "fileKey": "dJwm3aKPCcDIGcIwZBhZPS",
     "fileName": "Cloud X 디자인시스템",
-    "exportedAt": "2026-11-30",
+    "exportedAt": "2026-12-07",
     "collection": {
       "id": "VariableCollectionId:14152:3421",
       "key": "28ede9fd3f76c151dcc406dc1f998f114b6533b8",
@@ -17,7 +17,7 @@
       ]
     }
   },
-  "count": 1678,
+  "count": 1689,
   "variables": [
     {
       "id": "VariableID:14750:284",
@@ -24862,11 +24862,10 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:5330ebbe9a88f2a79a1d9dc369d87b2d5cca669b/17053:953",
-          "key": "5330ebbe9a88f2a79a1d9dc369d87b2d5cca669b",
-          "name": "number/14",
-          "collection": "primitive",
-          "remote": true
+          "id": "VariableID:19238:307163",
+          "key": "ea4961b33c2d52fd00925474427da9c3421f6a95",
+          "name": "number/spacing/x8",
+          "collection": "semantic"
         }
       }
     },
@@ -39232,6 +39231,259 @@
           "id": "VariableID:21627:78",
           "key": "0e6de5cd75795a80ad235ee9b415c140a1fb36d2",
           "name": "color/palette/cinnamon/fg-on-strong",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22000:2",
+      "key": "51efae13c4f8c79f1367051e702aebe1b635acdd",
+      "name": "number/floating-actions/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-actions-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22000:3",
+      "key": "e3fe58d5e4a258f4183c315c869d28c1ec8ad0cf",
+      "name": "number/reservation-header/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-reservation-header-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22000:4",
+      "key": "7c06e12138f3774e6e0377d1e1a2d3538e41b30d",
+      "name": "number/reservation-time/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-reservation-time-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22000:5",
+      "key": "aa300deac738bfe433fedad2841ff8879fba4b83",
+      "name": "number/time-button/selected/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-time-button-selected-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17219:14858",
+          "key": "54152292c473b3b7e091cd75cdf3e1eead097140",
+          "name": "number/border/medium",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22000:6",
+      "key": "8fe88b20d1f1c466e9662d56606a24351153eefd",
+      "name": "number/date-index/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-date-index-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22000:7",
+      "key": "120d9834b5ebeedd4d82cd92b8611d9982695a3b",
+      "name": "number/periodontal-chart/gap",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-periodontal-chart-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3725",
+          "key": "2db9ef0d0662dba39a24eed21ee06a03d4bbaba0",
+          "name": "number/spacing/x4",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22000:8",
+      "key": "8452393cb42f716c8585adb0596f014e5094e522",
+      "name": "number/periodontal-chart/arch/gap",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-periodontal-chart-arch-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3725",
+          "key": "2db9ef0d0662dba39a24eed21ee06a03d4bbaba0",
+          "name": "number/spacing/x4",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22004:2",
+      "key": "222e0900818486280b47fb7d9962efe15246b55d",
+      "name": "color/reservation-cell/card/border",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-reservation-cell-card-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3678",
+          "key": "5ae4af46291d6a1057c91b5b2209299599d2707d",
+          "name": "color/border/neutral-strong",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22033:118526",
+      "key": "98e2291db8527734fd7e8b7cdef1066bd22444ce",
+      "name": "color/badge/border",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-badge-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18913:2587",
+          "key": "d404473a585e4b0ca545b6fd6770859ef82c633b",
+          "name": "color/border/inverted",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22033:118527",
+      "key": "a694249bf49f35393511fa74b796aca8354da038",
+      "name": "color/pagination/item/focus-ring/inner",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-pagination-item-focus-ring-inner)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18913:2587",
+          "key": "d404473a585e4b0ca545b6fd6770859ef82c633b",
+          "name": "color/border/inverted",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22033:118528",
+      "key": "d24c66c3c08e4336ebfa781e26745277c6e37c68",
+      "name": "color/date-index/month/focus-ring/inner",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-date-index-month-focus-ring-inner)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18913:2587",
+          "key": "d404473a585e4b0ca545b6fd6770859ef82c633b",
+          "name": "color/border/inverted",
           "collection": "semantic"
         }
       }
