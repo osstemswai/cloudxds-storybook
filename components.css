@@ -1,5 +1,5 @@
 /* cloudXDS 컴포넌트 CSS — tools/build/build-components-css.py 생성물. 직접 고치지 않는다.
-   원본: Component/<이름>.md `## CSS` · e71590d · 2026-12-07 기준
+   원본: Component/<이름>.md `## CSS` · 26389f2 · 2026-12-07 기준
    먼저 tokens.css를 링크한다. 아이콘은 Icon/sprite.svg#i-<카테고리>-<이름>. */
 
 /* ══ Button ══ */
@@ -2784,34 +2784,36 @@
   border: var(--number-exam-result-card-border-default) solid var(--color-exam-result-tooth-card-border-default);
   border-radius: var(--number-exam-result-card-radius);
   background: var(--color-exam-result-tooth-card-bg-default);
-  color: var(--color-exam-result-card-text-value);
+  color: var(--color-exam-result-tooth-card-text-default);
   font-family: var(--font-family-base);
   overflow: hidden;
 }
 .exr__card[aria-selected="true"] {
-  border-color: var(--color-exam-result-card-selected-border-default);
-  color: var(--color-exam-result-card-selected-text-default);
+  border-color: var(--color-exam-result-tooth-card-selected-border-default);
+  outline: 2px solid var(--color-exam-result-tooth-card-selected-border-default);   /* RAW — 토큰 없음 */
+  outline-offset: -2px;                                                            /* RAW — 토큰 없음 */
 }
-.exr__tooth { color: var(--color-exam-result-card-text-tooth); font-size: var(--font-size-14); font-weight: var(--font-weight-semibold); line-height: var(--line-height-20); }
-.exr__label { color: var(--color-exam-result-card-text-label); font-size: var(--font-size-12); line-height: var(--line-height-16); text-align: center; }
+.exr__tooth { color: var(--color-exam-result-tooth-card-text-default); font-size: var(--font-size-14); font-weight: var(--font-weight-semibold); line-height: var(--line-height-20); }
+.exr__card[aria-selected="true"] .exr__tooth { color: var(--color-exam-result-tooth-card-selected-text-tooth); }
+.exr__label { color: var(--color-exam-result-tooth-card-text-subtle); font-size: var(--font-size-12); line-height: var(--line-height-16); text-align: center; }
 .exr__box {
   display: flex; align-items: center; justify-content: center;
   box-sizing: border-box;
   border: var(--number-exam-result-card-border-default) solid var(--color-exam-result-tooth-card-border-default);
   border-radius: 3px;                                            /* RAW */
 }
-.exr__value { color: var(--color-exam-result-card-text-value); font-size: var(--font-size-16); line-height: var(--line-height-24); text-align: center; }
+.exr__value { color: var(--color-exam-result-tooth-card-text-default); font-size: var(--font-size-16); line-height: var(--line-height-24); text-align: center; }
 .exr__value[data-accent] { color: var(--color-exam-result-tooth-card-value-accent); }   /* 덤프는 raw #4D8FEA */
 .exr__head { background: var(--color-exam-result-tooth-card-header-bg-default); }      /* 덤프는 raw #F0F3F8 */
 
 /* 뱃지 — 알약. 글자 크기·너비는 톤마다 다르다 */
 .exr__badge { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; font-weight: var(--font-weight-semibold); }
-.exr__badge[data-tone="positive"] { background: var(--color-exam-result-polarity-positive-bg); color: var(--color-exam-result-polarity-positive-text); }
-.exr__badge[data-tone="negative"] { background: var(--color-exam-result-polarity-negative-bg); color: var(--color-exam-result-polarity-negative-text); }
-.exr__badge[data-tone="high"]     { background: var(--color-exam-result-severity-high-bg);     color: var(--color-fg-inverted); }
-.exr__badge[data-tone="medium"]   { background: var(--color-exam-result-severity-medium-bg);   color: var(--color-fg-inverted); }
-.exr__badge[data-tone="low"]      { background: var(--color-exam-result-severity-low-bg);      color: var(--color-fg-inverted); }
-.exr__badge[data-tone="action"]   { background: var(--color-exam-result-action-bg);            color: var(--color-exam-result-action-text); }
+.exr__badge[data-tone="positive"] { background: var(--color-exam-result-status-badge-positive-bg); color: var(--color-exam-result-status-badge-positive-text); }
+.exr__badge[data-tone="negative"] { background: var(--color-exam-result-status-badge-negative-bg); color: var(--color-exam-result-status-badge-negative-text); }
+.exr__badge[data-tone="high"]     { background: var(--color-exam-result-status-badge-high-bg);     color: var(--color-exam-result-status-badge-text-inverted); }
+.exr__badge[data-tone="medium"]   { background: var(--color-exam-result-status-badge-medium-bg);   color: var(--color-exam-result-status-badge-text-inverted); }
+.exr__badge[data-tone="low"]      { background: var(--color-exam-result-status-badge-low-bg);      color: var(--color-exam-result-status-badge-text-inverted); }
+.exr__badge[data-tone="positive-icon"], .exr__badge[data-tone="negative-icon"] { background: var(--color-exam-result-status-badge-icon-bg); color: var(--color-exam-result-status-badge-icon-text); }
 
 /* 아래는 전부 RAW — 이 계열에는 크기 토큰이 없다. 값은 Figma 덤프 */
 .exr__badge[data-tone="positive"], .exr__badge[data-tone="negative"] { width: 76px; height: 24px; border-radius: 12px; font-size: 12px; }
@@ -2819,7 +2821,7 @@
 .exr__badge[data-tone="high"] { width: 48px; }
 .exr__badge[data-tone="medium"] { width: 64px; }
 .exr__badge[data-tone="low"] { width: 44px; }
-.exr__badge[data-tone="action"] { width: 20px; height: 20px; border-radius: 10px; font-size: 14px; }
+.exr__badge[data-tone="positive-icon"], .exr__badge[data-tone="negative-icon"] { width: 20px; height: 20px; border-radius: 10px; font-size: 14px; }
 
 .exr__card { padding: 12px; gap: 6px; }
 .exr__card > .exr__tooth { align-self: stretch; }
