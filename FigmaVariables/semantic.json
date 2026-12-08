@@ -3,7 +3,7 @@
   "source": {
     "fileKey": "dJwm3aKPCcDIGcIwZBhZPS",
     "fileName": "Cloud X 디자인시스템",
-    "exportedAt": "2026-12-07",
+    "exportedAt": "2026-12-08",
     "collection": {
       "id": "VariableCollectionId:14152:3420",
       "key": "02ad7a897b16092571d0a1cfe53d0bd314631201",
@@ -17,7 +17,7 @@
       ]
     }
   },
-  "count": 315,
+  "count": 316,
   "variables": [
     {
       "id": "VariableID:14152:3652",
@@ -7196,6 +7196,31 @@
           "id": "VariableID:b1c7e78471e99bce7ad8fa26fa093c8b6a3ebec8/17053:962",
           "key": "b1c7e78471e99bce7ad8fa26fa093c8b6a3ebec8",
           "name": "color/black/0",
+          "collection": "primitive",
+          "remote": true
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:488",
+      "key": "23c0b80a30636b0e5a5643dca5c3f9258fc984e6",
+      "name": "color/palette/yellow/fg-icon",
+      "resolvedType": "COLOR",
+      "description": "노랑 아이콘 전용(즐겨찾기 별 등). 글자는 color/palette/yellow/fg. → color/yellow/400 · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-palette-yellow-fg-icon)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:276bdcfbf8b962be3c94f15c1af5bfca378bcf5f/17053:1075",
+          "key": "276bdcfbf8b962be3c94f15c1af5bfca378bcf5f",
+          "name": "color/yellow/400",
           "collection": "primitive",
           "remote": true
         }

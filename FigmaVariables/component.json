@@ -3,7 +3,7 @@
   "source": {
     "fileKey": "dJwm3aKPCcDIGcIwZBhZPS",
     "fileName": "Cloud X 디자인시스템",
-    "exportedAt": "2026-12-07",
+    "exportedAt": "2026-12-08",
     "collection": {
       "id": "VariableCollectionId:14152:3421",
       "key": "28ede9fd3f76c151dcc406dc1f998f114b6533b8",
@@ -17,7 +17,7 @@
       ]
     }
   },
-  "count": 1729,
+  "count": 1808,
   "variables": [
     {
       "id": "VariableID:14750:284",
@@ -4806,335 +4806,6 @@
           "id": "VariableID:14175:17951",
           "key": "bdb154a08e2475f0b7ec4c09301555dc849754d1",
           "name": "color/border/neutral-subtle",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:21",
-      "key": "122ef5dd8fdaa91e101e5d2a3749b27824de38b6",
-      "name": "color/exam-result/action/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-action-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4515",
-          "key": "880a85cf9b45ffeb971f75ba7e6d18e3445b3fb6",
-          "name": "color/bg/critical/strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:22",
-      "key": "64cf70aa473c3372383268d92df6a2996dc6361e",
-      "name": "color/exam-result/action/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-action-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3684",
-          "key": "796c2825b0e988076d63a225ade6bb9baf53d764",
-          "name": "color/fg/inverted",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18307:21",
-      "key": "822772dfae7eaaf9ad021bacd6a5c8c6c25c767a",
-      "name": "color/exam-result/card/selected/border/default",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "STROKE_COLOR"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-card-selected-border-default)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:18149:4",
-          "key": "b385f3130307a384d78b92f40b2c40073376f54f",
-          "name": "color/border/selected/neutral",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18316:5",
-      "key": "a0e7fe69031aa6f6eecec20d38506c5eb76317fb",
-      "name": "color/exam-result/card/text/label",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-card-text-label)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3686",
-          "key": "09908ce5f1bec6b070791ab38009af3d755d7a20",
-          "name": "color/fg/neutral-subtle",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18316:7",
-      "key": "5f69086aacd682350d16b90ec02ea0650bd9134a",
-      "name": "color/exam-result/card/selected/text/default",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-card-selected-text-default)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:18169:486",
-          "key": "d60857945286cc091bcd1e47107dfb3bdabaac78",
-          "name": "color/fg/selected/neutral",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18316:4",
-      "key": "a687553752b79085deb5ba69a462b1df098eadbd",
-      "name": "color/exam-result/card/text/tooth",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-card-text-tooth)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3685",
-          "key": "801b816d543893658ee307741c9e87274d3429d4",
-          "name": "color/fg/neutral-strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18316:6",
-      "key": "27d09f04be3b0930c3423f04a843ee8d3ac09c35",
-      "name": "color/exam-result/card/text/value",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-card-text-value)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3685",
-          "key": "801b816d543893658ee307741c9e87274d3429d4",
-          "name": "color/fg/neutral-strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:13",
-      "key": "7b26e954d2caddec0bb1d417ce47ecebd5a5c7a1",
-      "name": "color/exam-result/polarity/negative/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-polarity-negative-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4517",
-          "key": "1367dcf59d25c7e4d3b250fb2e7e745fb3f3c4fd",
-          "name": "color/bg/critical/subtle",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:14",
-      "key": "98d741042bf7ff14a672ec6adda33b262c3b8ad6",
-      "name": "color/exam-result/polarity/negative/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-polarity-negative-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3682",
-          "key": "f5431015437ae0882a50b1633f77b5b8a976fe3e",
-          "name": "color/fg/critical",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:11",
-      "key": "960d05f8401ccf90518723d9a9728ab1633728a7",
-      "name": "color/exam-result/polarity/positive/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-polarity-positive-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4520",
-          "key": "044792e72fcdac816b6a935b5fd24ed7dd27cf16",
-          "name": "color/bg/informative/subtle",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:12",
-      "key": "8ec87e86b2e43219b01701565146b4236a523eb0",
-      "name": "color/exam-result/polarity/positive/text",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "TEXT_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-polarity-positive-text)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4248",
-          "key": "37168d42d9ae4318e2628be02ed17fad0e342263",
-          "name": "color/fg/informative",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:19",
-      "key": "0a0d6336a7eac4c14a87b38c3cf96641210bc563",
-      "name": "color/exam-result/severity/high/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-severity-high-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4512",
-          "key": "d37532e53ae8b17ab42faf513bf2b952c99ca345",
-          "name": "color/bg/positive/strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:15",
-      "key": "8a04b7ab07a60bbfd9b43a415e4d57ce082e9e42",
-      "name": "color/exam-result/severity/low/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-severity-low-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4515",
-          "key": "880a85cf9b45ffeb971f75ba7e6d18e3445b3fb6",
-          "name": "color/bg/critical/strong",
-          "collection": "semantic"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18238:17",
-      "key": "78e8c60aa45a4bd5802140fb5c85bc87bbc69a5f",
-      "name": "color/exam-result/severity/medium/bg",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "FRAME_FILL",
-        "SHAPE_FILL"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {
-        "WEB": "var(--color-exam-result-severity-medium-bg)"
-      },
-      "valuesByMode": {
-        "light": {
-          "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14189:4514",
-          "key": "fe33e094de4a39568b5fd6a4fabe3b7f92db5853",
-          "name": "color/bg/warning/strong",
           "collection": "semantic"
         }
       }
@@ -17305,9 +16976,9 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:17219:14858",
-          "key": "54152292c473b3b7e091cd75cdf3e1eead097140",
-          "name": "number/border/medium",
+          "id": "VariableID:14152:3693",
+          "key": "eb50ec8b7b7843fe4d14140717342bffe087bf08",
+          "name": "number/border/strong",
           "collection": "semantic"
         }
       }
@@ -40446,6 +40117,2171 @@
           "id": "VariableID:18183:3",
           "key": "4acd3a406c7f89533da202a0e59a4e379d4eeae8",
           "name": "color/fg/selected/brand",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2169",
+      "key": "872eb40983c0d99abe92b58f2a8363e0ef949b0e",
+      "name": "color/focus-ring/fill",
+      "resolvedType": "COLOR",
+      "description": "포커스 링 안쪽 면 · color/focus/fill",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-focus-ring-fill)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18301:16409",
+          "key": "bc265a604e2efe8f8403f7e9c61b9026c05d5af0",
+          "name": "color/focus/fill",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2170",
+      "key": "c3bbb97edf637b7aa6f6a64a2dee5d7cfce2bfff",
+      "name": "color/focus-ring/outline",
+      "resolvedType": "COLOR",
+      "description": "포커스 링 선 · color/focus/outline",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-focus-ring-outline)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3676",
+          "key": "b0be936ec4dcbdd493c79985373e3b1a5f3060ee",
+          "name": "color/focus/outline",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2171",
+      "key": "88642311c2b2a6777305f05499a174c40b807848",
+      "name": "color/focus-ring/glow",
+      "resolvedType": "COLOR",
+      "description": "포커스 링 번짐 · color/focus/glow",
+      "scopes": [
+        "EFFECT_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-focus-ring-glow)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18284:4765",
+          "key": "05eb20cf40c2bbb4dc65d569eef91bfb90095458",
+          "name": "color/focus/glow",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2172",
+      "key": "5203f687f91f0c6abed4ca1c6f487720c767cbb5",
+      "name": "color/focus-ring/glow-error",
+      "resolvedType": "COLOR",
+      "description": "오류 상태 포커스 번짐 · color/focus/glow-error",
+      "scopes": [
+        "EFFECT_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-focus-ring-glow-error)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18340:275568",
+          "key": "3df53882d18ed6a798efb3b433f4923fed09a2e5",
+          "name": "color/focus/glow-error",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2173",
+      "key": "3c26a02a28edd9f38be731269d3b6b78dcd68155",
+      "name": "number/focus-ring/outline",
+      "resolvedType": "FLOAT",
+      "description": "포커스 링 선 두께 · number/focus/outline",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-focus-ring-outline)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18284:16404",
+          "key": "832956b2a4a7a65f9ba4ad6d9a932d9aaca62874",
+          "name": "number/focus/outline",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2174",
+      "key": "c399696e6babb9b26f92a1e04028bd074e6dccfe",
+      "name": "number/focus-ring/glow",
+      "resolvedType": "FLOAT",
+      "description": "포커스 링 번짐 크기 · number/focus/glow",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-focus-ring-glow)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18284:16405",
+          "key": "557f00955b7a120a0115b1f3234a8e038c4231ec",
+          "name": "number/focus/glow",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2175",
+      "key": "ef804e2421552c4ac26e3eed6f9508d5337b1470",
+      "name": "number/focus-ring/radius/sm",
+      "resolvedType": "FLOAT",
+      "description": "포커스 링 모서리 sm · number/radius/sm",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-focus-ring-radius-sm)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2176",
+      "key": "47682e74455a5403ec61df0d7c47d04b10a93ce7",
+      "name": "number/focus-ring/radius/md",
+      "resolvedType": "FLOAT",
+      "description": "포커스 링 모서리 md · number/radius/md",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-focus-ring-radius-md)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3706",
+          "key": "c6995eb15d3aa2f4b6c8b6dca32ac8411e6d6eef",
+          "name": "number/radius/md",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2177",
+      "key": "462f856620ec3e629620b6eb6102cd105889581a",
+      "name": "number/focus-ring/radius/lg",
+      "resolvedType": "FLOAT",
+      "description": "포커스 링 모서리 lg · number/radius/lg",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-focus-ring-radius-lg)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17024:52219",
+          "key": "151d5213dd011338e800689cb121cc098db5b10c",
+          "name": "number/radius/lg",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2178",
+      "key": "6f9a2cc65edc5f4f267eda49b7c48b57bf834c84",
+      "name": "number/focus-ring/radius/full",
+      "resolvedType": "FLOAT",
+      "description": "포커스 링 모서리 full · number/radius/full",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-focus-ring-radius-full)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3710",
+          "key": "54b01b372b24028939d9d0366b28f65a0b8b081b",
+          "name": "number/radius/full",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2179",
+      "key": "2b78449c78a0d6ca2694a646a6deffc8ed1f2500",
+      "name": "color/resize-handle/bg",
+      "resolvedType": "COLOR",
+      "description": "크기 조절 손잡이 면 · color/focus/fill",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-resize-handle-bg)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18301:16409",
+          "key": "bc265a604e2efe8f8403f7e9c61b9026c05d5af0",
+          "name": "color/focus/fill",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2180",
+      "key": "a9cad55ded2b0beb0d9c5853f628204eff171ecb",
+      "name": "color/resize-handle/border",
+      "resolvedType": "COLOR",
+      "description": "크기 조절 손잡이 선 · color/focus/outline",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-resize-handle-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3676",
+          "key": "b0be936ec4dcbdd493c79985373e3b1a5f3060ee",
+          "name": "color/focus/outline",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2181",
+      "key": "3796a52f92b0dd03ef46c4b6fd1f005644e6f94d",
+      "name": "color/resize-handle/glow",
+      "resolvedType": "COLOR",
+      "description": "크기 조절 손잡이 번짐 · color/focus/glow",
+      "scopes": [
+        "EFFECT_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-resize-handle-glow)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18284:4765",
+          "key": "05eb20cf40c2bbb4dc65d569eef91bfb90095458",
+          "name": "color/focus/glow",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2182",
+      "key": "5c1a14ff5ad762e68dfd7ce5afa2fe2616bfacfa",
+      "name": "number/resize-handle/border",
+      "resolvedType": "FLOAT",
+      "description": "손잡이 선 두께 · number/focus/outline",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-resize-handle-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18284:16404",
+          "key": "832956b2a4a7a65f9ba4ad6d9a932d9aaca62874",
+          "name": "number/focus/outline",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2183",
+      "key": "65b4378ac327d3bf81ace4f289dd755759447889",
+      "name": "number/resize-handle/glow",
+      "resolvedType": "FLOAT",
+      "description": "손잡이 번짐 크기 · number/focus/glow",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-resize-handle-glow)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:18284:16405",
+          "key": "557f00955b7a120a0115b1f3234a8e038c4231ec",
+          "name": "number/focus/glow",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2184",
+      "key": "03b1fa8e9067fa964d4102e94b1283f5b18937b9",
+      "name": "number/resize-handle/radius",
+      "resolvedType": "FLOAT",
+      "description": "손잡이 모서리 · number/radius/full",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-resize-handle-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3710",
+          "key": "54b01b372b24028939d9d0366b28f65a0b8b081b",
+          "name": "number/radius/full",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2185",
+      "key": "b9b079eaf08671e4ac6c8e6e6bb9dda7d1a97390",
+      "name": "number/badge/border/default",
+      "resolvedType": "FLOAT",
+      "description": "배지 선 두께 · number/border/default",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-badge-border-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2186",
+      "key": "dbdb24bd1cbeea2e09249ec2262fb1d666616de9",
+      "name": "number/badge/border/medium",
+      "resolvedType": "FLOAT",
+      "description": "배지 굵은 선 두께 · number/border/medium",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-badge-border-medium)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17219:14858",
+          "key": "54152292c473b3b7e091cd75cdf3e1eead097140",
+          "name": "number/border/medium",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2187",
+      "key": "be07c6ee3c61c9b852c355c352977e15f895fca8",
+      "name": "color/module/title/text",
+      "resolvedType": "COLOR",
+      "description": "모듈 제목 글자 · color/fg/neutral-strong",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-module-title-text)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3685",
+          "key": "801b816d543893658ee307741c9e87274d3429d4",
+          "name": "color/fg/neutral-strong",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2188",
+      "key": "0af723a30ade53f350a22924e7a5f9e7bc939c97",
+      "name": "color/module/label/text",
+      "resolvedType": "COLOR",
+      "description": "모듈 제목줄 라벨 글자 · color/fg/neutral-faint",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-module-label-text)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14481:296",
+          "key": "d8add16fe2982c50abd219c13763f260ad1d9982",
+          "name": "color/fg/neutral-faint",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2189",
+      "key": "c90f431737baefc7dcc58f8f27be9edf4b4a7a4b",
+      "name": "color/module/shadow",
+      "resolvedType": "COLOR",
+      "description": "모듈 그림자 색 · color/shadow/raised",
+      "scopes": [
+        "EFFECT_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-module-shadow)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19973:2",
+          "key": "c1d4b5930c51e8b7b2ecdbd72033e2d59096624e",
+          "name": "color/shadow/raised",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2190",
+      "key": "146935752b703df40e3857f3c18ed8e03465c5ea",
+      "name": "number/module/shadow/blur",
+      "resolvedType": "FLOAT",
+      "description": "모듈 그림자 번짐 · number/shadow/blur/raised",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-module-shadow-blur)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19973:3",
+          "key": "7bed0aa9493440dca719fa5bec042ca24de569d3",
+          "name": "number/shadow/blur/raised",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2191",
+      "key": "045498fe8fb66fecded46dd0fe50ca240fb0649d",
+      "name": "number/module/gap/sm",
+      "resolvedType": "FLOAT",
+      "description": "모듈 제목줄 버튼·태그 사이 · number/spacing/x2",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-module-gap-sm)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2192",
+      "key": "98c9d06b73d5998eb8ba1eb1edc5e76f1b493805",
+      "name": "number/module/gap/md",
+      "resolvedType": "FLOAT",
+      "description": "모듈 제목 영역 줄 사이 · number/spacing/x4",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-module-gap-md)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3725",
+          "key": "2db9ef0d0662dba39a24eed21ee06a03d4bbaba0",
+          "name": "number/spacing/x4",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22088:2193",
+      "key": "a0a26e6d348fdde14381a519fb255cfde6d32b97",
+      "name": "number/module/gap/lg",
+      "resolvedType": "FLOAT",
+      "description": "모듈 제목줄 묶음 사이 · number/spacing/x6",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-module-gap-lg)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3726",
+          "key": "6ee24874c832c378e50d5be8701f38fb5d3a5568",
+          "name": "number/spacing/x6",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22095:39",
+      "key": "18ffd5c50be3377a812777ca6e4aae76855581c8",
+      "name": "number/switch/md/padding/thumb-side",
+      "resolvedType": "FLOAT",
+      "description": "md 스위치 손잡이 쪽 안쪽 여백 · number/spacing/x1",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-switch-md-padding-thumb-side)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3722",
+          "key": "79905e0278b1c6607c45a04954678fbf436d4c48",
+          "name": "number/spacing/x1",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22095:40",
+      "key": "de2bcbfa6cfa1ff953cdc3d9ae0bce87a5e1d40a",
+      "name": "number/switch/md/padding/label-side",
+      "resolvedType": "FLOAT",
+      "description": "md 스위치 켜짐 글자 쪽 안쪽 여백 · number/spacing/x4",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-switch-md-padding-label-side)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3725",
+          "key": "2db9ef0d0662dba39a24eed21ee06a03d4bbaba0",
+          "name": "number/spacing/x4",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22095:41",
+      "key": "b960548171459ec5a3e1bfcdc15ea697541a9fd1",
+      "name": "number/switch/lg/padding/thumb-side",
+      "resolvedType": "FLOAT",
+      "description": "lg 스위치 손잡이 쪽 안쪽 여백 · number/spacing/x2",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-switch-lg-padding-thumb-side)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22095:42",
+      "key": "b3d8e25f917f9dafba8e9505de6f730b2cec2e3c",
+      "name": "color/input/text/error",
+      "resolvedType": "COLOR",
+      "description": "입력 칸 오류 상태 값 글자 · color/fg/critical",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-input-text-error)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3682",
+          "key": "f5431015437ae0882a50b1633f77b5b8a976fe3e",
+          "name": "color/fg/critical",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:489",
+      "key": "c43176cd76b68adc8fc9456a84d7b777eb04c7fd",
+      "name": "number/toggle-button-favorite/sm/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/sm · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-favorite-sm-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3713",
+          "key": "bff0c3493c03b8fe69e8222e28b0f50c72230b43",
+          "name": "number/size/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:490",
+      "key": "9eef2d0fe8d273f9a43145c0306361aa86acb675",
+      "name": "number/toggle-button-favorite/sm/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-favorite-sm-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:491",
+      "key": "eb843151d76b1e8217dde0d51ce9c66f1ba3ae4b",
+      "name": "color/toggle-button-favorite/bg/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/ghost/default · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-favorite-bg-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3659",
+          "key": "7ab9cc6c323168fa347d88e7e379db6ec4eac7de",
+          "name": "color/bg/ghost/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:492",
+      "key": "57baee3c634aebd4c8bf3002e81754158a1aa62a",
+      "name": "color/toggle-button-favorite/bg/hover",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/ghost/hover · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-favorite-bg-hover)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3660",
+          "key": "7b12b4475ef83d546edd491dcfaeafe655e05a7c",
+          "name": "color/bg/ghost/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:493",
+      "key": "3f438665b711de4cbaaa4cbb95b4077d4f4ec444",
+      "name": "color/toggle-button-favorite/bg/pressed",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/ghost/pressed · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-favorite-bg-pressed)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3661",
+          "key": "086bacf7f2f2944b70b40fa348967d8f9891db2e",
+          "name": "color/bg/ghost/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:494",
+      "key": "5496ef172482f14c5439cf4f7eb2ba9a4fa6e3c7",
+      "name": "color/toggle-button-favorite/bg/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/ghost/default · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-favorite-bg-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3659",
+          "key": "7ab9cc6c323168fa347d88e7e379db6ec4eac7de",
+          "name": "color/bg/ghost/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:495",
+      "key": "c9bdd53f8495a80126ec58700131a1faf837fec3",
+      "name": "number/toggle-button-favorite/xl/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xl · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-favorite-xl-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3715",
+          "key": "d64a1698ad59cdea96691ef8b91d9e3f389dbc00",
+          "name": "number/size/xl",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:496",
+      "key": "4566c8359720ccc186c5cf27b652dd29a16615ee",
+      "name": "number/toggle-button-favorite/xl/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/md · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-favorite-xl-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3706",
+          "key": "c6995eb15d3aa2f4b6c8b6dca32ac8411e6d6eef",
+          "name": "number/radius/md",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:497",
+      "key": "b8a4880b35c4ff8e29bdd3c17d44a806f53cc119",
+      "name": "number/toggle-button-favorite/xs/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xs · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-favorite-xs-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3712",
+          "key": "56dc6df0db577c72f3923de52ff1c07523b0e93a",
+          "name": "number/size/xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:498",
+      "key": "b851879220ab98f25ff66d83f40f6aa632b0b2b6",
+      "name": "number/toggle-button-favorite/xs/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-favorite-xs-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:499",
+      "key": "50b07d5396acca4c90f89e8a92cb4bdc1449f628",
+      "name": "number/toggle-button-favorite/md/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/md · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-favorite-md-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3714",
+          "key": "841eec8642086a59c410a90e4b7e8710c63eb974",
+          "name": "number/size/md",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:500",
+      "key": "df6bb906d071896f175874f6db9421255de521d6",
+      "name": "number/toggle-button-favorite/md/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-favorite-md-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:501",
+      "key": "b79774098ee7a71afd788cfdbc365dba66abd65d",
+      "name": "number/toggle-button-favorite/sm/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xs · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-favorite-sm-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14427:446",
+          "key": "3075a79083137583928d038fc73fea5beee514c7",
+          "name": "number/size/2xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:502",
+      "key": "bda2eb316aeaeb8161d4aa72064237fb4853c050",
+      "name": "color/toggle-button-favorite/icon/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/neutral-mute · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-favorite-icon-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17677:73469",
+          "key": "8cfc60cfcd2f249c5d804a08cb9a9413c1d0b853",
+          "name": "color/fg/neutral-mute",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:503",
+      "key": "09cbf5f8978fcadf7f438e1d87e96a2413b4c1fa",
+      "name": "color/toggle-button-favorite/icon/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/disabled · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-favorite-icon-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3683",
+          "key": "babdce8d18197be701a8d391f9da92debe3fd465",
+          "name": "color/fg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:504",
+      "key": "6c3f4630abc2f539d3f27526fcab49115f04af96",
+      "name": "color/toggle-button-favorite/selected/icon/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/palette/yellow/fg-icon · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-favorite-selected-icon-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:22097:488",
+          "key": "23c0b80a30636b0e5a5643dca5c3f9258fc984e6",
+          "name": "color/palette/yellow/fg-icon",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:505",
+      "key": "afe9e5b25ebc7864b98862f6f82461a8bb33696b",
+      "name": "color/toggle-button-favorite/selected/icon/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/disabled · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-favorite-selected-icon-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3683",
+          "key": "babdce8d18197be701a8d391f9da92debe3fd465",
+          "name": "color/fg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:506",
+      "key": "9e2ba7cebc84c6415fad3b70ec662e315ad85352",
+      "name": "number/toggle-button-favorite/xl/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xs · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-favorite-xl-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3712",
+          "key": "56dc6df0db577c72f3923de52ff1c07523b0e93a",
+          "name": "number/size/xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:507",
+      "key": "506ba034070cf9ef96c34261346db242fd828ca0",
+      "name": "number/toggle-button-favorite/xs/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xs · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-favorite-xs-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14427:446",
+          "key": "3075a79083137583928d038fc73fea5beee514c7",
+          "name": "number/size/2xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:508",
+      "key": "e40e5ff01d5e68d26e53b41c712f3b60189a8e7e",
+      "name": "number/toggle-button-favorite/md/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xs · ToggleButton_Favorite · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-favorite-md-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14427:446",
+          "key": "3075a79083137583928d038fc73fea5beee514c7",
+          "name": "number/size/2xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:509",
+      "key": "118766431f7ae355880905a43532b4d14573cbf1",
+      "name": "number/toggle-button-like/sm/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/sm · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-like-sm-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3713",
+          "key": "bff0c3493c03b8fe69e8222e28b0f50c72230b43",
+          "name": "number/size/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:510",
+      "key": "8b47073504a8e0592378c55a966e63ae338233e5",
+      "name": "number/toggle-button-like/sm/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-like-sm-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:511",
+      "key": "5bf5c2cfc5549b06384bf8f81137a6deb6880aee",
+      "name": "color/toggle-button-like/bg/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/ghost/default · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-like-bg-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3659",
+          "key": "7ab9cc6c323168fa347d88e7e379db6ec4eac7de",
+          "name": "color/bg/ghost/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:512",
+      "key": "a399473df96f92e7d1a7e79b338afd409ea99f61",
+      "name": "color/toggle-button-like/bg/hover",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/ghost/hover · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-like-bg-hover)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3660",
+          "key": "7b12b4475ef83d546edd491dcfaeafe655e05a7c",
+          "name": "color/bg/ghost/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:513",
+      "key": "7a2658076ece83899486f07fccbd282a89bfeefa",
+      "name": "color/toggle-button-like/bg/pressed",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/ghost/pressed · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-like-bg-pressed)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3661",
+          "key": "086bacf7f2f2944b70b40fa348967d8f9891db2e",
+          "name": "color/bg/ghost/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:514",
+      "key": "e88a93a9513ae4edbc80c52344963f91358d3430",
+      "name": "color/toggle-button-like/bg/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/ghost/default · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-like-bg-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3659",
+          "key": "7ab9cc6c323168fa347d88e7e379db6ec4eac7de",
+          "name": "color/bg/ghost/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:515",
+      "key": "0b49d2672861f02132f3713b2e624d10c03220ee",
+      "name": "number/toggle-button-like/xl/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xl · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-like-xl-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3715",
+          "key": "d64a1698ad59cdea96691ef8b91d9e3f389dbc00",
+          "name": "number/size/xl",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:516",
+      "key": "5f01d742b2f044d511a933d090894197de707838",
+      "name": "number/toggle-button-like/xl/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/md · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-like-xl-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3706",
+          "key": "c6995eb15d3aa2f4b6c8b6dca32ac8411e6d6eef",
+          "name": "number/radius/md",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:517",
+      "key": "4d95b87674549286d2241db85a173429910251de",
+      "name": "number/toggle-button-like/xs/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xs · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-like-xs-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3712",
+          "key": "56dc6df0db577c72f3923de52ff1c07523b0e93a",
+          "name": "number/size/xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:518",
+      "key": "92080b23814c2ab241ac213f1be2b06f0d0de152",
+      "name": "number/toggle-button-like/xs/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-like-xs-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:519",
+      "key": "e009d263a82bb6cff27ba100afaef28c9be4f60b",
+      "name": "number/toggle-button-like/md/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/md · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-like-md-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3714",
+          "key": "841eec8642086a59c410a90e4b7e8710c63eb974",
+          "name": "number/size/md",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:520",
+      "key": "066ee91777dc085208721415447aef1683cc852f",
+      "name": "number/toggle-button-like/md/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-like-md-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:521",
+      "key": "f8853878d98a09924077630258d56dc7200f32c3",
+      "name": "number/toggle-button-like/sm/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xs · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-like-sm-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14427:446",
+          "key": "3075a79083137583928d038fc73fea5beee514c7",
+          "name": "number/size/2xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:522",
+      "key": "4a3a71ee7eddbefc18f42bc97a7b62c35f806a8e",
+      "name": "color/toggle-button-like/icon/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/neutral-mute · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-like-icon-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17677:73469",
+          "key": "8cfc60cfcd2f249c5d804a08cb9a9413c1d0b853",
+          "name": "color/fg/neutral-mute",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:523",
+      "key": "5c5712ba6671bce05acc117a1db0a84b5fdf596e",
+      "name": "color/toggle-button-like/icon/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/disabled · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-like-icon-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3683",
+          "key": "babdce8d18197be701a8d391f9da92debe3fd465",
+          "name": "color/fg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:524",
+      "key": "2783549e0ed48428c0406a18c8bb1cc4df346ba7",
+      "name": "color/toggle-button-like/selected/icon/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/palette/red/fg · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-like-selected-icon-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14430:303",
+          "key": "682d7d12c487221339d1c25a88ce2e2c2a63de58",
+          "name": "color/palette/red/fg",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:525",
+      "key": "202e19d5cf6f578749e3b3fd4049cb9e9f3981b9",
+      "name": "color/toggle-button-like/selected/icon/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/disabled · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-like-selected-icon-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3683",
+          "key": "babdce8d18197be701a8d391f9da92debe3fd465",
+          "name": "color/fg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:526",
+      "key": "bfd22b53a7f764153ab804c9e34fdca506782812",
+      "name": "number/toggle-button-like/xl/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xs · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-like-xl-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3712",
+          "key": "56dc6df0db577c72f3923de52ff1c07523b0e93a",
+          "name": "number/size/xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:527",
+      "key": "4e3c0ede876e8d46f62a58a3d32f9c6a6caf8116",
+      "name": "number/toggle-button-like/xs/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xs · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-like-xs-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14427:446",
+          "key": "3075a79083137583928d038fc73fea5beee514c7",
+          "name": "number/size/2xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:528",
+      "key": "c9b0c1b3b9a41726ce17375f6a760001f611d1e7",
+      "name": "number/toggle-button-like/md/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xs · ToggleButton_Like · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-like-md-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14427:446",
+          "key": "3075a79083137583928d038fc73fea5beee514c7",
+          "name": "number/size/2xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:529",
+      "key": "fda44af7f226df8c2eb6e32b0d5d37a942687009",
+      "name": "number/toggle-button-bookmark/sm/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/sm · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-bookmark-sm-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3713",
+          "key": "bff0c3493c03b8fe69e8222e28b0f50c72230b43",
+          "name": "number/size/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:530",
+      "key": "84db2a49e09545315367a7dce33c8f381135be13",
+      "name": "number/toggle-button-bookmark/sm/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-bookmark-sm-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:531",
+      "key": "624de24ca838a15c946c8b8d2c9022085bed0d24",
+      "name": "color/toggle-button-bookmark/bg/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/ghost/default · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-bookmark-bg-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3659",
+          "key": "7ab9cc6c323168fa347d88e7e379db6ec4eac7de",
+          "name": "color/bg/ghost/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:532",
+      "key": "52b8f1e6b53ff232be42e303a363771f798e8d7b",
+      "name": "color/toggle-button-bookmark/bg/hover",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/ghost/hover · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-bookmark-bg-hover)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3660",
+          "key": "7b12b4475ef83d546edd491dcfaeafe655e05a7c",
+          "name": "color/bg/ghost/hover",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:533",
+      "key": "ba02246b093e99fd3424d0933594ef3dfb3428b7",
+      "name": "color/toggle-button-bookmark/bg/pressed",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/ghost/pressed · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-bookmark-bg-pressed)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3661",
+          "key": "086bacf7f2f2944b70b40fa348967d8f9891db2e",
+          "name": "color/bg/ghost/pressed",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:534",
+      "key": "b83cf9811d45b191b9355cf22966b7c0568e1f87",
+      "name": "color/toggle-button-bookmark/bg/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/ghost/default · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-bookmark-bg-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3659",
+          "key": "7ab9cc6c323168fa347d88e7e379db6ec4eac7de",
+          "name": "color/bg/ghost/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:535",
+      "key": "7fc5a4e757776f339ad8f48d516a0c76a75071e7",
+      "name": "number/toggle-button-bookmark/xl/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xl · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-bookmark-xl-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3715",
+          "key": "d64a1698ad59cdea96691ef8b91d9e3f389dbc00",
+          "name": "number/size/xl",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:536",
+      "key": "c29036d9a39adfcf8a86d8c2d606446619ad0465",
+      "name": "number/toggle-button-bookmark/xl/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/md · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-bookmark-xl-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3706",
+          "key": "c6995eb15d3aa2f4b6c8b6dca32ac8411e6d6eef",
+          "name": "number/radius/md",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:537",
+      "key": "4364d42673675235887c568d40f0c460e6445f6d",
+      "name": "number/toggle-button-bookmark/xs/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xs · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-bookmark-xs-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3712",
+          "key": "56dc6df0db577c72f3923de52ff1c07523b0e93a",
+          "name": "number/size/xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:538",
+      "key": "d90a822710643a42121bf8a87ac2ba8965b5aefa",
+      "name": "number/toggle-button-bookmark/xs/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-bookmark-xs-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:539",
+      "key": "4857e4ef4593913c0212a2c92b1c81e07301476f",
+      "name": "number/toggle-button-bookmark/md/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/md · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-bookmark-md-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3714",
+          "key": "841eec8642086a59c410a90e4b7e8710c63eb974",
+          "name": "number/size/md",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:540",
+      "key": "69623f5b0273e671f1fcc47204bccc323892118d",
+      "name": "number/toggle-button-bookmark/md/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-bookmark-md-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:541",
+      "key": "fff0fe2b1b147bb547102d8b21eae8c326aa9a8d",
+      "name": "number/toggle-button-bookmark/sm/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xs · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-bookmark-sm-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14427:446",
+          "key": "3075a79083137583928d038fc73fea5beee514c7",
+          "name": "number/size/2xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:542",
+      "key": "808e41790164fe5d67202bce79083c3b6dddee73",
+      "name": "color/toggle-button-bookmark/icon/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/neutral-mute · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-bookmark-icon-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:17677:73469",
+          "key": "8cfc60cfcd2f249c5d804a08cb9a9413c1d0b853",
+          "name": "color/fg/neutral-mute",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:543",
+      "key": "c2f3d45cdb1f10f611b140c8c705db87bf47caea",
+      "name": "color/toggle-button-bookmark/icon/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/disabled · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-bookmark-icon-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3683",
+          "key": "babdce8d18197be701a8d391f9da92debe3fd465",
+          "name": "color/fg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:544",
+      "key": "04b647d942e1bbfcf90a4628fc536810213e8fb5",
+      "name": "color/toggle-button-bookmark/selected/icon/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/palette/blue/fg · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-bookmark-selected-icon-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19996:5",
+          "key": "5c53772208bf43c77c5f57161cff43436c89e329",
+          "name": "color/palette/blue/fg",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:545",
+      "key": "ab3a8be636b38eb0f446a2153ea062242a0ca99c",
+      "name": "color/toggle-button-bookmark/selected/icon/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/disabled · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-toggle-button-bookmark-selected-icon-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3683",
+          "key": "babdce8d18197be701a8d391f9da92debe3fd465",
+          "name": "color/fg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:546",
+      "key": "d9a32f4bf7675e3b5b1f5c68e29ee182d901b2f0",
+      "name": "number/toggle-button-bookmark/xl/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xs · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-bookmark-xl-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3712",
+          "key": "56dc6df0db577c72f3923de52ff1c07523b0e93a",
+          "name": "number/size/xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:547",
+      "key": "c4541d55a15ccb09e81d94856682ce698e95c015",
+      "name": "number/toggle-button-bookmark/xs/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xs · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-bookmark-xs-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14427:446",
+          "key": "3075a79083137583928d038fc73fea5beee514c7",
+          "name": "number/size/2xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22097:548",
+      "key": "f0116ad6f004d023381a861279d6fed555da5d9a",
+      "name": "number/toggle-button-bookmark/md/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xs · ToggleButton_Bookmark · 2026-12-07",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-toggle-button-bookmark-md-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14427:446",
+          "key": "3075a79083137583928d038fc73fea5beee514c7",
+          "name": "number/size/2xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22102:238",
+      "key": "7de76f14ef1ffb5acc3baa03ea9274cd869381ad",
+      "name": "number/switch/md/gap",
+      "resolvedType": "FLOAT",
+      "description": "md 스위치 손잡이와 글자 사이 · number/spacing/x2",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-switch-md-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22102:239",
+      "key": "1cfc83e224cdc59f15e99c800fa36a36bfe3f1ba",
+      "name": "number/switch/lg/gap",
+      "resolvedType": "FLOAT",
+      "description": "lg 스위치 손잡이와 글자 사이 · number/spacing/x2",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-switch-lg-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22102:240",
+      "key": "7395771251241ac2be2f6d6abec41a978ef2cafd",
+      "name": "number/switch/lg/padding/label-side",
+      "resolvedType": "FLOAT",
+      "description": "lg 스위치 글자 쪽 안쪽 여백 · number/spacing/x6",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-switch-lg-padding-label-side)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3726",
+          "key": "6ee24874c832c378e50d5be8701f38fb5d3a5568",
+          "name": "number/spacing/x6",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22102:241",
+      "key": "15be8b0401d074bc10cf2167280cbe78cddc936a",
+      "name": "color/module/icon",
+      "resolvedType": "COLOR",
+      "description": "모듈 제목줄 아이콘 · color/fg/neutral-strong",
+      "scopes": [
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-module-icon)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3685",
+          "key": "801b816d543893658ee307741c9e87274d3429d4",
+          "name": "color/fg/neutral-strong",
           "collection": "semantic"
         }
       }
