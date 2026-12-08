@@ -2925,7 +2925,9 @@ code.nm-no { color:var(--sb-ink3); text-decoration:line-through; background:none
 .sb-nav a:hover { background:var(--sb-hover); color:var(--sb-ink); }
 .sb-nav a.on { background:var(--sb-hover); color:var(--sb-ink); font-weight:700; }
 .sb-nav a.on::before { content:""; position:absolute; left:8px; top:8px; bottom:8px; width:2px; border-radius:2px; background:var(--sb-ink); }
-.sb-nav a.sb-off { color:var(--sb-ink3); opacity:.45; cursor:default; pointer-events:none; }   /* 준비 중 — 페이지가 없어 못 들어간다 */
+.sb-nav a.sb-off { color:var(--sb-ink3); opacity:.45; cursor:default; }   /* 준비 중 — 페이지가 없어 못 들어간다(href 없음). 마우스를 올리면 수정일만 보인다 */
+.sb-nav a[data-updated]:hover::after { content:attr(data-updated) " 수정"; position:absolute; right:10px; top:50%; transform:translateY(-50%);
+  font-size:12px; line-height:16px; font-weight:400; color:var(--sb-ink3); white-space:nowrap; pointer-events:none; background:var(--sb-hover); padding-left:8px; }   /* 목록 항목에 마우스를 올리면 마지막 수정일(문서·스토리 파일의 마지막 커밋) */
 .sb-theme { left:auto; right:24px; top:18px; bottom:auto; border:0; background:var(--sb-card); box-shadow:var(--sb-shadow); }
 
 .sb-toc { padding-left:0; }
@@ -10545,66 +10547,66 @@ html:has(> body.sb-v9) { --sb-bg:var(--color-bg-layer-layer02); }   /* 바탕 �
     <div class="sb-brand"><h1>OX Design System</h1></div>
     <input class="sb-search" id="sb-search" placeholder="검색" autocomplete="off">
     <div id="sb-links"><a href="#g-Start" data-ko="시작하기">Get Started</a>
-<div class="sb-group">파운데이션</div><a href="#f-Color">Color</a><a href="#f-Number">Number</a><a href="#f-Typography">Typography</a><a href="#c-Icon" data-ko="아이콘">Icon</a><a href="#f-Layout">Layout</a><a href="#f-Tokens" data-ko="토큰">Token</a>
+<div class="sb-group">파운데이션</div><a href="#f-Color" data-updated="12-07" aria-description="12-07 수정">Color</a><a href="#f-Number" data-updated="11-02" aria-description="11-02 수정">Number</a><a href="#f-Typography" data-updated="11-09" aria-description="11-09 수정">Typography</a><a href="#c-Icon" data-ko="아이콘">Icon</a><a href="#f-Layout" data-updated="11-02" aria-description="11-02 수정">Layout</a><a href="#f-Tokens" data-ko="토큰" data-updated="12-07" aria-description="12-07 수정">Token</a>
 <div class="sb-group">규칙</div><a href="#f-Naming" data-ko="네이밍 규칙">Naming</a><a href="#f-Screen" data-ko="화면 운영가이드">Screen</a>
 <div class="sb-group">행동</div>
-<a href="#c-Button">Button</a>
-<a href="#c-FloatingButton">FloatingButton</a>
-<a href="#c-FloatingNav">FloatingNav</a>
-<a href="#c-FocusRing">FocusRing</a>
+<a href="#c-Button" data-updated="12-08" aria-description="12-08 수정">Button</a>
+<a href="#c-FloatingButton" data-updated="12-08" aria-description="12-08 수정">FloatingButton</a>
+<a href="#c-FloatingNav" data-updated="12-08" aria-description="12-08 수정">FloatingNav</a>
+<a href="#c-FocusRing" data-updated="11-30" aria-description="11-30 수정">FocusRing</a>
 <div class="sb-group">보기 제어</div>
-<a href="#c-Tab">Tab</a>
-<a href="#c-SegmentedControl">SegmentedControl</a>
+<a href="#c-Tab" data-updated="12-08" aria-description="12-08 수정">Tab</a>
+<a href="#c-SegmentedControl" data-updated="12-08" aria-description="12-08 수정">SegmentedControl</a>
 <div class="sb-group">입력</div>
-<a href="#c-Checkbox">Checkbox</a>
-<a href="#c-Radio">Radio</a>
-<a href="#c-Slider">Slider</a>
-<a href="#c-Switch">Switch</a>
-<a href="#c-Input">Input</a>
-<a href="#c-Textarea">Textarea</a>
-<a href="#c-Select">Select</a>
-<a href="#c-Search">Search</a>
-<a href="#c-Stepper">Stepper</a>
-<a href="#c-DatePicker">DatePicker</a>
+<a href="#c-Checkbox" data-updated="12-02" aria-description="12-02 수정">Checkbox</a>
+<a href="#c-Radio" data-updated="12-08" aria-description="12-08 수정">Radio</a>
+<a href="#c-Slider" data-updated="12-08" aria-description="12-08 수정">Slider</a>
+<a href="#c-Switch" data-updated="12-08" aria-description="12-08 수정">Switch</a>
+<a href="#c-Input" data-updated="12-08" aria-description="12-08 수정">Input</a>
+<a href="#c-Textarea" data-updated="12-08" aria-description="12-08 수정">Textarea</a>
+<a href="#c-Select" data-updated="12-08" aria-description="12-08 수정">Select</a>
+<a href="#c-Search" data-updated="12-08" aria-description="12-08 수정">Search</a>
+<a href="#c-Stepper" data-updated="12-08" aria-description="12-08 수정">Stepper</a>
+<a href="#c-DatePicker" data-updated="12-08" aria-description="12-08 수정">DatePicker</a>
 <div class="sb-group">데이터 표시</div>
-<a href="#c-Avatar">Avatar</a>
-<a href="#c-Table">Table</a>
-<a href="#c-List">List</a>
-<a href="#c-Tag">Tag</a>
-<a href="#c-Marker">Marker</a>
+<a href="#c-Avatar" data-updated="11-09" aria-description="11-09 수정">Avatar</a>
+<a href="#c-Table" data-updated="12-08" aria-description="12-08 수정">Table</a>
+<a href="#c-List" data-updated="12-08" aria-description="12-08 수정">List</a>
+<a href="#c-Tag" data-updated="12-08" aria-description="12-08 수정">Tag</a>
+<a href="#c-Marker" data-updated="11-30" aria-description="11-30 수정">Marker</a>
 <div class="sb-group">네비게이션</div>
-<a href="#c-GNB">GNB</a>
-<a href="#c-LNB">LNB</a>
+<a href="#c-GNB" data-updated="12-08" aria-description="12-08 수정">GNB</a>
+<a href="#c-LNB" data-updated="12-08" aria-description="12-08 수정">LNB</a>
 <div class="sb-group">오버레이·메뉴</div>
-<a href="#c-Menu">Menu</a>
+<a href="#c-Menu" data-updated="12-08" aria-description="12-08 수정">Menu</a>
 <div class="sb-group">구조·조작</div>
-<a href="#c-Tooltip">Tooltip</a>
-<a href="#c-Modal">Modal</a>
-<a href="#c-Dialog">Dialog</a>
-<a href="#c-Toast">Toast</a>
-<a href="#c-Notification">Notification</a>
-<a href="#c-ResizeHandle">ResizeHandle</a>
-<a href="#c-Divider">Divider</a>
-<a href="#c-Module">Module</a>
-<a href="#c-Accordion">Accordion</a>
+<a href="#c-Tooltip" data-updated="12-08" aria-description="12-08 수정">Tooltip</a>
+<a href="#c-Modal" data-updated="12-08" aria-description="12-08 수정">Modal</a>
+<a href="#c-Dialog" data-updated="12-08" aria-description="12-08 수정">Dialog</a>
+<a href="#c-Toast" data-updated="12-08" aria-description="12-08 수정">Toast</a>
+<a href="#c-Notification" data-updated="12-08" aria-description="12-08 수정">Notification</a>
+<a href="#c-ResizeHandle" data-updated="12-08" aria-description="12-08 수정">ResizeHandle</a>
+<a href="#c-Divider" data-updated="12-08" aria-description="12-08 수정">Divider</a>
+<a href="#c-Module" data-updated="11-09" aria-description="11-09 수정">Module</a>
+<a href="#c-Accordion" data-updated="11-30" aria-description="11-30 수정">Accordion</a>
 <div class="sb-group">도메인 전용</div>
-<a href="#c-ReservationCell">ReservationCell</a>
-<a href="#c-TreatmentButton">TreatmentButton</a>
-<a href="#c-MedicalAlert">MedicalAlert</a>
-<a href="#c-ToothChart">ToothChart</a>
-<a href="#c-ExamResult">ExamResult</a>
+<a href="#c-ReservationCell" data-updated="12-08" aria-description="12-08 수정">ReservationCell</a>
+<a href="#c-TreatmentButton" data-updated="10-30" aria-description="10-30 수정">TreatmentButton</a>
+<a href="#c-MedicalAlert" data-updated="12-08" aria-description="12-08 수정">MedicalAlert</a>
+<a href="#c-ToothChart" data-updated="12-08" aria-description="12-08 수정">ToothChart</a>
+<a href="#c-ExamResult" data-updated="12-08" aria-description="12-08 수정">ExamResult</a>
 <div class="sb-group">준비 중</div>
-<a class="sb-off" aria-disabled="true">ToggleButton</a>
-<a class="sb-off" aria-disabled="true">NumberKeypad</a>
-<a class="sb-off" aria-disabled="true">ColorPicker</a>
-<a class="sb-off" aria-disabled="true">TimeButton</a>
-<a class="sb-off" aria-disabled="true">Badge</a>
-<a class="sb-off" aria-disabled="true">Pagination</a>
-<a class="sb-off" aria-disabled="true">DateIndex</a>
-<a class="sb-off" aria-disabled="true">PeriodontalChart</a>
-<a class="sb-off" aria-disabled="true">GraphicChart</a>
-<a class="sb-off" aria-disabled="true">Timeline</a>
-<a class="sb-off" aria-disabled="true">DocumentThumbnail</a>
+<a class="sb-off" aria-disabled="true" data-updated="12-07" aria-description="12-07 수정">ToggleButton</a>
+<a class="sb-off" aria-disabled="true" data-updated="12-08" aria-description="12-08 수정">NumberKeypad</a>
+<a class="sb-off" aria-disabled="true" data-updated="12-08" aria-description="12-08 수정">ColorPicker</a>
+<a class="sb-off" aria-disabled="true" data-updated="12-02" aria-description="12-02 수정">TimeButton</a>
+<a class="sb-off" aria-disabled="true" data-updated="12-08" aria-description="12-08 수정">Badge</a>
+<a class="sb-off" aria-disabled="true" data-updated="12-08" aria-description="12-08 수정">Pagination</a>
+<a class="sb-off" aria-disabled="true" data-updated="12-08" aria-description="12-08 수정">DateIndex</a>
+<a class="sb-off" aria-disabled="true" data-updated="12-08" aria-description="12-08 수정">PeriodontalChart</a>
+<a class="sb-off" aria-disabled="true" data-updated="12-08" aria-description="12-08 수정">GraphicChart</a>
+<a class="sb-off" aria-disabled="true" data-updated="12-02" aria-description="12-02 수정">Timeline</a>
+<a class="sb-off" aria-disabled="true" data-updated="12-07" aria-description="12-07 수정">DocumentThumbnail</a>
 <div class="sb-group">안내</div><a href="#g-Intro">이 스토리북은 어떻게 돌아가나</a><a href="#g-Research">컴포넌트 페이지 구조</a><a href="#g-Registry">번호표</a></div>
   </nav>
   <main class="sb-main">
