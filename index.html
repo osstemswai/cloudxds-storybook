@@ -10729,6 +10729,7 @@ html:has(> body.sb-v9) { --sb-bg:var(--color-bg-layer-layer02); }   /* 바탕 �
 <a href="#c-MedicalAlert" data-updated="12-08" aria-description="12-08 수정">MedicalAlert</a>
 <a href="#c-ToothChart" data-updated="12-08" aria-description="12-08 수정">ToothChart</a>
 <a href="#c-ExamResult" data-updated="12-08" aria-description="12-08 수정">ExamResult</a>
+<a href="#c-Timeline" data-updated="12-08" aria-description="12-08 수정">Timeline</a>
 <div class="sb-group">준비 중</div>
 <a class="sb-off" aria-disabled="true" data-updated="12-08" aria-description="12-08 수정">NumberKeypad</a>
 <a class="sb-off" aria-disabled="true" data-updated="12-08" aria-description="12-08 수정">ColorPicker</a>
@@ -10738,7 +10739,6 @@ html:has(> body.sb-v9) { --sb-bg:var(--color-bg-layer-layer02); }   /* 바탕 �
 <a class="sb-off" aria-disabled="true" data-updated="12-08" aria-description="12-08 수정">DateIndex</a>
 <a class="sb-off" aria-disabled="true" data-updated="12-08" aria-description="12-08 수정">PeriodontalChart</a>
 <a class="sb-off" aria-disabled="true" data-updated="12-02" aria-description="12-02 수정">GraphicChart</a>
-<a class="sb-off" aria-disabled="true" data-updated="12-02" aria-description="12-02 수정">Timeline</a>
 <a class="sb-off" aria-disabled="true" data-updated="12-07" aria-description="12-07 수정">DocumentThumbnail</a>
 <div class="sb-group">안내</div><a href="#g-Intro">이 스토리북은 어떻게 돌아가나</a><a href="#g-Research">컴포넌트 페이지 구조</a><a href="#g-Registry">번호표</a></div>
   </nav>
@@ -31136,6 +31136,175 @@ function enhanceExamResult(root, { onChange } = {}) {
 - 수치 토큰 `number/exam-result/gap`을 CSS가 쓰지 않습니다. 카드 안 간격이 Figma에서 변수에 묶여 있지 않아 RAW로 적었습니다.
 </script>
 </section>
+<section class="sb-comp" id="c-Timeline" data-comp="Timeline">
+<h2>Timeline</h2>
+<p class="sb-lead">리콜 일정을 가로 축 위에 달·날 단위로 늘어놓아 보여 주는 타임라인입니다. 칸(TimelineMonth · TimelineDay)을 이어 붙여 한 줄을 만듭니다.</p>
+<div class="sb-actions"><button type="button" class="sb-btn js-md"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M13 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/></svg><span>Copy Markdown</span></button><div class="sb-dd"><button type="button" class="sb-btn sb-dd__t" aria-haspopup="menu" aria-expanded="false"><span>Open</span><svg viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8l4 4 4-4"/></svg></button><div class="sb-dd__m" role="menu" hidden><button type="button" role="menuitem" data-open="md"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h12M4 10h12M4 14h8"/></svg><span>View as Markdown</span><svg class="sb-ext" viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 4h5v5M16 4l-7 7M14 11v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4"/></svg></button><button type="button" role="menuitem" data-open="scira"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 3v4M10 13v4M3 10h4M13 10h4M5.5 5.5l2 2M12.5 12.5l2 2M14.5 5.5l-2 2M7.5 12.5l-2 2"/></svg><span>Open in Scira AI</span><svg class="sb-ext" viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 4h5v5M16 4l-7 7M14 11v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4"/></svg></button><button type="button" role="menuitem" data-open="chatgpt"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h12v8H9l-4 3v-3H4z"/></svg><span>Open in ChatGPT</span><svg class="sb-ext" viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 4h5v5M16 4l-7 7M14 11v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4"/></svg></button><button type="button" role="menuitem" data-open="claude"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h12v8H9l-4 3v-3H4z"/></svg><span>Open in Claude</span><svg class="sb-ext" viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 4h5v5M16 4l-7 7M14 11v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4"/></svg></button><button type="button" role="menuitem" data-open="cursor"><svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 6l-4 4 4 4M13 6l4 4-4 4"/></svg><span>Open in Cursor</span><svg class="sb-ext" viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 4h5v5M16 4l-7 7M14 11v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4"/></svg></button></div></div><button type="button" class="sb-btn js-css"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M13 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/></svg><span>CSS 복사</span></button><a class="sb-btn" href="https://www.figma.com/design/dJwm3aKPCcDIGcIwZBhZPS/?node-id=21921-29394" target="_blank" rel="noopener"><svg width="9" height="14" viewBox="0 0 38 57" aria-hidden="true"><path fill="#1abcfe" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/><path fill="#0acf83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/><path fill="#ff7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z"/><path fill="#f24e1e" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/><path fill="#a259ff" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/></svg><span>Figma에서 열기</span><svg class="sb-ext" viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M11 4h5v5M16 4l-7 7M14 11v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4"/></svg></a></div>
+<h3 class="sb-h3 ">플레이그라운드</h3><div class="pg" data-tpl="&lt;ol class=&quot;timeline&quot;&gt;&lt;li class=&quot;timeline-day&quot; data-type=&quot;{type}&quot;&gt;&lt;span class=&quot;timeline-day__date&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;timeline-day__axis&quot;&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;&lt;span class=&quot;timeline-day__weekday&quot;&gt;월&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" data-state="{&quot;type&quot;: &quot;day&quot;}" data-meta="{&quot;type&quot;: {&quot;map&quot;: {}, &quot;follows&quot;: null, &quot;cur&quot;: &quot;day&quot;}}" data-combos="[]" data-set=""><div class="pg__stage"><div class="pg__mount"></div></div><div class="pg__ctrl"><div class="pg__f"><label>type</label><div class="pg__seg"><button data-k="type" data-v="day" aria-pressed="true">day</button><button data-k="type" data-v="holiday" aria-pressed="false">holiday</button></div></div></div><div class="pg__codebox"><button type="button" class="pg__copy">복사</button><pre class="pg__code"></pre></div></div>
+<h3 class="sb-h3 ">속성</h3><div class="sb-story"><h4>TimelineMonth type</h4><div class="sb-note"><p class="md-p"><code>month</code>는 보통 달, <code>year</code>는 해가 바뀌는 달(연도 글자와 굵은 눈금), <code>today</code>는 이번 달(파란 글자), <code>end</code>는 타임라인의 마지막 칸입니다.</p></div><div class="sb-canvas"><div class="sb-row"><ol class="timeline"><li class="timeline-day" data-type="day"><span class="timeline-day__date">05</span><span class="timeline-day__axis"><i></i></span><span class="timeline-day__weekday">14(화)</span></li></ol></div></div><details class="sb-code"><summary></summary><pre>&lt;ol class=&quot;timeline&quot;&gt;&lt;li class=&quot;timeline-day&quot; data-type=&quot;day&quot;&gt;&lt;span class=&quot;timeline-day__date&quot;&gt;05&lt;/span&gt;&lt;span class=&quot;timeline-day__axis&quot;&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;&lt;span class=&quot;timeline-day__weekday&quot;&gt;14(화)&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;</pre></details></div><div class="sb-story"><h4>TimelineDay type</h4><div class="sb-note"><p class="md-p"><code>day</code>는 보통 날, <code>holiday</code>는 휴일(빨간 글자와 점), <code>marker</code>는 일정이 있는 날(빨간 마커)입니다. 고른 날은 날짜 글자가 진해집니다.</p></div><div class="sb-canvas"><div class="sb-row"><ol class="timeline"><li class="timeline-day" data-type="day"><span class="timeline-day__date">1</span><span class="timeline-day__axis"><i></i></span><span class="timeline-day__weekday">월</span></li></ol><ol class="timeline"><li class="timeline-day" data-type="holiday"><span class="timeline-day__date">1</span><span class="timeline-day__axis"><i></i></span><span class="timeline-day__weekday">월</span></li></ol></div></div><details class="sb-code"><summary></summary><pre>&lt;ol class=&quot;timeline&quot;&gt;&lt;li class=&quot;timeline-day&quot; data-type=&quot;{type}&quot;&gt;&lt;span class=&quot;timeline-day__date&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;timeline-day__axis&quot;&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;&lt;span class=&quot;timeline-day__weekday&quot;&gt;월&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;</pre></details></div><div class="sb-story"><h4>selected</h4><div class="sb-note"><p class="md-p">고른 칸은 색을 바꾸지 않고 글자를 굵게(Bold) 해서 구분합니다. 안 고른 칸은 보통 달이 Regular, 해가 바뀌는 달과 이번 달이 Medium입니다.</p></div><div class="sb-canvas"><div class="sb-row"><ol class="timeline"><li class="timeline-day" data-type="day"><span class="timeline-day__date">1</span><span class="timeline-day__axis"><i></i></span><span class="timeline-day__weekday">월</span></li><li class="timeline-day" data-type="day" aria-current="date"><span class="timeline-day__date">2</span><span class="timeline-day__axis"><i></i></span><span class="timeline-day__weekday">화</span></li><li class="timeline-day" data-type="day"><span class="timeline-day__date">3</span><span class="timeline-day__axis"><i></i></span><span class="timeline-day__weekday">수</span></li></ol></div></div><details class="sb-code"><summary></summary><pre>&lt;ol class=&quot;timeline&quot;&gt;&lt;li class=&quot;timeline-day&quot; data-type=&quot;day&quot;&gt;&lt;span class=&quot;timeline-day__date&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;timeline-day__axis&quot;&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;&lt;span class=&quot;timeline-day__weekday&quot;&gt;월&lt;/span&gt;&lt;/li&gt;&lt;li class=&quot;timeline-day&quot; data-type=&quot;day&quot; aria-current=&quot;date&quot;&gt;&lt;span class=&quot;timeline-day__date&quot;&gt;2&lt;/span&gt;&lt;span class=&quot;timeline-day__axis&quot;&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;&lt;span class=&quot;timeline-day__weekday&quot;&gt;화&lt;/span&gt;&lt;/li&gt;&lt;li class=&quot;timeline-day&quot; data-type=&quot;day&quot;&gt;&lt;span class=&quot;timeline-day__date&quot;&gt;3&lt;/span&gt;&lt;span class=&quot;timeline-day__axis&quot;&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;&lt;span class=&quot;timeline-day__weekday&quot;&gt;수&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;</pre></details></div>
+<h3 class="sb-h3 ">사용 지침</h3><h4 class="md-h4">다른 컴포넌트와 구분</h4>
+<div class="md-tablewrap"><table class="md-table"><thead><tr><th>이럴 때</th><th>사용할 컴포넌트</th></tr></thead><tbody><tr><td>리콜·방문 일정을 시간 흐름으로 보여 줄 때</td><td>Timeline</td></tr><tr><td>날짜 하나를 고를 때</td><td>DatePicker</td></tr><tr><td>날짜를 가로로 늘어놓고 하나를 고를 때</td><td>DatePicker의 DateStrip</td></tr></tbody></table></div><h4 class="md-h4">축 위와 아래</h4>
+<p class="md-p">기획 배치를 따릅니다. 연도·월과 회차 마커는 축 위에, 누적 기간과 날짜는 축 아래에 둡니다.</p>
+<h3 class="sb-h3 ">접근성</h3><h4 class="md-h4">디자인 기준</h4>
+<ul class="md-ul"><li>오늘·휴일은 색과 함께 글자(연도, 요일)로도 구분됩니다.</li><li>리마인드 점의 뜻은 툴팁으로 풀어 줍니다.</li></ul>
+<h4 class="md-h4">구현</h4>
+<ul class="md-ul"><li>타임라인 전체는 <code>&lt;ol&gt;</code>, 칸은 <code>&lt;li&gt;</code>로 시간 순서를 드러냅니다.</li><li>고른 칸은 <code>aria-current=&quot;date&quot;</code>로 알립니다.</li></ul>
+<h3 class="sb-h3 ">개발</h3><div class="sb-impl__kit"><b>준비물</b><a href="tokens.css" download>tokens.css</a><a href="components.css" download>components.css</a><a href="Icon/sprite.svg" download>Icon/sprite.svg</a><span class="sb-impl__how">tokens.css, components.css 순서로 불러오고 스프라이트는 같은 경로에 둡니다.</span></div><h4 class="sb-h4 sb-h4--dev">API</h4><div class="md-tablewrap"><table class="md-table"><thead><tr><th>속성</th><th>Figma</th><th>값</th><th>기본값</th><th>설명</th></tr></thead><tbody><tr><td><code>data-type</code></td><td>type</td><td><code>month</code> <code>year</code> <code>today</code> <code>end</code> · <code>day</code> <code>holiday</code> <code>marker</code></td><td><code>month</code> · <code>day</code></td><td>칸 종류</td></tr><tr><td><code>aria-current</code></td><td>selected</td><td><code>date</code> · 없음</td><td>없음</td><td>고른 칸</td></tr></tbody></table></div><details class="sb-acc"><summary><h4 class="sb-h4">마크업</h4></summary><div class="sb-acc__b"><pre class="md-code" data-lang="html"><code>&lt;ol class=&quot;timeline&quot;&gt;
+  &lt;li class=&quot;timeline-day&quot; data-type=&quot;day&quot;&gt;&lt;span class=&quot;timeline-day__date&quot;&gt;1&lt;/span&gt;&lt;span class=&quot;timeline-day__axis&quot;&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;&lt;span class=&quot;timeline-day__weekday&quot;&gt;월&lt;/span&gt;&lt;/li&gt;
+  &lt;li class=&quot;timeline-day&quot; data-type=&quot;holiday&quot;&gt;&lt;span class=&quot;timeline-day__date&quot;&gt;2&lt;/span&gt;&lt;span class=&quot;timeline-day__axis&quot;&gt;&lt;i&gt;&lt;/i&gt;&lt;/span&gt;&lt;span class=&quot;timeline-day__weekday&quot;&gt;화&lt;/span&gt;&lt;/li&gt;
+&lt;/ol&gt;</code></pre></div></details><details class="sb-acc"><summary><h4 class="sb-h4">CSS</h4></summary><div class="sb-acc__b"><div class="sb-impl"><label class="sb-impl__vals"><input type="checkbox"> 토큰을 실제 값으로</label><pre class="md-code" data-lang="css"><code>.timeline { display: flex; margin: 0; padding: 0; list-style: none; }
+.timeline-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--number-timeline-day-gap);
+  width: 22px; /* RAW — 토큰 없음 */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-12);
+  line-height: var(--line-height-16);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-fg-neutral-subtle);
+}
+.timeline-day__axis { position: relative; width: 100%; height: 20px; /* RAW */ }
+.timeline-day__axis::before { content: &quot;&quot;; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--color-divider-subtle); }
+.timeline-day__axis i { position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: var(--number-radius-full); background: var(--color-fg-neutral-subtle); }
+.timeline-day[data-type=&quot;holiday&quot;] { color: var(--color-palette-red-fg); }
+.timeline-day[data-type=&quot;holiday&quot;] .timeline-day__axis i { background: var(--color-palette-red-fg); }
+.timeline-day[aria-current=&quot;date&quot;] .timeline-day__date { color: var(--color-fg-neutral-strong); font-weight: var(--font-weight-bold); }</code></pre></div></div></details>
+<h3 class="sb-h3 ">변경 이력</h3><p class="sb-note">개발 절(API · 마크업 · CSS · 스크립트)이 바뀐 날짜입니다.</p><table class="md-table"><thead><tr><th>날짜</th><th>바뀐 절</th></tr></thead><tbody><tr><td>2026-12-08</td><td>CSS</td></tr><tr><td>2026-12-02</td><td>API · 마크업 · CSS</td></tr></tbody></table>
+<div class="sb-audit"><details class="sb-tw"><summary><span class="sb-tw__mark">!</span>토큰 이름이 아닌 값 <b>5</b>건<span class="sb-tw__why">이 값들은 Figma가 바뀌어도 따라가지 않습니다. 토큰이 있으면 이름으로 바꾸고, 없으면 확인 필요에 적고 신설을 요청합니다.</span></summary><table class="sb-tw__t"><thead><tr><th></th><th>선택자</th><th>값</th><th>안내</th></tr></thead><tbody><tr class="tw-raw"><td>RAW</td><td><code>.timeline-day</code></td><td><code>width: 22px</code></td><td>토큰 없음</td></tr><tr class="tw-raw"><td>RAW</td><td><code>.timeline-day__axis</code></td><td><code>height: 20px</code></td><td>같은 값의 semantic: number/size/2xs</td></tr><tr class="tw-raw"><td>RAW</td><td><code>.timeline-day__axis::before</code></td><td><code>height: 1px</code></td><td>같은 값의 semantic: number/border/default</td></tr><tr class="tw-raw"><td>RAW</td><td><code>.timeline-day__axis i</code></td><td><code>width: 8px</code></td><td>같은 값의 semantic: number/radius/lg</td></tr><tr class="tw-raw"><td>RAW</td><td><code>.timeline-day__axis i</code></td><td><code>height: 8px</code></td><td>같은 값의 semantic: number/radius/lg</td></tr></tbody></table></details><details class="sb-fold"><summary><span class="sb-fold__mark">?</span>DS 검수 현황 · 확인 필요 <b>2</b>건<span class="sb-fold__why">라이브러리 결함과 결정 대기입니다. 구현할 때 임의로 고치지 않습니다.</span></summary><div><ul class="md-ul"><li>칸 너비(월 38 · 일 22)와 축 높이에 토큰이 없습니다.</li><li>TimelineDay 세트에 설명(description)이 없습니다.</li></ul></div></details></div>
+<script type="text/plain" class="sb-src-css">.timeline { display: flex; margin: 0; padding: 0; list-style: none; }
+.timeline-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--number-timeline-day-gap);
+  width: 22px; /* RAW — 토큰 없음 */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-12);
+  line-height: var(--line-height-16);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-fg-neutral-subtle);
+}
+.timeline-day__axis { position: relative; width: 100%; height: 20px; /* RAW */ }
+.timeline-day__axis::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--color-divider-subtle); }
+.timeline-day__axis i { position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: var(--number-radius-full); background: var(--color-fg-neutral-subtle); }
+.timeline-day[data-type="holiday"] { color: var(--color-palette-red-fg); }
+.timeline-day[data-type="holiday"] .timeline-day__axis i { background: var(--color-palette-red-fg); }
+.timeline-day[aria-current="date"] .timeline-day__date { color: var(--color-fg-neutral-strong); font-weight: var(--font-weight-bold); }</script>
+<script type="text/plain" class="sb-src-md">
+# Timeline
+
+리콜 일정을 가로 축 위에 달·날 단위로 늘어놓아 보여 주는 타임라인입니다. 칸(TimelineMonth · TimelineDay)을 이어 붙여 한 줄을 만듭니다.
+
+## 구조
+
+한 칸은 위에서 아래로 연도·월 글자, 가로 축과 눈금, 축 아래 날짜로 이루어집니다. 회차 마커(TagSelectable xs)와 리마인드 점(Badge dot)은 축 위에 올라갑니다. 칸을 옆으로 이어 붙이면 축이 한 줄로 이어집니다.
+
+달 단위로 볼 때는 TimelineMonth, 날 단위로 볼 때는 TimelineDay를 씁니다.
+
+## 세트와 축
+
+| 세트 | node-id | 변형 | 축 |
+|---|---|---|---|
+| `TimelineMonth` | `21921:29394` | 8 | `type`=month/year/today/end · `selected`=false/true |
+| `TimelineDay` | `21921:29491` | 6 | `type`=day/holiday/marker · `selected`=false/true |
+
+## 속성
+
+### TimelineMonth type
+
+`month`는 보통 달, `year`는 해가 바뀌는 달(연도 글자와 굵은 눈금), `today`는 이번 달(파란 글자), `end`는 타임라인의 마지막 칸입니다.
+
+### selected
+
+고른 칸은 색을 바꾸지 않고 글자를 굵게(Bold) 해서 구분합니다. 안 고른 칸은 보통 달이 Regular, 해가 바뀌는 달과 이번 달이 Medium입니다.
+
+### TimelineDay type
+
+`day`는 보통 날, `holiday`는 휴일(빨간 글자와 점), `marker`는 일정이 있는 날(빨간 마커)입니다. 고른 날은 날짜 글자가 진해집니다.
+
+## 사용 지침
+
+### 다른 컴포넌트와 구분
+
+| 이럴 때 | 사용할 컴포넌트 |
+|---|---|
+| 리콜·방문 일정을 시간 흐름으로 보여 줄 때 | Timeline |
+| 날짜 하나를 고를 때 | DatePicker |
+| 날짜를 가로로 늘어놓고 하나를 고를 때 | DatePicker의 DateStrip |
+
+### 축 위와 아래
+
+기획 배치를 따릅니다. 연도·월과 회차 마커는 축 위에, 누적 기간과 날짜는 축 아래에 둡니다.
+
+## 접근성
+
+### 디자인 기준
+
+- 오늘·휴일은 색과 함께 글자(연도, 요일)로도 구분됩니다.
+- 리마인드 점의 뜻은 툴팁으로 풀어 줍니다.
+
+### 구현
+
+- 타임라인 전체는 `<ol>`, 칸은 `<li>`로 시간 순서를 드러냅니다.
+- 고른 칸은 `aria-current="date"`로 알립니다.
+
+## 토큰
+
+TimelineDay 칸 안 간격은 컴포넌트 토큰 `{component:number/timeline/day/gap}`을 씁니다. 색은 semantic 토큰(`fg/neutral-subtle` · `fg/informative` · `fg/link` · `divider/subtle` · `palette/red/fg`)을 바로 씁니다. 글자는 Foundation 텍스트 스타일 `body/sm`(12/16, regular · medium · bold)입니다. 칸 높이는 60입니다. 마커와 툴팁은 TagSelectable · Badge · Tooltip 토큰을 따릅니다.
+
+```sh
+python3 tools/build/resolve-tokens.py timeline
+python3 tools/build/resolve-tokens.py tag-selectable
+```
+
+## API
+
+| 속성 | Figma | 값 | 기본값 | 설명 |
+|---|---|---|---|---|
+| `data-type` | type | `month` `year` `today` `end` · `day` `holiday` `marker` | `month` · `day` | 칸 종류 |
+| `aria-current` | selected | `date` · 없음 | 없음 | 고른 칸 |
+
+## 마크업
+
+```html
+<ol class="timeline">
+  <li class="timeline-day" data-type="day"><span class="timeline-day__date">1<\/span><span class="timeline-day__axis"><i><\/i><\/span><span class="timeline-day__weekday">월<\/span><\/li>
+  <li class="timeline-day" data-type="holiday"><span class="timeline-day__date">2<\/span><span class="timeline-day__axis"><i><\/i><\/span><span class="timeline-day__weekday">화<\/span><\/li>
+<\/ol>
+```
+
+## CSS
+
+```css
+.timeline { display: flex; margin: 0; padding: 0; list-style: none; }
+.timeline-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--number-timeline-day-gap);
+  width: 22px; /* RAW — 토큰 없음 */
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-12);
+  line-height: var(--line-height-16);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-fg-neutral-subtle);
+}
+.timeline-day__axis { position: relative; width: 100%; height: 20px; /* RAW */ }
+.timeline-day__axis::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--color-divider-subtle); }
+.timeline-day__axis i { position: absolute; left: 50%; top: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: var(--number-radius-full); background: var(--color-fg-neutral-subtle); }
+.timeline-day[data-type="holiday"] { color: var(--color-palette-red-fg); }
+.timeline-day[data-type="holiday"] .timeline-day__axis i { background: var(--color-palette-red-fg); }
+.timeline-day[aria-current="date"] .timeline-day__date { color: var(--color-fg-neutral-strong); font-weight: var(--font-weight-bold); }
+```
+
+## 확인 필요
+
+- 칸 너비(월 38 · 일 22)와 축 높이에 토큰이 없습니다.
+- TimelineDay 세트에 설명(description)이 없습니다.
+</script>
+</section>
 <section class="sb-comp" id="g-Intro"><h2>이 스토리북은 어떻게 돌아가나</h2><p class="md-p">Figma에서 만든 Cloud X 디자인시스템을 레포의 파일로 옮겨 자동으로 그린 페이지입니다.</p>
 <h3 class="md-h3">어떻게 만들어지나</h3>
 <div class="md-tablewrap"><table class="md-table"><thead><tr><th>단계</th><th>하는 일</th><th>파일</th></tr></thead><tbody><tr><td><strong>1 · Figma</strong></td><td>컴포넌트와 변수(색·높이·간격 값)를 만듭니다</td><td>Figma 라이브러리</td></tr><tr><td><strong>2 · 변수 뽑기</strong></td><td>플러그인으로 변수를 JSON으로 뽑습니다</td><td><code>FigmaVariables/*.json</code></td></tr><tr><td><strong>3 · 레포</strong></td><td>JSON으로 토큰 CSS를 만들고, md에 글과 컴포넌트 CSS를 씁니다</td><td><code>tokens.css</code> <code>Component/*.md</code> <code>components.css</code></td></tr><tr><td><strong>4 · 출력 설정</strong></td><td>컴포넌트마다 보여줄 변형을 정합니다</td><td><code>stories/*.json</code></td></tr><tr><td><strong>5 · 스토리북</strong></td><td>빌드가 위 파일을 모아 이 페이지를 만듭니다</td><td><code>storybook.html</code></td></tr></tbody></table></div>
@@ -31223,7 +31392,7 @@ function enhanceExamResult(root, { onChange } = {}) {
 <section class="sb-comp" id="g-Registry"><h2>번호표</h2><p class="md-p">컴포넌트마다 Figma 세트 · 문서 · CSS · 동작 · 스토리 · 실측이 어디 있는지 한 줄로 묶었습니다. 빈 칸이 채울 곳입니다. 원본은 각 문서 frontmatter <code>figma.sets</code>이고, <code>python3 tools/build/build-registry.py --report</code>로도 봅니다.</p>
 <p class="md-p">번호표 49개 · Figma 세트 108개 중 문서와 짝 106개 · CSS 49 · 동작 자동 26 · 기본 요소 5 · 명세만 6 · 실측 10 · 끊긴 연결 있음 4</p>
 <ul class="md-ul"><li>동작: <strong>자동</strong>은 마크업을 놓으면 <code>components.js</code>가 저절로 붙입니다. <strong>기본 요소</strong>는 input · textarea 같은 브라우저 요소의 이벤트를 그대로 씁니다. <strong>명세만</strong>은 「스크립트」 절에 이벤트만 있고 코드가 없습니다.</li><li>끊김: 문서가 가리키는 토큰 · Figma 세트 가운데 지금 데이터에 없는 수입니다(<code>check-refs.py</code>).</li></ul>
-<div class="md-tablewrap"><table class="md-table"><thead><tr><th>번호표</th><th>Figma 세트</th><th>CSS</th><th>동작</th><th>스토리</th><th>실측</th><th>끊김</th></tr></thead><tbody><tr><td>Accordion</td><td><code>Accordion</code> + 부품 1</td><td>✓</td><td>자동</td><td>2</td><td>–</td><td>–</td></tr><tr><td>Avatar</td><td><code>Avatar</code> + 부품 1</td><td>✓</td><td>–</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Badge · 준비 중</td><td><code>Badge</code></td><td>✓</td><td>–</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Button</td><td><code>Button</code> · <code>ButtonGroup</code></td><td>✓</td><td>–</td><td>5</td><td>8</td><td>–</td></tr><tr><td>Checkbox</td><td><code>CheckboxLabel</code> · <code>Checkbox</code></td><td>✓</td><td>기본 요소</td><td>3</td><td>3</td><td>–</td></tr><tr><td>ColorPicker · 준비 중</td><td><code>Colorpicker</code> + 부품 5</td><td>✓</td><td>자동</td><td>2</td><td>–</td><td>–</td></tr><tr><td>DateIndex · 준비 중</td><td><code>DateIndex</code> + 부품 2</td><td>✓</td><td>명세만</td><td>3</td><td>–</td><td>–</td></tr><tr><td>DatePicker</td><td><code>Calendar</code> · <code>DateField</code> · <code>DateNavigator</code> · <code>DateStrip</code> + 부품 2</td><td>✓</td><td>자동</td><td>8</td><td>–</td><td>–</td></tr><tr><td>Dialog</td><td><code>Dialog</code></td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Divider</td><td><code>Divider</code></td><td>✓</td><td>–</td><td>2</td><td>–</td><td>–</td></tr><tr><td>DocumentThumbnail · 준비 중</td><td><code>서류이미지</code> · <code>이미지보기</code> + 부품 1</td><td>✓</td><td>–</td><td>1</td><td>–</td><td>3</td></tr><tr><td>ExamResult</td><td><code>ExamResultStatusBadge</code> · <code>ExamResultToothCard</code></td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>2</td></tr><tr><td>FloatingButton</td><td><code>FloatingButton</code> · <code>FloatingActions</code> + 부품 1</td><td>✓</td><td>명세만</td><td>5</td><td>–</td><td>–</td></tr><tr><td>FloatingNav</td><td><code>FloatingNav</code></td><td>✓</td><td>명세만</td><td>4</td><td>–</td><td>–</td></tr><tr><td>FocusRing</td><td><code>FocusRing</code></td><td>✓</td><td>–</td><td>2</td><td>3</td><td>–</td></tr><tr><td>GNB</td><td><code>GNB</code> + 부품 3</td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>GraphicChart · 준비 중</td><td><code>Graphic Chart</code> · <code>graphic_tooth</code> · <code>imp_pont</code></td><td>✓</td><td>–</td><td>1</td><td>–</td><td>–</td></tr><tr><td>Input</td><td><code>TextInput</code> · <code>Textarea</code></td><td>✓</td><td>기본 요소</td><td>4</td><td>4</td><td>–</td></tr><tr><td>LNB</td><td><code>LNB</code></td><td>✓</td><td>명세만</td><td>2</td><td>–</td><td>–</td></tr><tr><td>List</td><td><code>List</code> · <code>ListHeader</code> · <code>ListGroup</code> + 부품 1</td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Marker</td><td><code>Marker</code></td><td>✓</td><td>–</td><td>3</td><td>–</td><td>–</td></tr><tr><td>MedicalAlert</td><td><code>MedicalAlert</code></td><td>✓</td><td>자동</td><td>1</td><td>–</td><td>–</td></tr><tr><td>Menu</td><td><code>Menu</code> + 부품 2</td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Modal</td><td><code>Modal</code> + 부품 1</td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Module</td><td><code>Module</code> + 부품 1</td><td>✓</td><td>–</td><td>4</td><td>–</td><td>–</td></tr><tr><td>Notification</td><td><code>Notification</code></td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>NumberKeypad · 준비 중</td><td><code>PeriodontalKeypad</code> · <code>NumberKeypad</code> + 부품 2</td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Pagination · 준비 중</td><td><code>Pagination</code> · <code>PageIndicator</code> + 부품 1</td><td>✓</td><td>자동</td><td>4</td><td>–</td><td>–</td></tr><tr><td>PeriodontalChart · 준비 중</td><td><code>PeriodontalChart</code> + 부품 3</td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Radio</td><td><code>RadioLabel</code> · <code>Radio</code></td><td>✓</td><td>기본 요소</td><td>3</td><td>1</td><td>–</td></tr><tr><td>ReservationCell</td><td><code>ReservationCell</code> · <code>ReservationHeader</code> · <code>TimeIndicator</code> · <code>ReservationTime</code></td><td>✓</td><td>명세만</td><td>4</td><td>–</td><td>–</td></tr><tr><td>ResizeHandle</td><td><code>ResizeHandle</code></td><td>✓</td><td>자동</td><td>2</td><td>–</td><td>–</td></tr><tr><td>Search</td><td><code>SearchField</code> · <code>PatientSearch</code> + 부품 1</td><td>✓</td><td>자동</td><td>5</td><td>6</td><td>–</td></tr><tr><td>SegmentedControl</td><td><code>SegmentedControl</code> + 부품 1</td><td>✓</td><td>자동</td><td>4</td><td>–</td><td>–</td></tr><tr><td>Select</td><td><code>Select</code></td><td>✓</td><td>자동</td><td>5</td><td>5</td><td>–</td></tr><tr><td>Slider</td><td><code>Slider</code> · <code>SliderStep</code> + 부품 3</td><td>✓</td><td>자동</td><td>5</td><td>–</td><td>–</td></tr><tr><td>Stepper</td><td><code>ValueStepper</code> · <code>QuantityStepper</code> · <code>StepperQuantityAction</code> · <code>StepperSpin</code> · <code>TimeButton</code></td><td>✓</td><td>자동</td><td>11</td><td>–</td><td>–</td></tr><tr><td>Switch</td><td><code>Switch</code></td><td>✓</td><td>기본 요소</td><td>3</td><td>2</td><td>–</td></tr><tr><td>Tab</td><td><code>TabPrimary</code> · <code>TabSecondary</code> + 부품 2</td><td>✓</td><td>자동</td><td>5</td><td>–</td><td>–</td></tr><tr><td>Table</td><td><code>TableCell</code></td><td>✓</td><td>명세만</td><td>7</td><td>–</td><td>–</td></tr><tr><td>Tag</td><td><code>Tag</code> · <code>TagSelectable</code> + 부품 1</td><td>✓</td><td>자동</td><td>7</td><td>6</td><td>–</td></tr><tr><td>Textarea</td><td><code>TextInput</code> · <code>Textarea</code></td><td>✓</td><td>기본 요소</td><td>2</td><td>3</td><td>–</td></tr><tr><td>TimeButton · 준비 중</td><td><code>TimeButton</code></td><td>✓</td><td>–</td><td>1</td><td>–</td><td>–</td></tr><tr><td>Timeline · 준비 중</td><td><code>TimelineMonth</code> · <code>TimelineDay</code></td><td>✓</td><td>–</td><td>3</td><td>–</td><td>2</td></tr><tr><td>Toast</td><td><code>Toast</code></td><td>✓</td><td>자동</td><td>1</td><td>–</td><td>–</td></tr><tr><td>ToggleButton</td><td><code>ToggleButton</code></td><td>✓</td><td>–</td><td>4</td><td>–</td><td>1</td></tr><tr><td>Tooltip</td><td><code>Tooltip</code></td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>ToothChart</td><td><code>ToothItem</code> · <code>ToothChart</code></td><td>✓</td><td>자동</td><td>2</td><td>–</td><td>–</td></tr><tr><td>TreatmentButton</td><td><code>TreatmentButton</code> · <code>TreatmentButtonGroup</code></td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr></tbody></table></div>
+<div class="md-tablewrap"><table class="md-table"><thead><tr><th>번호표</th><th>Figma 세트</th><th>CSS</th><th>동작</th><th>스토리</th><th>실측</th><th>끊김</th></tr></thead><tbody><tr><td>Accordion</td><td><code>Accordion</code> + 부품 1</td><td>✓</td><td>자동</td><td>2</td><td>–</td><td>–</td></tr><tr><td>Avatar</td><td><code>Avatar</code> + 부품 1</td><td>✓</td><td>–</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Badge · 준비 중</td><td><code>Badge</code></td><td>✓</td><td>–</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Button</td><td><code>Button</code> · <code>ButtonGroup</code></td><td>✓</td><td>–</td><td>5</td><td>8</td><td>–</td></tr><tr><td>Checkbox</td><td><code>CheckboxLabel</code> · <code>Checkbox</code></td><td>✓</td><td>기본 요소</td><td>3</td><td>3</td><td>–</td></tr><tr><td>ColorPicker · 준비 중</td><td><code>Colorpicker</code> + 부품 5</td><td>✓</td><td>자동</td><td>2</td><td>–</td><td>–</td></tr><tr><td>DateIndex · 준비 중</td><td><code>DateIndex</code> + 부품 2</td><td>✓</td><td>명세만</td><td>3</td><td>–</td><td>–</td></tr><tr><td>DatePicker</td><td><code>Calendar</code> · <code>DateField</code> · <code>DateNavigator</code> · <code>DateStrip</code> + 부품 2</td><td>✓</td><td>자동</td><td>8</td><td>–</td><td>–</td></tr><tr><td>Dialog</td><td><code>Dialog</code></td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Divider</td><td><code>Divider</code></td><td>✓</td><td>–</td><td>2</td><td>–</td><td>–</td></tr><tr><td>DocumentThumbnail · 준비 중</td><td><code>서류이미지</code> · <code>이미지보기</code> + 부품 1</td><td>✓</td><td>–</td><td>1</td><td>–</td><td>3</td></tr><tr><td>ExamResult</td><td><code>ExamResultStatusBadge</code> · <code>ExamResultToothCard</code></td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>2</td></tr><tr><td>FloatingButton</td><td><code>FloatingButton</code> · <code>FloatingActions</code> + 부품 1</td><td>✓</td><td>명세만</td><td>5</td><td>–</td><td>–</td></tr><tr><td>FloatingNav</td><td><code>FloatingNav</code></td><td>✓</td><td>명세만</td><td>4</td><td>–</td><td>–</td></tr><tr><td>FocusRing</td><td><code>FocusRing</code></td><td>✓</td><td>–</td><td>2</td><td>3</td><td>–</td></tr><tr><td>GNB</td><td><code>GNB</code> + 부품 3</td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>GraphicChart · 준비 중</td><td><code>Graphic Chart</code> · <code>graphic_tooth</code> · <code>imp_pont</code></td><td>✓</td><td>–</td><td>1</td><td>–</td><td>–</td></tr><tr><td>Input</td><td><code>TextInput</code> · <code>Textarea</code></td><td>✓</td><td>기본 요소</td><td>4</td><td>4</td><td>–</td></tr><tr><td>LNB</td><td><code>LNB</code></td><td>✓</td><td>명세만</td><td>2</td><td>–</td><td>–</td></tr><tr><td>List</td><td><code>List</code> · <code>ListHeader</code> · <code>ListGroup</code> + 부품 1</td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Marker</td><td><code>Marker</code></td><td>✓</td><td>–</td><td>3</td><td>–</td><td>–</td></tr><tr><td>MedicalAlert</td><td><code>MedicalAlert</code></td><td>✓</td><td>자동</td><td>1</td><td>–</td><td>–</td></tr><tr><td>Menu</td><td><code>Menu</code> + 부품 2</td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Modal</td><td><code>Modal</code> + 부품 1</td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Module</td><td><code>Module</code> + 부품 1</td><td>✓</td><td>–</td><td>4</td><td>–</td><td>–</td></tr><tr><td>Notification</td><td><code>Notification</code></td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>NumberKeypad · 준비 중</td><td><code>PeriodontalKeypad</code> · <code>NumberKeypad</code> + 부품 2</td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Pagination · 준비 중</td><td><code>Pagination</code> · <code>PageIndicator</code> + 부품 1</td><td>✓</td><td>자동</td><td>4</td><td>–</td><td>–</td></tr><tr><td>PeriodontalChart · 준비 중</td><td><code>PeriodontalChart</code> + 부품 3</td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>Radio</td><td><code>RadioLabel</code> · <code>Radio</code></td><td>✓</td><td>기본 요소</td><td>3</td><td>1</td><td>–</td></tr><tr><td>ReservationCell</td><td><code>ReservationCell</code> · <code>ReservationHeader</code> · <code>TimeIndicator</code> · <code>ReservationTime</code></td><td>✓</td><td>명세만</td><td>4</td><td>–</td><td>–</td></tr><tr><td>ResizeHandle</td><td><code>ResizeHandle</code></td><td>✓</td><td>자동</td><td>2</td><td>–</td><td>–</td></tr><tr><td>Search</td><td><code>SearchField</code> · <code>PatientSearch</code> + 부품 1</td><td>✓</td><td>자동</td><td>5</td><td>6</td><td>–</td></tr><tr><td>SegmentedControl</td><td><code>SegmentedControl</code> + 부품 1</td><td>✓</td><td>자동</td><td>4</td><td>–</td><td>–</td></tr><tr><td>Select</td><td><code>Select</code></td><td>✓</td><td>자동</td><td>5</td><td>5</td><td>–</td></tr><tr><td>Slider</td><td><code>Slider</code> · <code>SliderStep</code> + 부품 3</td><td>✓</td><td>자동</td><td>5</td><td>–</td><td>–</td></tr><tr><td>Stepper</td><td><code>ValueStepper</code> · <code>QuantityStepper</code> · <code>StepperQuantityAction</code> · <code>StepperSpin</code> · <code>TimeButton</code></td><td>✓</td><td>자동</td><td>11</td><td>–</td><td>–</td></tr><tr><td>Switch</td><td><code>Switch</code></td><td>✓</td><td>기본 요소</td><td>3</td><td>2</td><td>–</td></tr><tr><td>Tab</td><td><code>TabPrimary</code> · <code>TabSecondary</code> + 부품 2</td><td>✓</td><td>자동</td><td>5</td><td>–</td><td>–</td></tr><tr><td>Table</td><td><code>TableCell</code></td><td>✓</td><td>명세만</td><td>7</td><td>–</td><td>–</td></tr><tr><td>Tag</td><td><code>Tag</code> · <code>TagSelectable</code> + 부품 1</td><td>✓</td><td>자동</td><td>7</td><td>6</td><td>–</td></tr><tr><td>Textarea</td><td><code>TextInput</code> · <code>Textarea</code></td><td>✓</td><td>기본 요소</td><td>2</td><td>3</td><td>–</td></tr><tr><td>TimeButton · 준비 중</td><td><code>TimeButton</code></td><td>✓</td><td>–</td><td>1</td><td>–</td><td>–</td></tr><tr><td>Timeline</td><td><code>TimelineMonth</code> · <code>TimelineDay</code></td><td>✓</td><td>–</td><td>3</td><td>–</td><td>2</td></tr><tr><td>Toast</td><td><code>Toast</code></td><td>✓</td><td>자동</td><td>1</td><td>–</td><td>–</td></tr><tr><td>ToggleButton</td><td><code>ToggleButton</code></td><td>✓</td><td>–</td><td>4</td><td>–</td><td>1</td></tr><tr><td>Tooltip</td><td><code>Tooltip</code></td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr><tr><td>ToothChart</td><td><code>ToothItem</code> · <code>ToothChart</code></td><td>✓</td><td>자동</td><td>2</td><td>–</td><td>–</td></tr><tr><td>TreatmentButton</td><td><code>TreatmentButton</code> · <code>TreatmentButtonGroup</code></td><td>✓</td><td>자동</td><td>3</td><td>–</td><td>–</td></tr></tbody></table></div>
 <h4 class="md-h4">문서와 짝이 없는 Figma 세트</h4>
 <div class="md-tablewrap"><table class="md-table"><thead><tr><th>세트</th><th>node-id</th><th>페이지</th><th>까닭</th></tr></thead><tbody><tr><td>FloatingButton/xs/pressed/false</td><td><code>20706:3272</code></td><td>FloatingButton</td><td>세트 밖 변형</td></tr><tr><td>Select/sm/default/filled/false</td><td><code>14759:346</code></td><td>Select</td><td>세트 밖 변형</td></tr></tbody></table></div></section></div>
     <aside class="sb-toc"><b>On this page</b><div id="sb-toc"></div></aside>
