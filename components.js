@@ -94,7 +94,6 @@ function enhanceCalendar(root, { onChange } = {}) {
     return new Date(t.getFullYear(), t.getMonth(), Math.min(d.getDate(), new Date(t.getFullYear(), t.getMonth() + 1, 0).getDate())); };
   const list = s => (s || '').split(',').map(x => x.trim()).filter(Boolean);
   const long = d => d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일';
-  const dot = d => ymd(d).replace(/-/g, '.');
 
   const now = new Date();
   const today = parse(cal.dataset.today) || new Date(now.getFullYear(), now.getMonth(), now.getDate());
@@ -131,12 +130,12 @@ function enhanceCalendar(root, { onChange } = {}) {
     const a = document.activeElement;
     const keep = focusSel || (cal.contains(a) ? (a.dataset.act ? '[data-act="' + a.dataset.act + '"]' : a.dataset.date ? '[data-date="' + a.dataset.date + '"]' : a.dataset.unit ? '[data-unit="' + a.dataset.unit + '"]' : '') : '');
     const y = cur.getFullYear(), m = cur.getMonth();
-    const title = view === 'day' ? y + '년 ' + (m + 1) + '월' : view === 'month' ? y + '년' : (y - 6) + ' – ' + (y + 5);
+    const title = view === 'day' ? y + '-' + pad(m + 1) : view === 'month' ? String(y) : (y - 6) + ' – ' + (y + 5);   // Figma 제목: 2026-09 · 2026 · 2020 – 2031
     const names = { day: ['이전 달', '다음 달'], month: ['이전 해', '다음 해'], year: ['이전 12년', '다음 12년'] }[view];
     let body;
     if (view === 'day') {
       const first = addDays(new Date(y, m, 1), -new Date(y, m, 1).getDay());   // 앞 달 칸부터 6주
-      body = '<div class="cal__grid" role="grid" aria-label="' + title + '"><div class="cal__weekdays" role="row">'
+      body = '<div class="cal__grid" role="grid" aria-label="' + y + '년 ' + (m + 1) + '월"><div class="cal__weekdays" role="row">'
         + [...'일월화수목금토'].map((w, i) => '<span class="cal__weekday" role="columnheader"' + (i === 0 ? ' data-day="sun"' : i === 6 ? ' data-day="sat"' : '') + '>' + w + '</span>').join('') + '</div>'
         + [0, 1, 2, 3, 4, 5].map(w => '<div class="cal__week" role="row">' + [0, 1, 2, 3, 4, 5, 6].map(i => cellBtn(addDays(first, w * 7 + i))).join('') + '</div>').join('') + '</div>';
     } else {
@@ -173,8 +172,8 @@ function enhanceCalendar(root, { onChange } = {}) {
     } else value = d;
     if (d.getMonth() !== cur.getMonth() || d.getFullYear() !== cur.getFullYear()) cur = new Date(d.getFullYear(), d.getMonth(), 1);   // 앞뒤 달 칸을 누르면 그 달로 넘어갑니다
     render('[data-date="' + ymd(d) + '"]');
-    if (!range) emit({ value: ymd(d), label: long(d) }, dot(d));
-    else if (end) emit({ value: ymd(start) + ' ~ ' + ymd(end), start: ymd(start), end: ymd(end), label: long(start) + ' ~ ' + long(end) }, dot(start) + ' ~ ' + dot(end));
+    if (!range) emit({ value: ymd(d), label: long(d) }, ymd(d));
+    else if (end) emit({ value: ymd(start) + ' ~ ' + ymd(end), start: ymd(start), end: ymd(end), label: long(start) + ' ~ ' + long(end) }, ymd(start) + ' ~ ' + ymd(end));
   }
 
   cal.addEventListener('click', e => {
@@ -190,7 +189,7 @@ function enhanceCalendar(root, { onChange } = {}) {
     const u = e.target.closest('.cal__unit');
     if (!u) return;
     const k = +u.dataset.unit;
-    if (view === 'month') { pick = { y: cur.getFullYear(), m: k }; cur = new Date(cur.getFullYear(), k, 1); emit({ value: cur.getFullYear() + '-' + pad(k + 1), label: cur.getFullYear() + '년 ' + (k + 1) + '월' }, cur.getFullYear() + '.' + pad(k + 1)); }
+    if (view === 'month') { pick = { y: cur.getFullYear(), m: k }; cur = new Date(cur.getFullYear(), k, 1); emit({ value: cur.getFullYear() + '-' + pad(k + 1), label: cur.getFullYear() + '년 ' + (k + 1) + '월' }, cur.getFullYear() + '-' + pad(k + 1)); }
     else { pick = { y: k, m: pick ? pick.m : cur.getMonth() }; cur = new Date(k, cur.getMonth(), 1); emit({ value: String(k), label: k + '년' }, String(k)); }
     render();
   });
@@ -226,7 +225,7 @@ function enhanceCalendar(root, { onChange } = {}) {
     field.querySelector('.input').addEventListener('click', () => open(cal.hidden));
     document.addEventListener('click', e => { if (field.isConnected && !e.composedPath().includes(field)) open(false); });   // 칸을 다시 그려도 누른 자리를 기억합니다
     field.addEventListener('keydown', e => { if (e.key === 'Escape') { open(false); input?.focus(); } });
-    input?.addEventListener('change', () => {   // 직접 입력: 2026.09.11
+    input?.addEventListener('change', () => {   // 직접 입력: 2026-09-11(점으로 끊어도 받습니다)
       const m = /^(\d{4})[.-](\d{2})[.-](\d{2})$/.exec(input.value.trim());
       const d = m && parse(m[1] + '-' + m[2] + '-' + m[3]);
       if (!d || range) return;

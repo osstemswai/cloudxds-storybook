@@ -1,5 +1,5 @@
 /* cloudXDS 컴포넌트 CSS — tools/build/build-components-css.py 생성물. 직접 고치지 않는다.
-   원본: Component/<이름>.md `## CSS` · d98b4ea · 2026-12-08 기준
+   원본: Component/<이름>.md `## CSS` · 49b8a16 · 2026-12-08 기준
    먼저 tokens.css를 링크한다. 아이콘은 Icon/sprite.svg#i-<카테고리>-<이름>. */
 
 /* ══ Button ══ */
@@ -918,8 +918,11 @@
   padding-inline: var(--number-patient-search-padding-x);   /* 8 */
 }
 .patient-search__info { flex: 1 1 0; min-width: 0; display: flex; align-items: center; gap: var(--number-patient-search-gap); }
-.patient-search__info .input__field { flex: 1 1 auto; min-width: 0; color: var(--color-patient-search-text-default); }
-.patient-search__info .input__field::placeholder { color: var(--color-patient-search-text-placeholder); }
+.patient-search__info .input__field {
+  flex: 1 1 auto; min-width: 0; color: var(--color-patient-search-text-default);
+  font-size: var(--font-size-24); line-height: var(--line-height-30); font-weight: var(--font-weight-semibold);   /* title/lg/semibold */
+}
+.patient-search__info .input__field::placeholder { color: var(--color-patient-search-text-placeholder); font-weight: var(--font-weight-medium); }   /* title/lg/medium */
 .patient-search__icon,
 .patient-search__chevron { flex: none; width: var(--number-patient-search-icon-size); height: var(--number-patient-search-icon-size); color: var(--color-patient-search-icon-default); fill: currentColor; }
 .patient-search__divider { flex: none; align-self: stretch; width: 1px; background: var(--color-divider-strong); }
@@ -2073,6 +2076,9 @@
 .pgn[data-size="md"] { gap: var(--number-pagination-md-gap); }
 .pgn__indicator { display: flex; align-items: center; gap: 3px; padding-inline: 4px; color: var(--color-pagination-indicator-text-total); }   /* gap·padding RAW — 덤프 counter */
 .pgn__indicator b { color: var(--color-pagination-indicator-text-current); font-weight: var(--font-weight-semibold); }
+.pgn__item { --focus-ring-inset: -1px; }
+
+/* ══ DateIndex ══ */
 .dix {
   display: inline-flex; align-items: center; box-sizing: border-box;
   gap: var(--number-date-index-gap);
@@ -2099,7 +2105,6 @@
 .dix__yearbtn { color: var(--color-date-index-year-text-default); font-weight: var(--font-weight-semibold); }
 .dix__year[data-active] .dix__yearbtn { color: var(--color-date-index-year-selected-text-default); }
 .dix .dix__divider { flex: none; width: var(--number-divider-border); height: 16px; }   /* height RAW — 덤프에 토큰 없음 */
-.pgn__item { --focus-ring-inset: -1px; }
 
 /* ══ Menu ══ */
 .menu {
