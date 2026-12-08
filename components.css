@@ -1,5 +1,5 @@
 /* cloudXDS 컴포넌트 CSS — tools/build/build-components-css.py 생성물. 직접 고치지 않는다.
-   원본: Component/<이름>.md `## CSS` · f36a2d9 · 2026-12-08 기준
+   원본: Component/<이름>.md `## CSS` · cecfab6 · 2026-12-08 기준
    먼저 tokens.css를 링크한다. 아이콘은 Icon/sprite.svg#i-<카테고리>-<이름>. */
 
 /* ══ Button ══ */
@@ -158,32 +158,60 @@
   box-sizing: border-box;
   padding: 0;
   border: 0;
-  background: var(--color-bg-ghost-default);
-  color: var(--color-fg-neutral-mute);
   cursor: pointer;
 }
+.toggle-button:disabled { cursor: default; }
 .toggle-button__icon { flex: none; display: block; fill: currentColor; }
 .toggle-button[aria-pressed="false"] .toggle-button__icon[data-fill="on"],
 .toggle-button[aria-pressed="true"] .toggle-button__icon[data-fill="off"] { display: none; }
 
-.toggle-button[data-size="xs"] { width: var(--number-size-xs); height: var(--number-size-xs); border-radius: var(--number-radius-sm); }
-.toggle-button[data-size="sm"] { width: var(--number-size-sm); height: var(--number-size-sm); border-radius: var(--number-radius-sm); }
-.toggle-button[data-size="md"] { width: var(--number-size-md); height: var(--number-size-md); border-radius: var(--number-radius-sm); }
-.toggle-button[data-size="xl"] { width: var(--number-size-xl); height: var(--number-size-xl); border-radius: var(--number-radius-md); }
+/* favorite */
+.toggle-button[data-type="favorite"] { background: var(--color-toggle-button-favorite-bg-default); color: var(--color-toggle-button-favorite-icon-default); }
+.toggle-button[data-type="favorite"]:hover:not(:disabled)  { background: var(--color-toggle-button-favorite-bg-hover); }
+.toggle-button[data-type="favorite"]:active:not(:disabled) { background: var(--color-toggle-button-favorite-bg-pressed); }
+.toggle-button[data-type="favorite"][aria-pressed="true"]  { color: var(--color-toggle-button-favorite-selected-icon-default); }
+.toggle-button[data-type="favorite"]:disabled { background: var(--color-toggle-button-favorite-bg-disabled); color: var(--color-toggle-button-favorite-icon-disabled); }
+.toggle-button[data-type="favorite"][aria-pressed="true"]:disabled { color: var(--color-toggle-button-favorite-selected-icon-disabled); }
+.toggle-button[data-type="favorite"][data-size="xs"] { width: var(--number-toggle-button-favorite-xs-size); height: var(--number-toggle-button-favorite-xs-size); border-radius: var(--number-toggle-button-favorite-xs-radius); }
+.toggle-button[data-type="favorite"][data-size="sm"] { width: var(--number-toggle-button-favorite-sm-size); height: var(--number-toggle-button-favorite-sm-size); border-radius: var(--number-toggle-button-favorite-sm-radius); }
+.toggle-button[data-type="favorite"][data-size="md"] { width: var(--number-toggle-button-favorite-md-size); height: var(--number-toggle-button-favorite-md-size); border-radius: var(--number-toggle-button-favorite-md-radius); }
+.toggle-button[data-type="favorite"][data-size="xl"] { width: var(--number-toggle-button-favorite-xl-size); height: var(--number-toggle-button-favorite-xl-size); border-radius: var(--number-toggle-button-favorite-xl-radius); }
+.toggle-button[data-type="favorite"][data-size="xs"] .toggle-button__icon { width: var(--number-toggle-button-favorite-xs-icon-size); height: var(--number-toggle-button-favorite-xs-icon-size); }
+.toggle-button[data-type="favorite"][data-size="sm"] .toggle-button__icon { width: var(--number-toggle-button-favorite-sm-icon-size); height: var(--number-toggle-button-favorite-sm-icon-size); }
+.toggle-button[data-type="favorite"][data-size="md"] .toggle-button__icon { width: var(--number-toggle-button-favorite-md-icon-size); height: var(--number-toggle-button-favorite-md-icon-size); }
+.toggle-button[data-type="favorite"][data-size="xl"] .toggle-button__icon { width: var(--number-toggle-button-favorite-xl-icon-size); height: var(--number-toggle-button-favorite-xl-icon-size); }
 
-.toggle-button[data-size="xs"] .toggle-button__icon,
-.toggle-button[data-size="sm"] .toggle-button__icon,
-.toggle-button[data-size="md"] .toggle-button__icon { width: var(--number-size-2xs); height: var(--number-size-2xs); }
-.toggle-button[data-size="xl"] .toggle-button__icon { width: var(--number-size-xs); height: var(--number-size-xs); }
+/* like */
+.toggle-button[data-type="like"] { background: var(--color-toggle-button-like-bg-default); color: var(--color-toggle-button-like-icon-default); }
+.toggle-button[data-type="like"]:hover:not(:disabled)  { background: var(--color-toggle-button-like-bg-hover); }
+.toggle-button[data-type="like"]:active:not(:disabled) { background: var(--color-toggle-button-like-bg-pressed); }
+.toggle-button[data-type="like"][aria-pressed="true"]  { color: var(--color-toggle-button-like-selected-icon-default); }
+.toggle-button[data-type="like"]:disabled { background: var(--color-toggle-button-like-bg-disabled); color: var(--color-toggle-button-like-icon-disabled); }
+.toggle-button[data-type="like"][aria-pressed="true"]:disabled { color: var(--color-toggle-button-like-selected-icon-disabled); }
+.toggle-button[data-type="like"][data-size="xs"] { width: var(--number-toggle-button-like-xs-size); height: var(--number-toggle-button-like-xs-size); border-radius: var(--number-toggle-button-like-xs-radius); }
+.toggle-button[data-type="like"][data-size="sm"] { width: var(--number-toggle-button-like-sm-size); height: var(--number-toggle-button-like-sm-size); border-radius: var(--number-toggle-button-like-sm-radius); }
+.toggle-button[data-type="like"][data-size="md"] { width: var(--number-toggle-button-like-md-size); height: var(--number-toggle-button-like-md-size); border-radius: var(--number-toggle-button-like-md-radius); }
+.toggle-button[data-type="like"][data-size="xl"] { width: var(--number-toggle-button-like-xl-size); height: var(--number-toggle-button-like-xl-size); border-radius: var(--number-toggle-button-like-xl-radius); }
+.toggle-button[data-type="like"][data-size="xs"] .toggle-button__icon { width: var(--number-toggle-button-like-xs-icon-size); height: var(--number-toggle-button-like-xs-icon-size); }
+.toggle-button[data-type="like"][data-size="sm"] .toggle-button__icon { width: var(--number-toggle-button-like-sm-icon-size); height: var(--number-toggle-button-like-sm-icon-size); }
+.toggle-button[data-type="like"][data-size="md"] .toggle-button__icon { width: var(--number-toggle-button-like-md-icon-size); height: var(--number-toggle-button-like-md-icon-size); }
+.toggle-button[data-type="like"][data-size="xl"] .toggle-button__icon { width: var(--number-toggle-button-like-xl-icon-size); height: var(--number-toggle-button-like-xl-icon-size); }
 
-/* 임시 — color/palette/yellow/fg-icon 이 레포에 들어오면 그 이름으로 바꿉니다 */
-.toggle-button[data-type="favorite"][aria-pressed="true"] { color: var(--color-yellow-400); }
-.toggle-button[data-type="like"][aria-pressed="true"]     { color: var(--color-palette-red-fg); }
-.toggle-button[data-type="bookmark"][aria-pressed="true"] { color: var(--color-palette-blue-fg); }
-
-.toggle-button:hover:not(:disabled)  { background: var(--color-bg-ghost-hover); }
-.toggle-button:active:not(:disabled) { background: var(--color-bg-ghost-pressed); }
-.toggle-button[data-type]:disabled   { cursor: default; color: var(--color-fg-disabled); }
+/* bookmark */
+.toggle-button[data-type="bookmark"] { background: var(--color-toggle-button-bookmark-bg-default); color: var(--color-toggle-button-bookmark-icon-default); }
+.toggle-button[data-type="bookmark"]:hover:not(:disabled)  { background: var(--color-toggle-button-bookmark-bg-hover); }
+.toggle-button[data-type="bookmark"]:active:not(:disabled) { background: var(--color-toggle-button-bookmark-bg-pressed); }
+.toggle-button[data-type="bookmark"][aria-pressed="true"]  { color: var(--color-toggle-button-bookmark-selected-icon-default); }
+.toggle-button[data-type="bookmark"]:disabled { background: var(--color-toggle-button-bookmark-bg-disabled); color: var(--color-toggle-button-bookmark-icon-disabled); }
+.toggle-button[data-type="bookmark"][aria-pressed="true"]:disabled { color: var(--color-toggle-button-bookmark-selected-icon-disabled); }
+.toggle-button[data-type="bookmark"][data-size="xs"] { width: var(--number-toggle-button-bookmark-xs-size); height: var(--number-toggle-button-bookmark-xs-size); border-radius: var(--number-toggle-button-bookmark-xs-radius); }
+.toggle-button[data-type="bookmark"][data-size="sm"] { width: var(--number-toggle-button-bookmark-sm-size); height: var(--number-toggle-button-bookmark-sm-size); border-radius: var(--number-toggle-button-bookmark-sm-radius); }
+.toggle-button[data-type="bookmark"][data-size="md"] { width: var(--number-toggle-button-bookmark-md-size); height: var(--number-toggle-button-bookmark-md-size); border-radius: var(--number-toggle-button-bookmark-md-radius); }
+.toggle-button[data-type="bookmark"][data-size="xl"] { width: var(--number-toggle-button-bookmark-xl-size); height: var(--number-toggle-button-bookmark-xl-size); border-radius: var(--number-toggle-button-bookmark-xl-radius); }
+.toggle-button[data-type="bookmark"][data-size="xs"] .toggle-button__icon { width: var(--number-toggle-button-bookmark-xs-icon-size); height: var(--number-toggle-button-bookmark-xs-icon-size); }
+.toggle-button[data-type="bookmark"][data-size="sm"] .toggle-button__icon { width: var(--number-toggle-button-bookmark-sm-icon-size); height: var(--number-toggle-button-bookmark-sm-icon-size); }
+.toggle-button[data-type="bookmark"][data-size="md"] .toggle-button__icon { width: var(--number-toggle-button-bookmark-md-icon-size); height: var(--number-toggle-button-bookmark-md-icon-size); }
+.toggle-button[data-type="bookmark"][data-size="xl"] .toggle-button__icon { width: var(--number-toggle-button-bookmark-xl-icon-size); height: var(--number-toggle-button-bookmark-xl-icon-size); }
 
 /* ══ FocusRing ══ */
 .focus-ring {
@@ -2860,8 +2888,9 @@
 }
 .exr__card[aria-selected="true"] {
   border-color: var(--color-exam-result-tooth-card-selected-border-default);
-  outline: 2px solid var(--color-exam-result-tooth-card-selected-border-default);   /* RAW — 토큰 없음 */
-  outline-offset: -2px;                                                            /* RAW — 토큰 없음 */
+  /* Figma의 selected 레이어 — 카드 안쪽에 그리는 링 */
+  outline: var(--number-exam-result-card-selected-border) solid var(--color-exam-result-tooth-card-selected-border-default);
+  outline-offset: calc(-1 * var(--number-exam-result-card-selected-border));
 }
 .exr__tooth { color: var(--color-exam-result-tooth-card-text-default); font-size: var(--font-size-14); font-weight: var(--font-weight-semibold); line-height: var(--line-height-20); }
 .exr__card[aria-selected="true"] .exr__tooth { color: var(--color-exam-result-tooth-card-selected-text-tooth); }
