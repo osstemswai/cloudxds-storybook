@@ -525,7 +525,7 @@
   --number-spacing-x6: 12px;
   --number-spacing-x8: 16px;
 
-  /* ── component — 컴포넌트 스코프 (1808) ── */
+  /* ── component — 컴포넌트 스코프 (1829) ── */
   --color-accordion-item-bg: #F4F4F4;
   --color-accordion-item-border: #DDDDDD;
   --color-accordion-item-icon-default: #393939;
@@ -1128,6 +1128,7 @@
   --color-reservation-cell-card-tag-border: #BCBCBC;
   --color-reservation-cell-card-tag-icon-default: #1D1D1D;
   --color-reservation-cell-card-tag-icon-inverted: #FFFFFF;
+  --color-reservation-cell-card-text-default: #1D1D1D;
   --color-reservation-cell-lunch-text: #727272;
   --color-reservation-header-bg: #F4F4F4;
   --color-reservation-header-border: #E9E9E9;
@@ -1800,12 +1801,21 @@
   --number-checkbox-label-xs-gap: 4px;
   --number-checkbox-label-xs-height: 24px;
   --number-colorpicker-content-gap: 8px;
+  --number-colorpicker-field-border: 1px;
+  --number-colorpicker-field-selector-border: 2px;
+  --number-colorpicker-footer-gap: 8px;
   --number-colorpicker-header-height: 40px;
+  --number-colorpicker-hue-thumb-inner-border: 1px;
+  --number-colorpicker-hue-thumb-outer-border: 2px;
+  --number-colorpicker-hue-track-border: 1px;
   --number-colorpicker-hue-width: 20px;
+  --number-colorpicker-input-border: 1px;
   --number-colorpicker-palette-gap: 4px;
+  --number-colorpicker-panel-border: 1px;
   --number-colorpicker-panel-gap: 8px;
   --number-colorpicker-panel-padding: 12px;
   --number-colorpicker-panel-radius: 6px;
+  --number-colorpicker-preview-border: 1px;
   --number-colorpicker-preview-radius: 2px;
   --number-colorpicker-preview-size: 40px;
   --number-colorpicker-section-gap: 8px;
@@ -1813,6 +1823,7 @@
   --number-colorpicker-swatch-radius: 2px;
   --number-colorpicker-swatch-selected-border: 2px;
   --number-colorpicker-swatch-size: 20px;
+  --number-colorpicker-values-gap: 4px;
   --number-date-index-border: 1px;
   --number-date-index-gap: 8px;
   --number-date-index-month-height: 28px;
@@ -1853,6 +1864,7 @@
   --number-exam-result-card-radius: 4px;
   --number-exam-result-card-selected-border: 2px;
   --number-exam-result-gap: 4px;
+  --number-floating-action-gap: 4px;
   --number-floating-action-height: 24px;
   --number-floating-action-padding-x: 8px;
   --number-floating-action-radius: 4px;
@@ -1994,10 +2006,13 @@
   --number-notification-text-gap: 4px;
   --number-notification-width: 320px;
   --number-number-keypad-header-height: 40px;
+  --number-number-keypad-key-radius: 4px;
   --number-number-keypad-key-size: 40px;
+  --number-number-keypad-panel-border: 1px;
   --number-number-keypad-panel-gap: 4px;
   --number-number-keypad-panel-padding: 12px;
   --number-number-keypad-panel-radius: 4px;
+  --number-pagination-indicator-padding: 4px;
   --number-pagination-md-gap: 4px;
   --number-pagination-md-height: 32px;
   --number-pagination-md-padding-x: 4px;
@@ -2021,6 +2036,8 @@
   --number-patient-tag-size: 16px;
   --number-periodontal-chart-arch-gap: 8px;
   --number-periodontal-chart-gap: 8px;
+  --number-periodontal-chart-quadrant-gap: 4px;
+  --number-periodontal-chart-tooth-header-gap: 2px;
   --number-quantity-stepper-border-default: 1px;
   --number-quantity-stepper-border-error: 1.5px;
   --number-quantity-stepper-md-border: 1px;
@@ -2072,6 +2089,8 @@
   --number-reservation-cell-card-tag-radius: 999px;
   --number-reservation-cell-card-tag-size: 16px;
   --number-reservation-cell-card-treatment-info-gap: 12px;
+  --number-reservation-cell-card-treatment-info-price-group-gap: 4px;
+  --number-reservation-cell-card-treatment-info-price-gap: 2px;
   --number-reservation-cell-card-tx-info-gap: 4px;
   --number-reservation-cell-padding-x: 2px;
   --number-reservation-cell-padding-y: 2px;
@@ -2238,6 +2257,8 @@
   --number-time-button-selected-border: 1.5px;
   --number-time-indicator-gap: 1px;
   --number-time-indicator-label-padding: 2px;
+  --number-time-indicator-line-border: 1px;
+  --number-timeline-day-gap: 4px;
   --number-toast-gap: 8px;
   --number-toast-icon-size: 20px;
   --number-toast-max-width: 480px;

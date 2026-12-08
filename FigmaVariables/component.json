@@ -17,7 +17,7 @@
       ]
     }
   },
-  "count": 1808,
+  "count": 1829,
   "variables": [
     {
       "id": "VariableID:14750:284",
@@ -42282,6 +42282,489 @@
           "id": "VariableID:14152:3685",
           "key": "801b816d543893658ee307741c9e87274d3429d4",
           "name": "color/fg/neutral-strong",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:516",
+      "key": "f93ba730548c420f83930018b0cdee969147693f",
+      "name": "number/colorpicker/footer/gap",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-colorpicker-footer-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3725",
+          "key": "2db9ef0d0662dba39a24eed21ee06a03d4bbaba0",
+          "name": "number/spacing/x4",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:517",
+      "key": "4abdc44348d5b01a75835cba9df22348386cd94e",
+      "name": "number/colorpicker/values/gap",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-colorpicker-values-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:518",
+      "key": "3308387f38c34201a3db617df1d19d6329bff102",
+      "name": "number/colorpicker/preview/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-colorpicker-preview-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:519",
+      "key": "c2cae0b1e005769f90dc5abd9e6c3932d8d4bfcb",
+      "name": "number/colorpicker/hue/track/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-colorpicker-hue-track-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:520",
+      "key": "47713c757f7f74a31881bef448f7fc95339e4a24",
+      "name": "number/colorpicker/hue/thumb/inner/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-colorpicker-hue-thumb-inner-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:521",
+      "key": "07f59fadf3602f52968f9d2d55d662e934ce30ed",
+      "name": "number/colorpicker/hue/thumb/outer/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-colorpicker-hue-thumb-outer-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3693",
+          "key": "eb50ec8b7b7843fe4d14140717342bffe087bf08",
+          "name": "number/border/strong",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:522",
+      "key": "124efb1c6c0ab78d1118e968c47d34a4c8c86966",
+      "name": "number/colorpicker/field/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-colorpicker-field-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:523",
+      "key": "5c1d0d2bf1da05d6258d77510d9117dc6e620468",
+      "name": "number/colorpicker/field/selector/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-colorpicker-field-selector-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3693",
+          "key": "eb50ec8b7b7843fe4d14140717342bffe087bf08",
+          "name": "number/border/strong",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:524",
+      "key": "9e021737e762492ea90e8082aef65a6a7b18059a",
+      "name": "number/pagination/indicator/padding",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-pagination-indicator-padding)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:917",
+      "key": "4b06a0dccfec5a10cdf33df4d696e2705b3239b6",
+      "name": "number/time-indicator/line/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-time-indicator-line-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:918",
+      "key": "0b7871e74ffb43f8f515560b7a2a87cfaedaf634",
+      "name": "number/periodontal-chart/quadrant/gap",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-periodontal-chart-quadrant-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:919",
+      "key": "573bda25ce2745b336253d65da2b06e5351ccb21",
+      "name": "number/periodontal-chart/tooth/header/gap",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-periodontal-chart-tooth-header-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3722",
+          "key": "79905e0278b1c6607c45a04954678fbf436d4c48",
+          "name": "number/spacing/x1",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:938",
+      "key": "be8d4a28577867378479d80d9d7b554abd183a3c",
+      "name": "number/timeline/day/gap",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-timeline-day-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:939",
+      "key": "f6fb035ffc03342c31e9e234fc89eb2cc13ebbf3",
+      "name": "number/reservation-cell/card/treatment-info/price-group/gap",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-reservation-cell-card-treatment-info-price-group-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:940",
+      "key": "df98339addb27a69f051b190ee351aaf1f2be9d9",
+      "name": "number/reservation-cell/card/treatment-info/price/gap",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-reservation-cell-card-treatment-info-price-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3722",
+          "key": "79905e0278b1c6607c45a04954678fbf436d4c48",
+          "name": "number/spacing/x1",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:941",
+      "key": "6f09f81cd8e3fb533f1c2e11f84a9a8e3233c9a1",
+      "name": "color/reservation-cell/card/text/default",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-reservation-cell-card-text-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3685",
+          "key": "801b816d543893658ee307741c9e87274d3429d4",
+          "name": "color/fg/neutral-strong",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:95",
+      "key": "20c39fc2626168b3410777331fd1a2c0a036eef4",
+      "name": "number/floating-action/gap",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-action-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:96",
+      "key": "d34091c1effd24a1ebc481914728d0034c4e3010",
+      "name": "number/number-keypad/panel/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-number-keypad-panel-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:97",
+      "key": "7dcce74c90e7cee398725332daeba228bb350f50",
+      "name": "number/number-keypad/key/radius",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-number-keypad-key-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:98",
+      "key": "b40202c971497bae1d2c6557e1fc4874b5084af1",
+      "name": "number/colorpicker/panel/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-colorpicker-panel-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22155:99",
+      "key": "ccc1ce2ed4d756735b043b2a77f77be91df209c7",
+      "name": "number/colorpicker/input/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-colorpicker-input-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
           "collection": "semantic"
         }
       }
