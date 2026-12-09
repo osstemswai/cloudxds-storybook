@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "source": {
-    "fileKey": "k1XbKg9vNrnuGXdCAFcvQW",
+    "fileKey": "",
     "fileName": "Foundation",
-    "exportedAt": "2026-11-30",
+    "exportedAt": "2026-11-09",
     "collection": {
       "id": "VariableCollectionId:17053:264",
       "key": "f20977475d27ca1cddcc2f8c4680750bf46a0e2f",
@@ -17,7 +17,7 @@
       ]
     }
   },
-  "count": 201,
+  "count": 171,
   "variables": [
     {
       "id": "VariableID:17053:719",
@@ -1252,12 +1252,12 @@
       "valuesByMode": {
         "Mode 1": {
           "color": {
-            "r": 0.16862745098039217,
-            "g": 0.8196078431372549,
-            "b": 0.49019607843137253,
-            "a": 1.0
+            "r": 0.26867759227752686,
+            "g": 0.8422654867172241,
+            "b": 0.5362271070480347,
+            "a": 1
           },
-          "hex": "#2BD17D"
+          "hex": "#45D789"
         }
       }
     },
@@ -1275,12 +1275,12 @@
       "valuesByMode": {
         "Mode 1": {
           "color": {
-            "r": 0.07058823529411765,
-            "g": 0.7215686274509804,
-            "b": 0.403921568627451,
-            "a": 1.0
+            "r": 0.06646224856376648,
+            "g": 0.7091691493988037,
+            "b": 0.3977372944355011,
+            "a": 1
           },
-          "hex": "#12B867"
+          "hex": "#11B565"
         }
       }
     },
@@ -1712,12 +1712,12 @@
       "valuesByMode": {
         "Mode 1": {
           "color": {
-            "r": 0.3607843137254902,
-            "g": 0.7529411764705882,
-            "b": 1.0,
-            "a": 1.0
+            "r": 0.43159589171409607,
+            "g": 0.7816308736801147,
+            "b": 1,
+            "a": 1
           },
-          "hex": "#5CC0FF"
+          "hex": "#6EC7FF"
         }
       }
     },
@@ -1735,12 +1735,12 @@
       "valuesByMode": {
         "Mode 1": {
           "color": {
-            "r": 0.18823529411764706,
-            "g": 0.6549019607843137,
-            "b": 0.996078431372549,
-            "a": 1.0
+            "r": 0.1772586554288864,
+            "g": 0.6433343887329102,
+            "b": 0.9813146591186523,
+            "a": 1
           },
-          "hex": "#30A7FE"
+          "hex": "#2DA4FA"
         }
       }
     },
@@ -3586,703 +3586,13 @@
       "resolvedType": "FLOAT",
       "description": "",
       "scopes": [
-        "GAP",
-        "WIDTH_HEIGHT"
+        "WIDTH_HEIGHT",
+        "GAP"
       ],
       "hiddenFromPublishing": false,
       "codeSyntax": {},
       "valuesByMode": {
         "Mode 1": 7
-      }
-    },
-    {
-      "id": "VariableID:17920:2",
-      "key": "21132ac7ae0bcd6a621618b0cadce81eebb3680b",
-      "name": "color/cinnamon/100",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.9921568627450981,
-            "g": 0.9450980392156862,
-            "b": 0.9176470588235294,
-            "a": 1.0
-          },
-          "hex": "#FDF1EA"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:3",
-      "key": "a9e5275676efb73f54045d47c63aa915a0468fba",
-      "name": "color/cinnamon/200",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.9803921568627451,
-            "g": 0.8941176470588236,
-            "b": 0.8431372549019608,
-            "a": 1.0
-          },
-          "hex": "#FAE4D7"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:4",
-      "key": "235674b2ace8782bfd2d63af3b9db54e44109eb3",
-      "name": "color/cinnamon/300",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 1.0,
-            "g": 0.8313725490196079,
-            "b": 0.7333333333333333,
-            "a": 1.0
-          },
-          "hex": "#FFD4BB"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:5",
-      "key": "bf2578c266a5a4851d8f40e43cb1fbfb0d53d1a6",
-      "name": "color/cinnamon/400",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.9294117647058824,
-            "g": 0.6941176470588235,
-            "b": 0.5607843137254902,
-            "a": 1.0
-          },
-          "hex": "#EDB18F"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:6",
-      "key": "7a7c2584e4edd3b1a77ac0ce01d7f9d57ad9c297",
-      "name": "color/cinnamon/500",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.8156862745098039,
-            "g": 0.5607843137254902,
-            "b": 0.40784313725490196,
-            "a": 1.0
-          },
-          "hex": "#D08F68"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:7",
-      "key": "34cd0207b2a6319dd8b5a9de1ccf799ca45d5e81",
-      "name": "color/cinnamon/600",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.7725490196078432,
-            "g": 0.4823529411764706,
-            "b": 0.30980392156862746,
-            "a": 1.0
-          },
-          "hex": "#C57B4F"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:8",
-      "key": "42cc1eb5805bbb67d86b5cf5fe87dc939d13b7bd",
-      "name": "color/cinnamon/700",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.7333333333333333,
-            "g": 0.4117647058823529,
-            "b": 0.23529411764705882,
-            "a": 1.0
-          },
-          "hex": "#BB693C"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:9",
-      "key": "32d349df8f08f4fc18a8a8e2c1974cf6b61f7356",
-      "name": "color/cinnamon/800",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.6784313725490196,
-            "g": 0.34509803921568627,
-            "b": 0.1568627450980392,
-            "a": 1.0
-          },
-          "hex": "#AD5828"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:10",
-      "key": "e8d2dbc86cd75416f5265c450982e878da41ff16",
-      "name": "color/cinnamon/900",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.5529411764705883,
-            "g": 0.2549019607843137,
-            "b": 0.09019607843137255,
-            "a": 1.0
-          },
-          "hex": "#8D4117"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:11",
-      "key": "ec011ffcbf3f9eac9b0314da6cfb2982e8f290d9",
-      "name": "color/cinnamon/1000",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.4235294117647059,
-            "g": 0.1803921568627451,
-            "b": 0.047058823529411764,
-            "a": 1.0
-          },
-          "hex": "#6C2E0C"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:12",
-      "key": "6e4cf6f288370f34a522f99b6e381025a3dc84f0",
-      "name": "color/seafoam/100",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.8431372549019608,
-            "g": 0.984313725490196,
-            "b": 0.9411764705882353,
-            "a": 1.0
-          },
-          "hex": "#D7FBF0"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:13",
-      "key": "811f91efbf788873934a1dc4d56f01012779b79d",
-      "name": "color/seafoam/200",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.7215686274509804,
-            "g": 0.9607843137254902,
-            "b": 0.8823529411764706,
-            "a": 1.0
-          },
-          "hex": "#B8F5E1"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:14",
-      "key": "c196ce8feb911b1d0f090ac1e294131fd8a71631",
-      "name": "color/seafoam/300",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.5372549019607843,
-            "g": 0.9372549019607843,
-            "b": 0.8313725490196079,
-            "a": 1.0
-          },
-          "hex": "#89EFD4"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:15",
-      "key": "574dec246c9ebf818ed817573ee1c00617541c42",
-      "name": "color/seafoam/400",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.2,
-            "g": 0.8352941176470589,
-            "b": 0.7058823529411765,
-            "a": 1.0
-          },
-          "hex": "#33D5B4"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:16",
-      "key": "1cc59d96c421f5fefe8219332fb4c8751055018a",
-      "name": "color/seafoam/500",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.0,
-            "g": 0.7019607843137254,
-            "b": 0.5372549019607843,
-            "a": 1.0
-          },
-          "hex": "#00B389"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:17",
-      "key": "2ae56c0a0ea25e104695d813b9fb89f4ea5a764d",
-      "name": "color/seafoam/600",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.0,
-            "g": 0.6274509803921569,
-            "b": 0.5058823529411764,
-            "a": 1.0
-          },
-          "hex": "#00A081"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:18",
-      "key": "901eddf303af13a77230a27cedf46ee31401c05b",
-      "name": "color/seafoam/700",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.043137254901960784,
-            "g": 0.5607843137254902,
-            "b": 0.4627450980392157,
-            "a": 1.0
-          },
-          "hex": "#0B8F76"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:19",
-      "key": "58a532644a6443bc63569f9eef39717c243d0ff0",
-      "name": "color/seafoam/800",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.043137254901960784,
-            "g": 0.49411764705882355,
-            "b": 0.4117647058823529,
-            "a": 1.0
-          },
-          "hex": "#0B7E69"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:20",
-      "key": "747ad6885f975ea023f858add85482d2e83a70a6",
-      "name": "color/seafoam/900",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.0,
-            "g": 0.38823529411764707,
-            "b": 0.3176470588235294,
-            "a": 1.0
-          },
-          "hex": "#006351"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17920:21",
-      "key": "c6171f607f89f59dabc158920ea09b430dbe2e54",
-      "name": "color/seafoam/1000",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.0,
-            "g": 0.2901960784313726,
-            "b": 0.23137254901960785,
-            "a": 1.0
-          },
-          "hex": "#004A3B"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17938:2",
-      "key": "8ba4048678cb4d05c607648893ccba161f5ef69e",
-      "name": "color/celery/100",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.8784313725490196,
-            "g": 0.9882352941176471,
-            "b": 0.8,
-            "a": 1.0
-          },
-          "hex": "#E0FCCC"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17938:3",
-      "key": "7399d2ceacb3c6d7b9bff2f67f8b09ca77d75d1a",
-      "name": "color/celery/200",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.7294117647058823,
-            "g": 0.9803921568627451,
-            "b": 0.5333333333333333,
-            "a": 1.0
-          },
-          "hex": "#BAFA88"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17938:4",
-      "key": "c61b384c5c41ea61610283fc66310bddbb4abbf2",
-      "name": "color/celery/300",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.596078431372549,
-            "g": 0.9568627450980393,
-            "b": 0.3254901960784314,
-            "a": 1.0
-          },
-          "hex": "#98F453"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17938:5",
-      "key": "c536a76b914cc691298d54263668fd06f364d326",
-      "name": "color/celery/400",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.45098039215686275,
-            "g": 0.8352941176470589,
-            "b": 0.1411764705882353,
-            "a": 1.0
-          },
-          "hex": "#73D524"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17938:6",
-      "key": "3874d17d6bd94caaa6fd7947a91e0dad059f5ef9",
-      "name": "color/celery/500",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.3215686274509804,
-            "g": 0.7019607843137254,
-            "b": 0.0,
-            "a": 1.0
-          },
-          "hex": "#52B300"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17938:7",
-      "key": "cf221d999965a8d257483c5ac33aa8684d5853ed",
-      "name": "color/celery/600",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.2901960784313726,
-            "g": 0.6274509803921569,
-            "b": 0.0,
-            "a": 1.0
-          },
-          "hex": "#4AA000"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17938:8",
-      "key": "e87783cd3da5a27282e137fd871cc51438389095",
-      "name": "color/celery/700",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.2549019607843137,
-            "g": 0.5647058823529412,
-            "b": 0.0,
-            "a": 1.0
-          },
-          "hex": "#419000"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17938:9",
-      "key": "81132fc86a55240758dfac994f7f92428065a2b6",
-      "name": "color/celery/800",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.21568627450980393,
-            "g": 0.4980392156862745,
-            "b": 0.0,
-            "a": 1.0
-          },
-          "hex": "#377F00"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17938:10",
-      "key": "0747897fd031546d7c9deeea6dfa2622d75cd226",
-      "name": "color/celery/900",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.1450980392156863,
-            "g": 0.39215686274509803,
-            "b": 0.0196078431372549,
-            "a": 1.0
-          },
-          "hex": "#256405"
-        }
-      }
-    },
-    {
-      "id": "VariableID:17938:11",
-      "key": "1da1d5bfc8cda7c470797c08c09b77dbc172ddc7",
-      "name": "color/celery/1000",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.07058823529411765,
-            "g": 0.29411764705882354,
-            "b": 0.0,
-            "a": 1.0
-          },
-          "hex": "#124B00"
-        }
       }
     }
   ]
