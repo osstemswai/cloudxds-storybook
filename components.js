@@ -94,6 +94,7 @@ function enhanceCalendar(root, { onChange } = {}) {
     return new Date(t.getFullYear(), t.getMonth(), Math.min(d.getDate(), new Date(t.getFullYear(), t.getMonth() + 1, 0).getDate())); };
   const list = s => (s || '').split(',').map(x => x.trim()).filter(Boolean);
   const long = d => d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일';
+  const dot = d => ymd(d).replace(/-/g, '.');
 
   const now = new Date();
   const today = parse(cal.dataset.today) || new Date(now.getFullYear(), now.getMonth(), now.getDate());
@@ -107,10 +108,10 @@ function enhanceCalendar(root, { onChange } = {}) {
   const anchor = value || start;
   let cur = parse((cal.dataset.month || '') + '-01') || new Date((anchor || today).getFullYear(), (anchor || today).getMonth(), 1);
   let pick = anchor ? { y: anchor.getFullYear(), m: anchor.getMonth() } : null;   // 월·연 view에서 고른 칸
-  const SPRITE = document.querySelector('symbol[id="i-00_arrow-left"]') ? '' : 'Icon/sprite.svg';   // 페이지에 스프라이트가 있으면 그것을 씁니다
+  const SPRITE = document.querySelector('symbol[id="i-00_arrow-caret-left"]') ? '' : 'Icon/sprite.svg';   // 페이지에 스프라이트가 있으면 그것을 씁니다
 
   const arrow = (act, name, dir) => '<button class="btn btn--icon-only" type="button" data-tone="neutral" data-variant="text" data-size="sm" data-act="' + act
-    + '" aria-label="' + name + '"><svg class="btn__icon" viewBox="0 0 20 20" aria-hidden="true"><use href="' + SPRITE + '#i-00_arrow-' + dir
+    + '" aria-label="' + name + '"><svg class="btn__icon" viewBox="0 0 20 20" aria-hidden="true"><use href="' + SPRITE + '#i-00_arrow-caret-' + dir
     + '"/></svg><span class="focus-ring"></span></button>';
   const unitBtn = (key, text, isToday, isSel) => '<button class="cal__unit" type="button" data-unit="' + key + '"' + (isToday ? ' data-today' : '')
     + (isSel ? ' aria-selected="true"' : '') + '>' + text + '<span class="focus-ring"></span></button>';
@@ -120,7 +121,7 @@ function enhanceCalendar(root, { onChange } = {}) {
     const chosen = range ? (start && +d === +start) || (end && +d === +end) : value && +d === +value;
     const band = range && start && end && start < end;
     if (band && d > start && d < end) type = 'range';
-    return '<button class="cal__cell" type="button" role="gridcell" data-type="' + type + '" data-date="' + key + '"'
+    return '<button class="cal__cell" type="button" data-type="' + type + '" data-date="' + key + '"'
       + (+d === +today ? ' data-today' : '') + (chosen ? ' aria-selected="true"' : '')
       + (band && +d === +start ? ' data-range="start"' : '') + (band && +d === +end ? ' data-range="end"' : '')
       + (off.has(key) ? ' disabled' : '') + '>' + d.getDate() + '<span class="focus-ring"></span></button>';
@@ -130,14 +131,14 @@ function enhanceCalendar(root, { onChange } = {}) {
     const a = document.activeElement;
     const keep = focusSel || (cal.contains(a) ? (a.dataset.act ? '[data-act="' + a.dataset.act + '"]' : a.dataset.date ? '[data-date="' + a.dataset.date + '"]' : a.dataset.unit ? '[data-unit="' + a.dataset.unit + '"]' : '') : '');
     const y = cur.getFullYear(), m = cur.getMonth();
-    const title = view === 'day' ? y + '-' + pad(m + 1) : view === 'month' ? String(y) : (y - 6) + ' – ' + (y + 5);   // Figma 제목: 2026-09 · 2026 · 2020 – 2031
+    const title = view === 'day' ? y + '년 ' + (m + 1) + '월' : view === 'month' ? y + '년' : (y - 6) + ' – ' + (y + 5);
     const names = { day: ['이전 달', '다음 달'], month: ['이전 해', '다음 해'], year: ['이전 12년', '다음 12년'] }[view];
     let body;
     if (view === 'day') {
       const first = addDays(new Date(y, m, 1), -new Date(y, m, 1).getDay());   // 앞 달 칸부터 6주
-      body = '<div class="cal__grid" role="grid" aria-label="' + y + '년 ' + (m + 1) + '월"><div class="cal__weekdays" role="row">'
-        + [...'일월화수목금토'].map((w, i) => '<span class="cal__weekday" role="columnheader"' + (i === 0 ? ' data-day="sun"' : i === 6 ? ' data-day="sat"' : '') + '>' + w + '</span>').join('') + '</div>'
-        + [0, 1, 2, 3, 4, 5].map(w => '<div class="cal__week" role="row">' + [0, 1, 2, 3, 4, 5, 6].map(i => cellBtn(addDays(first, w * 7 + i))).join('') + '</div>').join('') + '</div>';
+      body = '<div class="cal__weekdays">' + [...'일월화수목금토'].map((w, i) => '<span class="cal__weekday"' + (i === 0 ? ' data-day="sun"' : i === 6 ? ' data-day="sat"' : '') + '>' + w + '</span>').join('')
+        + '</div><div class="cal__grid" role="grid" aria-label="' + title + '">'
+        + [0, 1, 2, 3, 4, 5].map(w => '<div class="cal__week">' + [0, 1, 2, 3, 4, 5, 6].map(i => cellBtn(addDays(first, w * 7 + i))).join('') + '</div>').join('') + '</div>';
     } else {
       const items = [...Array(12).keys()].map(i => view === 'month'
         ? unitBtn(i, (i + 1) + '월', today.getFullYear() === y && today.getMonth() === i, !!pick && pick.y === y && pick.m === i)
@@ -172,8 +173,8 @@ function enhanceCalendar(root, { onChange } = {}) {
     } else value = d;
     if (d.getMonth() !== cur.getMonth() || d.getFullYear() !== cur.getFullYear()) cur = new Date(d.getFullYear(), d.getMonth(), 1);   // 앞뒤 달 칸을 누르면 그 달로 넘어갑니다
     render('[data-date="' + ymd(d) + '"]');
-    if (!range) emit({ value: ymd(d), label: long(d) }, ymd(d));
-    else if (end) emit({ value: ymd(start) + ' ~ ' + ymd(end), start: ymd(start), end: ymd(end), label: long(start) + ' ~ ' + long(end) }, ymd(start) + ' ~ ' + ymd(end));
+    if (!range) emit({ value: ymd(d), label: long(d) }, dot(d));
+    else if (end) emit({ value: ymd(start) + ' ~ ' + ymd(end), start: ymd(start), end: ymd(end), label: long(start) + ' ~ ' + long(end) }, dot(start) + ' ~ ' + dot(end));
   }
 
   cal.addEventListener('click', e => {
@@ -189,7 +190,7 @@ function enhanceCalendar(root, { onChange } = {}) {
     const u = e.target.closest('.cal__unit');
     if (!u) return;
     const k = +u.dataset.unit;
-    if (view === 'month') { pick = { y: cur.getFullYear(), m: k }; cur = new Date(cur.getFullYear(), k, 1); emit({ value: cur.getFullYear() + '-' + pad(k + 1), label: cur.getFullYear() + '년 ' + (k + 1) + '월' }, cur.getFullYear() + '-' + pad(k + 1)); }
+    if (view === 'month') { pick = { y: cur.getFullYear(), m: k }; cur = new Date(cur.getFullYear(), k, 1); emit({ value: cur.getFullYear() + '-' + pad(k + 1), label: cur.getFullYear() + '년 ' + (k + 1) + '월' }, cur.getFullYear() + '.' + pad(k + 1)); }
     else { pick = { y: k, m: pick ? pick.m : cur.getMonth() }; cur = new Date(k, cur.getMonth(), 1); emit({ value: String(k), label: k + '년' }, String(k)); }
     render();
   });
@@ -225,7 +226,7 @@ function enhanceCalendar(root, { onChange } = {}) {
     field.querySelector('.input').addEventListener('click', () => open(cal.hidden));
     document.addEventListener('click', e => { if (field.isConnected && !e.composedPath().includes(field)) open(false); });   // 칸을 다시 그려도 누른 자리를 기억합니다
     field.addEventListener('keydown', e => { if (e.key === 'Escape') { open(false); input?.focus(); } });
-    input?.addEventListener('change', () => {   // 직접 입력: 2026-09-11(점으로 끊어도 받습니다)
+    input?.addEventListener('change', () => {   // 직접 입력: 2026.09.11
       const m = /^(\d{4})[.-](\d{2})[.-](\d{2})$/.exec(input.value.trim());
       const d = m && parse(m[1] + '-' + m[2] + '-' + m[3]);
       if (!d || range) return;
@@ -263,7 +264,7 @@ function enhanceDialog(el, { onChange } = {}) {
   el.querySelectorAll('.dialog__actions .btn').forEach(btn => btn.addEventListener('click', () => {
     if (onChange) onChange({ value: 'action', label: btn.textContent.trim() });
   }));
-  (el.querySelector('[autofocus]:not(:disabled)') || buttons()[0])?.focus({ preventScroll: true });
+  buttons()[0]?.focus({ preventScroll: true });
 }
   B["Dialog"] = { enhance: enhanceDialog, selector: ".dialog", events: ["change"] };
   })();
@@ -281,27 +282,18 @@ function enhanceExamResult(root, { onChange } = {}) {
   const SEL = '.exr__card';
   const scope = root.matches(SEL) ? (root.parentElement || root) : root;   // 항목 하나가 루트여도 동작합니다
   const items = () => [...scope.querySelectorAll(SEL)].filter(el => el.dataset.type !== 'disabled');
-  if (!scope.getAttribute('role')) scope.setAttribute('role', 'listbox');   // option을 감싸는 묶음
-  // Tab은 묶음에 한 번만 멈춥니다: 고른 항목(없으면 첫 항목)만 tabindex 0, 나머지는 -1
-  const rove = el => items().forEach(o => { o.tabIndex = o === el ? 0 : -1; });
-  items().forEach(el => el.setAttribute('role', 'option'));
-  rove(items().find(o => o.getAttribute('aria-selected') === 'true') || items()[0]);
+  items().forEach(el => { el.tabIndex = 0; el.setAttribute('role', 'option'); });
   const pick = el => {
     const next = el.getAttribute('aria-selected') !== 'true';
     items().forEach(o => o.setAttribute('aria-selected', 'false'));
     el.setAttribute('aria-selected', String(next));
-    rove(el);
     if (onChange) onChange({ value: next ? el : null, selected: next });
   };
   scope.addEventListener('click', e => { const el = e.target.closest(SEL); if (el && items().includes(el)) pick(el); });
-  const STEP = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
   scope.addEventListener('keydown', e => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
     const el = e.target.closest(SEL); if (!el || !items().includes(el)) return;
-    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(el); return; }
-    const list = items(), i = list.indexOf(el);
-    const to = e.key === 'Home' ? 0 : e.key === 'End' ? list.length - 1 : STEP[e.key] ? (i + STEP[e.key] + list.length) % list.length : -1;
-    if (to < 0) return;
-    e.preventDefault(); rove(list[to]); list[to].focus();
+    e.preventDefault(); pick(el);
   });
 }
   B["ExamResult"] = { enhance: enhanceExamResult, selector: ".exr", events: ["change"] };
@@ -336,7 +328,7 @@ function enhanceGNB(wrap, { onChange } = {}) {
   /* ══ List ══ */
   (function () {
 /**
- * List 동작 — 마크업(.lst > [role=listbox] > .lst__item[role=option])에 동작을 붙입니다.
+ * List 동작 — 마크업(.lst[role=listbox] > .lst__item[role=option])에 동작을 붙입니다.
  * 클릭·방향키로 단일 선택하고(선택이 포커스를 따라감), disabled를 건너뛰며, change 이벤트를 냅니다.
  *   enhanceList(document.querySelector('.lst'), {
  *     onChange: o => console.log(o.value, o.label)
@@ -386,7 +378,7 @@ function enhanceList(wrap, { onChange } = {}) {
   /* ══ MedicalAlert ══ */
   (function () {
 /**
- * MedicalAlert 동작 — 펼침 버튼 클릭으로 data-expanded·aria-expanded·aria-label을 함께 토글합니다.
+ * MedicalAlert 동작 — 펼침 버튼 클릭으로 data-expand·aria-expanded·aria-label을 함께 토글합니다.
  *   enhanceMedicalAlert(document.querySelector('.mal'), {
  *     onChange: o => console.log(o.value, o.label)
  *   });
@@ -397,8 +389,8 @@ function enhanceMedicalAlert(el, { onChange } = {}) {
   const btn = el.querySelector('button[aria-expanded]');
   if (!btn) return;
   btn.addEventListener('click', () => {
-    const open = el.getAttribute('data-expanded') !== 'true';
-    el.setAttribute('data-expanded', String(open));
+    const open = el.getAttribute('data-expand') !== 'true';
+    el.setAttribute('data-expand', String(open));
     btn.setAttribute('aria-expanded', String(open));
     btn.setAttribute('aria-label', open ? '주의 사항 접기' : '주의 사항 펼치기');
     if (onChange) onChange({ value: open, label: open ? '펼침' : '접힘' });
@@ -494,7 +486,7 @@ function enhanceModal(el, { onChange } = {}) {
   el.querySelectorAll('.modal__actions .btn').forEach(btn => btn.addEventListener('click', () => {
     if (onChange) onChange({ value: 'action', label: btn.textContent.trim() });
   }));
-  (el.querySelector('[autofocus]:not(:disabled)') || focusables()[0])?.focus({ preventScroll: true });
+  focusables()[0]?.focus({ preventScroll: true });
 }
   B["Modal"] = { enhance: enhanceModal, selector: ".modal", events: ["change"] };
   })();
@@ -504,8 +496,8 @@ function enhanceModal(el, { onChange } = {}) {
 /**
  * Notification 동작. 닫기·버튼 줄 클릭과 진행 막대 시간에 맞춰 카드를 숨기고 신호(onChange)를 냅니다.
  * duration(ms)을 넘기면 진행 막대(--ntf-progress)를 1에서 0으로 줄인 뒤 닫습니다.
- * 저절로 닫히는 시간은 5초입니다(2026-12-09 결정). 스토리북 진열이 닫히지 않도록 기본값은 두지 않습니다.
- *   enhanceNotification(document.querySelector('.ntf'), { duration: 5000, onChange: o => console.log(o.value) });
+ * 저절로 닫히는 시간은 정하지 않아 기본값이 없습니다.
+ *   enhanceNotification(document.querySelector('.ntf'), { duration: 노출 시간, onChange: o => console.log(o.value) });
  */
 function enhanceNotification(el, { duration, onChange } = {}) {
   if (el.dataset.enhanced) return;
@@ -610,27 +602,18 @@ function enhancePeriodontalChart(root, { onChange } = {}) {
   const SEL = '.pdc__tooth';
   const scope = root.matches(SEL) ? (root.parentElement || root) : root;   // 항목 하나가 루트여도 동작합니다
   const items = () => [...scope.querySelectorAll(SEL)].filter(el => el.dataset.type !== 'disabled');
-  if (!scope.getAttribute('role')) scope.setAttribute('role', 'listbox');   // option을 감싸는 묶음
-  // Tab은 묶음에 한 번만 멈춥니다: 고른 항목(없으면 첫 항목)만 tabindex 0, 나머지는 -1
-  const rove = el => items().forEach(o => { o.tabIndex = o === el ? 0 : -1; });
-  items().forEach(el => el.setAttribute('role', 'option'));
-  rove(items().find(o => o.getAttribute('aria-selected') === 'true') || items()[0]);
+  items().forEach(el => { el.tabIndex = 0; el.setAttribute('role', 'option'); });
   const pick = el => {
     const next = el.getAttribute('aria-selected') !== 'true';
     items().forEach(o => o.setAttribute('aria-selected', 'false'));
     el.setAttribute('aria-selected', String(next));
-    rove(el);
     if (onChange) onChange({ value: next ? el : null, selected: next });
   };
   scope.addEventListener('click', e => { const el = e.target.closest(SEL); if (el && items().includes(el)) pick(el); });
-  const STEP = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
   scope.addEventListener('keydown', e => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
     const el = e.target.closest(SEL); if (!el || !items().includes(el)) return;
-    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(el); return; }
-    const list = items(), i = list.indexOf(el);
-    const to = e.key === 'Home' ? 0 : e.key === 'End' ? list.length - 1 : STEP[e.key] ? (i + STEP[e.key] + list.length) % list.length : -1;
-    if (to < 0) return;
-    e.preventDefault(); rove(list[to]); list[to].focus();
+    e.preventDefault(); pick(el);
   });
 }
   B["PeriodontalChart"] = { enhance: enhancePeriodontalChart, selector: ".pdc", events: ["change"] };
@@ -640,7 +623,7 @@ function enhancePeriodontalChart(root, { onChange } = {}) {
   (function () {
 /**
  * ResizeHandle 동작 — 앞뒤 형제 요소(prev·next)의 크기를 드래그·방향키로 나눕니다.
- * hover는 CSS(:hover)가 이미 처리하므로, 여기서는 드래그 중 유지 · 키보드 · 더블클릭(기본 배치로)만 다룹니다.
+ * hover는 CSS(:hover)가 이미 처리하므로, 여기서는 드래그 중 유지와 키보드만 다룹니다.
  *   enhanceResizeHandle(document.querySelector('.rsz'), {
  *     onChange: o => console.log(o.prev, o.next)
  *   });
@@ -653,7 +636,6 @@ function enhanceResizeHandle(el, { onChange } = {}) {
   const prev = el.previousElementSibling, next = el.nextElementSibling;
   if (!prev || !next) return;
   const STEP = 16;   // 데모 전용 — 실제 단위는 확인 필요
-  const base = el.dataset.visibility || 'hidden';   // 놓은 뒤 돌아갈 처음 모습
   const size = elx => vertical ? elx.getBoundingClientRect().width : elx.getBoundingClientRect().height;
   const pos = e => vertical ? (e.touches ? e.touches[0].clientX : e.clientX) : (e.touches ? e.touches[0].clientY : e.clientY);
   function apply(d, startPrev, startNext) {
@@ -665,7 +647,7 @@ function enhanceResizeHandle(el, { onChange } = {}) {
   function move(e) { apply(pos(e) - startPos, startPrev, startNext); }
   function up() {
     el.removeAttribute('data-state');
-    if (!el.matches(':hover')) el.dataset.visibility = base;
+    if (!el.matches(':hover')) el.dataset.visibility = 'hidden';
     document.removeEventListener('mousemove', move); document.removeEventListener('mouseup', up);
     document.removeEventListener('touchmove', move); document.removeEventListener('touchend', up);
   }
@@ -678,10 +660,6 @@ function enhanceResizeHandle(el, { onChange } = {}) {
   }
   el.addEventListener('mousedown', down);
   el.addEventListener('touchstart', down, { passive: false });
-  el.addEventListener('dblclick', () => {   // 기본 배치로 — 끌어 바꾼 크기를 지웁니다
-    prev.style.flex = ''; next.style.flex = '';
-    if (onChange) onChange({ prev: size(prev), next: size(next) });
-  });
   el.addEventListener('keydown', e => {
     const key = vertical ? { dec: 'ArrowLeft', inc: 'ArrowRight' } : { dec: 'ArrowUp', inc: 'ArrowDown' };
     if (e.key !== key.dec && e.key !== key.inc) return;
@@ -786,8 +764,8 @@ function enhanceSelect(wrap, { onChange } = {}) {
   const menu = wrap.querySelector('.select-menu');
   const valueEl = field.querySelector('.select__value');
   const placeholder = valueEl.textContent;
-  const SPRITE = document.querySelector('symbol[id="i-00_general-check"]') ? '' : 'Icon/sprite.svg';   // 페이지에 스프라이트가 있으면 그것을 씁니다
-  const CHECK = '<svg class="select-option__check" viewBox="0 0 20 20" aria-hidden="true"><use href="' + SPRITE + '#i-00_general-check"/></svg>';
+  const CHECK = '<svg class="select-option__check" viewBox="0 0 10.8 7.6" aria-hidden="true" fill="currentColor">'
+    + '<path d="M9.78 .17a.6.6 0 0 1 .85.01.6.6 0 0 1-.01.85L4 7.43a.6.6 0 0 1-.83 0L.18 4.55a.6.6 0 1 1 .84-.86l2.56 2.48z"/></svg>';
   const items = () => [...menu.querySelectorAll('.select-option')];
   const usable = el => el.getAttribute('aria-disabled') !== 'true';
   let active = -1;
@@ -875,7 +853,6 @@ function enhanceSlider(wrap, { onChange } = {}) {
   const step = Number(handle.dataset.step) || 1;
   let value = Number(handle.getAttribute('aria-valuenow')) || parseFloat(handle.style.left) || min;
   const isDisabled = () => wrap.getAttribute('aria-disabled') === 'true';
-  if (isDisabled()) handle.tabIndex = -1;   // 비활성 손잡이는 Tab 순서에서 뺍니다
   const clamp = v => Math.min(max, Math.max(min, v));
   const snap = v => Math.round(v / step) * step;
   const pct = v => (v - min) / (max - min) * 100;
@@ -1053,8 +1030,8 @@ function enhanceTag(el, { onChange } = {}) {
   (function () {
 /**
  * Toast 동작. 이미 그려진 .toast를 duration(ms)이 지나면 숨깁니다.
- * 노출 시간은 5초입니다(2026-12-09 결정). 스토리북 진열이 사라지지 않도록 기본값은 두지 않습니다. duration을 넘기지 않으면 숨기지 않습니다.
- *   enhanceToast(document.querySelector('.toast'), { duration: 5000, onChange: o => console.log(o.label) });
+ * 노출 시간은 정하지 않아 기본값이 없습니다. duration을 넘기지 않으면 숨기지 않습니다.
+ *   enhanceToast(document.querySelector('.toast'), { duration: 노출 시간, onChange: o => console.log(o.label) });
  */
 function enhanceToast(el, { duration, onChange } = {}) {
   if (el.dataset.enhanced) return;
@@ -1096,8 +1073,8 @@ function enhanceTooltip(wrap, { onChange } = {}) {
   (function () {
 /**
  * ToothChart 동작 — 치아(.tch__item) 클릭마다 aria-pressed를 토글합니다.
- * 기본은 하나만 고릅니다. 새로 고르면 다른 치아의 aria-pressed를 false로 내립니다.
- * 묶음(.tch)에 data-multiple이 있으면 여러 치아를 함께 고르는 다중 토글입니다.
+ * 배타적이지 않은 다중 토글입니다. 한 화면에서 하나만 고르게 하려면
+ * onChange에서 다른 치아의 aria-pressed를 화면 코드가 직접 false로 내립니다.
  *   enhanceToothChart(document.querySelector('.tch'), {
  *     onChange: o => console.log(o.quadrant, o.tooth, o.selected)
  *   });
@@ -1109,9 +1086,6 @@ function enhanceToothChart(root, { onChange } = {}) {
     const item = e.target.closest('.tch__item');
     if (!item || !root.contains(item)) return;
     const next = item.getAttribute('aria-pressed') !== 'true';
-    if (next && !('multiple' in root.dataset)) {
-      root.querySelectorAll('.tch__item[aria-pressed="true"]').forEach(o => o.setAttribute('aria-pressed', 'false'));
-    }
     item.setAttribute('aria-pressed', String(next));
     const tooth = item.querySelector('.tch__num')?.textContent;
     const quadrant = item.closest('[data-quadrant]')?.dataset.quadrant;

@@ -3,7 +3,7 @@
   "source": {
     "fileKey": "k1XbKg9vNrnuGXdCAFcvQW",
     "fileName": "Foundation",
-    "exportedAt": "2026-12-07",
+    "exportedAt": "2026-11-30",
     "collection": {
       "id": "VariableCollectionId:17053:264",
       "key": "f20977475d27ca1cddcc2f8c4680750bf46a0e2f",
@@ -17,7 +17,7 @@
       ]
     }
   },
-  "count": 203,
+  "count": 201,
   "variables": [
     {
       "id": "VariableID:17053:719",
@@ -1097,6 +1097,29 @@
             "a": 1
           },
           "hex": "#0E0E0E"
+        }
+      }
+    },
+    {
+      "id": "VariableID:17053:745",
+      "key": "366894d051e73e39cd9a39ba6b2fc8bcd5e9a72d",
+      "name": "color/neutralgray/999",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "ALL_SCOPES"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {},
+      "valuesByMode": {
+        "Mode 1": {
+          "color": {
+            "r": 0.007843137718737125,
+            "g": 0.007843137718737125,
+            "b": 0.007843137718737125,
+            "a": 1
+          },
+          "hex": "#020202"
         }
       }
     },
@@ -4259,75 +4282,6 @@
             "a": 1.0
           },
           "hex": "#124B00"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18504:2",
-      "key": "0794a8e3b948aebc8c62019f18cd73918b9e28fb",
-      "name": "color/neon/cyan",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0,
-            "g": 0.9019607901573181,
-            "b": 1,
-            "a": 1
-          },
-          "hex": "#00E6FF"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18504:3",
-      "key": "044878b0444c3c671f023d19f1e56c1694ec0c0f",
-      "name": "color/neon/lime",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 0.250980406999588,
-            "g": 1,
-            "b": 0,
-            "a": 1
-          },
-          "hex": "#40FF00"
-        }
-      }
-    },
-    {
-      "id": "VariableID:18504:4",
-      "key": "9b455a7a70edd6279ba5ea725c074a337f59b813",
-      "name": "color/neon/yellow",
-      "resolvedType": "COLOR",
-      "description": "",
-      "scopes": [
-        "ALL_SCOPES"
-      ],
-      "hiddenFromPublishing": false,
-      "codeSyntax": {},
-      "valuesByMode": {
-        "Mode 1": {
-          "color": {
-            "r": 1,
-            "g": 0.9490196108818054,
-            "b": 0,
-            "a": 1
-          },
-          "hex": "#FFF200"
         }
       }
     }
