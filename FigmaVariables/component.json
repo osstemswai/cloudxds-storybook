@@ -3,7 +3,7 @@
   "source": {
     "fileKey": "dJwm3aKPCcDIGcIwZBhZPS",
     "fileName": "Cloud X 디자인시스템",
-    "exportedAt": "2026-12-08",
+    "exportedAt": "2026-12-09",
     "collection": {
       "id": "VariableCollectionId:14152:3421",
       "key": "28ede9fd3f76c151dcc406dc1f998f114b6533b8",
@@ -17,7 +17,7 @@
       ]
     }
   },
-  "count": 1829,
+  "count": 1947,
   "variables": [
     {
       "id": "VariableID:14750:284",
@@ -18396,9 +18396,9 @@
       "valuesByMode": {
         "light": {
           "type": "VARIABLE_ALIAS",
-          "id": "VariableID:14152:3705",
-          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
-          "name": "number/radius/sm",
+          "id": "VariableID:17024:52219",
+          "key": "151d5213dd011338e800689cb121cc098db5b10c",
+          "name": "number/radius/lg",
           "collection": "semantic"
         }
       }
@@ -42767,6 +42767,2554 @@
           "name": "number/border/default",
           "collection": "semantic"
         }
+      }
+    },
+    {
+      "id": "VariableID:22172:109107",
+      "key": "2a32eba4da3f29a7c1687727c25306a50b57cb3e",
+      "name": "number/care-status-button/height",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/sm (= 28) · 진료 상태 버튼 높이 (Button sm과 같음)",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-care-status-button-height)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3713",
+          "key": "bff0c3493c03b8fe69e8222e28b0f50c72230b43",
+          "name": "number/size/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109108",
+      "key": "9acbbc9cff2068fe43a4947e20db461d922709e9",
+      "name": "number/care-status-button/padding-x",
+      "resolvedType": "FLOAT",
+      "description": "→ number/spacing/x4 (= 8) · 진료 상태 버튼 좌우 여백 (Button sm과 같음)",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-care-status-button-padding-x)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3725",
+          "key": "2db9ef0d0662dba39a24eed21ee06a03d4bbaba0",
+          "name": "number/spacing/x4",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109109",
+      "key": "a4f65d1cc5c0e86102e7d8aa01576337ff740cdb",
+      "name": "number/care-status-button/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm (= 4) · 진료 상태 버튼 모서리",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-care-status-button-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109110",
+      "key": "8105e193452731e7b4af2e30cb197a96da64d01b",
+      "name": "number/care-status-button/border",
+      "resolvedType": "FLOAT",
+      "description": "→ number/border/default (= 1) · 진료 상태 버튼 테두리 두께",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-care-status-button-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109111",
+      "key": "261e352807a5dad49b1370007823b4ce4f8ea245",
+      "name": "color/care-status-button/start/bg/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/informative/subtle · 진료 상태 버튼 status=start",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-start-bg-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4520",
+          "key": "044792e72fcdac816b6a935b5fd24ed7dd27cf16",
+          "name": "color/bg/informative/subtle",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109112",
+      "key": "06e6ab820751c3fd4eb59db12846e6b755bf7a96",
+      "name": "color/care-status-button/start/text/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/informative · 진료 상태 버튼 status=start",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-start-text-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4248",
+          "key": "37168d42d9ae4318e2628be02ed17fad0e342263",
+          "name": "color/fg/informative",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109113",
+      "key": "e6013c489f1a0cfaf5816ea0da6711abf06537d1",
+      "name": "color/care-status-button/start/border/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/border/informative · 진료 상태 버튼 status=start",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-start-border-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4545",
+          "key": "87ae1218ac5dac89b780937a5c477eff22d597fe",
+          "name": "color/border/informative",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109114",
+      "key": "48557716a57b87c0a31ceab1feb4d59ce677cb8c",
+      "name": "color/care-status-button/start/bg/hover",
+      "resolvedType": "COLOR",
+      "description": "[primitive 직결 허용 · semantic에 informative subtle의 hover·pressed 단계 없음 · blue 200] 진료 상태 버튼 status=start",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-start-bg-hover)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:ca8fd51b34b766b29470ebf08aeba5667032558d/17053:981",
+          "key": "ca8fd51b34b766b29470ebf08aeba5667032558d",
+          "name": "color/blue/200",
+          "collection": "primitive",
+          "remote": true
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109115",
+      "key": "b887cfd1f78fdb787039c71ba374f2adbea5d831",
+      "name": "color/care-status-button/start/text/hover",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/informative · 진료 상태 버튼 status=start",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-start-text-hover)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4248",
+          "key": "37168d42d9ae4318e2628be02ed17fad0e342263",
+          "name": "color/fg/informative",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109116",
+      "key": "22c4e8fe8a86e16110e2ad2c562e4eabdb3df4c6",
+      "name": "color/care-status-button/start/border/hover",
+      "resolvedType": "COLOR",
+      "description": "→ color/border/informative · 진료 상태 버튼 status=start",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-start-border-hover)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4545",
+          "key": "87ae1218ac5dac89b780937a5c477eff22d597fe",
+          "name": "color/border/informative",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109117",
+      "key": "8b7971b7dd552748c8079c234c0ea3f803853ad3",
+      "name": "color/care-status-button/start/bg/pressed",
+      "resolvedType": "COLOR",
+      "description": "[primitive 직결 허용 · semantic에 informative subtle의 hover·pressed 단계 없음 · blue 300] 진료 상태 버튼 status=start",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-start-bg-pressed)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:006048845c0972ae2a55f8772598bbb38d50891f/17053:1073",
+          "key": "006048845c0972ae2a55f8772598bbb38d50891f",
+          "name": "color/blue/300",
+          "collection": "primitive",
+          "remote": true
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109118",
+      "key": "47f92ac8e614208b881f80f8fe6de65e97b299a7",
+      "name": "color/care-status-button/start/text/pressed",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/informative · 진료 상태 버튼 status=start",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-start-text-pressed)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4248",
+          "key": "37168d42d9ae4318e2628be02ed17fad0e342263",
+          "name": "color/fg/informative",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109119",
+      "key": "ab98fd14e36be3a2bb0c59f4a3337b96cc5f2ade",
+      "name": "color/care-status-button/start/border/pressed",
+      "resolvedType": "COLOR",
+      "description": "→ color/border/informative · 진료 상태 버튼 status=start",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-start-border-pressed)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4545",
+          "key": "87ae1218ac5dac89b780937a5c477eff22d597fe",
+          "name": "color/border/informative",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109120",
+      "key": "0b17c1ef7a0a08050d40db0fe778cccff21627e5",
+      "name": "color/care-status-button/start/bg/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/disabled · 진료 상태 버튼 status=start",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-start-bg-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3658",
+          "key": "48eb8ebe8fdac282df475c3b5e91047cf6d5c645",
+          "name": "color/bg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109121",
+      "key": "f4084b65ba7ee1ab05466ee0818be6d299b32f22",
+      "name": "color/care-status-button/start/text/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/disabled · 진료 상태 버튼 status=start",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-start-text-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3683",
+          "key": "babdce8d18197be701a8d391f9da92debe3fd465",
+          "name": "color/fg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109122",
+      "key": "4d01b0960161c46a92489270bd307dd2284a9b0e",
+      "name": "color/care-status-button/start/border/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/border/disabled · 진료 상태 버튼 status=start",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-start-border-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3675",
+          "key": "090c69de5ded3fe9745df55cca6ad202077c3da7",
+          "name": "color/border/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109123",
+      "key": "4eec4e5f7d9ed9c42eed62241e0587876bf82a80",
+      "name": "color/care-status-button/in-progress/bg/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/positive/subtle · 진료 상태 버튼 status=in-progress",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-in-progress-bg-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4519",
+          "key": "246afa7b0aff0142bda51704751b54cbf40b35f7",
+          "name": "color/bg/positive/subtle",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109124",
+      "key": "6571a353093c516239ec152e520b72bd58d43755",
+      "name": "color/care-status-button/in-progress/text/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/positive · 진료 상태 버튼 status=in-progress",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-in-progress-text-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4249",
+          "key": "42fb14bb8ecb07001189c41c722190f45e595c2d",
+          "name": "color/fg/positive",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109125",
+      "key": "57b8f64173ac98cbef0eaec1e59d72f8708c9dff",
+      "name": "color/care-status-button/in-progress/border/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/border/positive · 진료 상태 버튼 status=in-progress",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-in-progress-border-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4544",
+          "key": "40a2067c85241ab4981d2ff329b9e5552bc4b631",
+          "name": "color/border/positive",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109126",
+      "key": "837c83e0e27d0d168633b68a23701abda6f97348",
+      "name": "color/care-status-button/in-progress/bg/hover",
+      "resolvedType": "COLOR",
+      "description": "[primitive 직결 허용 · semantic에 positive subtle의 hover·pressed 단계 없음 · green 200] 진료 상태 버튼 status=in-progress",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-in-progress-bg-hover)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:478e4ce52e1627c89d17cd1d9a61f3ac7b124152/17053:1025",
+          "key": "478e4ce52e1627c89d17cd1d9a61f3ac7b124152",
+          "name": "color/green/200",
+          "collection": "primitive",
+          "remote": true
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109127",
+      "key": "e334a53a949437e89ce15b5b85b8292b221a3131",
+      "name": "color/care-status-button/in-progress/text/hover",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/positive · 진료 상태 버튼 status=in-progress",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-in-progress-text-hover)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4249",
+          "key": "42fb14bb8ecb07001189c41c722190f45e595c2d",
+          "name": "color/fg/positive",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109128",
+      "key": "102f52be7f76d595a9fe0a293a009b0efc928365",
+      "name": "color/care-status-button/in-progress/border/hover",
+      "resolvedType": "COLOR",
+      "description": "→ color/border/positive · 진료 상태 버튼 status=in-progress",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-in-progress-border-hover)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4544",
+          "key": "40a2067c85241ab4981d2ff329b9e5552bc4b631",
+          "name": "color/border/positive",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109129",
+      "key": "6985118f3ca26b3afb5144c017a4ac4d9f6989e2",
+      "name": "color/care-status-button/in-progress/bg/pressed",
+      "resolvedType": "COLOR",
+      "description": "[primitive 직결 허용 · semantic에 positive subtle의 hover·pressed 단계 없음 · green 300] 진료 상태 버튼 status=in-progress",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-in-progress-bg-pressed)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:e6c6504c60b61c5ce571887c03bf31f069784041/17053:1022",
+          "key": "e6c6504c60b61c5ce571887c03bf31f069784041",
+          "name": "color/green/300",
+          "collection": "primitive",
+          "remote": true
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109130",
+      "key": "8a019d85936f56576ce6c452aaa7b1c6ece3a928",
+      "name": "color/care-status-button/in-progress/text/pressed",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/positive · 진료 상태 버튼 status=in-progress",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-in-progress-text-pressed)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4249",
+          "key": "42fb14bb8ecb07001189c41c722190f45e595c2d",
+          "name": "color/fg/positive",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109131",
+      "key": "fdc1027b64356caec97d61e221771384ddcaea9f",
+      "name": "color/care-status-button/in-progress/border/pressed",
+      "resolvedType": "COLOR",
+      "description": "→ color/border/positive · 진료 상태 버튼 status=in-progress",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-in-progress-border-pressed)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4544",
+          "key": "40a2067c85241ab4981d2ff329b9e5552bc4b631",
+          "name": "color/border/positive",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109132",
+      "key": "ca655c88c07ab6078194ec1a2079d1a959f6ec16",
+      "name": "color/care-status-button/in-progress/bg/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/disabled · 진료 상태 버튼 status=in-progress",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-in-progress-bg-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3658",
+          "key": "48eb8ebe8fdac282df475c3b5e91047cf6d5c645",
+          "name": "color/bg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109133",
+      "key": "97b88bff81bd60fd39bf36cd541e58d5394f4ec2",
+      "name": "color/care-status-button/in-progress/text/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/disabled · 진료 상태 버튼 status=in-progress",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-in-progress-text-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3683",
+          "key": "babdce8d18197be701a8d391f9da92debe3fd465",
+          "name": "color/fg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109134",
+      "key": "70b81a463b062d9202dd30d5d59aaddc03d09bb8",
+      "name": "color/care-status-button/in-progress/border/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/border/disabled · 진료 상태 버튼 status=in-progress",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-in-progress-border-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3675",
+          "key": "090c69de5ded3fe9745df55cca6ad202077c3da7",
+          "name": "color/border/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109135",
+      "key": "6e25885ea23e6241b840690bcfe14ea7d06147e5",
+      "name": "color/care-status-button/done/bg/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/critical/subtle · 진료 상태 버튼 status=done",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-done-bg-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4517",
+          "key": "1367dcf59d25c7e4d3b250fb2e7e745fb3f3c4fd",
+          "name": "color/bg/critical/subtle",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109136",
+      "key": "dc404f1585bf78a4e65c00f5c0feab8720f5e0b3",
+      "name": "color/care-status-button/done/text/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/critical · 진료 상태 버튼 status=done",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-done-text-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3682",
+          "key": "f5431015437ae0882a50b1633f77b5b8a976fe3e",
+          "name": "color/fg/critical",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109137",
+      "key": "d285f0fd91143ece50db374fcb2e9ea4ec031af8",
+      "name": "color/care-status-button/done/border/default",
+      "resolvedType": "COLOR",
+      "description": "→ color/border/critical · 진료 상태 버튼 status=done",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-done-border-default)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4547",
+          "key": "f81b196cb65313755ef889dc61a2120c44dd9894",
+          "name": "color/border/critical",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109138",
+      "key": "eed1eb4bab6dde769e50a986cf45a61d80c0fa7b",
+      "name": "color/care-status-button/done/bg/hover",
+      "resolvedType": "COLOR",
+      "description": "[primitive 직결 허용 · semantic에 critical subtle의 hover·pressed 단계 없음 · red 200] 진료 상태 버튼 status=done",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-done-bg-hover)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:ee4b70c03db36c8c59433a08508bbb9819813e56/17053:1021",
+          "key": "ee4b70c03db36c8c59433a08508bbb9819813e56",
+          "name": "color/red/200",
+          "collection": "primitive",
+          "remote": true
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109139",
+      "key": "706fd5bc6a666d20d71e06171b6d0717a7b85428",
+      "name": "color/care-status-button/done/text/hover",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/critical · 진료 상태 버튼 status=done",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-done-text-hover)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3682",
+          "key": "f5431015437ae0882a50b1633f77b5b8a976fe3e",
+          "name": "color/fg/critical",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109140",
+      "key": "711e1f2587e73dbfd430ac64dd62382c39e0d631",
+      "name": "color/care-status-button/done/border/hover",
+      "resolvedType": "COLOR",
+      "description": "→ color/border/critical · 진료 상태 버튼 status=done",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-done-border-hover)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4547",
+          "key": "f81b196cb65313755ef889dc61a2120c44dd9894",
+          "name": "color/border/critical",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109141",
+      "key": "e75d5b1e1e6c2392ec8ebc84dddcd315b157aabd",
+      "name": "color/care-status-button/done/bg/pressed",
+      "resolvedType": "COLOR",
+      "description": "[primitive 직결 허용 · semantic에 critical subtle의 hover·pressed 단계 없음 · red 300] 진료 상태 버튼 status=done",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-done-bg-pressed)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:04f323f8e4e4753bba4f2d793a53a95b6cde7ce8/17053:1034",
+          "key": "04f323f8e4e4753bba4f2d793a53a95b6cde7ce8",
+          "name": "color/red/300",
+          "collection": "primitive",
+          "remote": true
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109142",
+      "key": "6471f51d4219058c78469baf634385e35c3a7ed1",
+      "name": "color/care-status-button/done/text/pressed",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/critical · 진료 상태 버튼 status=done",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-done-text-pressed)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3682",
+          "key": "f5431015437ae0882a50b1633f77b5b8a976fe3e",
+          "name": "color/fg/critical",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109143",
+      "key": "66ba86fc6d0b2d6b0c91d1cd10524972cf1fb4b4",
+      "name": "color/care-status-button/done/border/pressed",
+      "resolvedType": "COLOR",
+      "description": "→ color/border/critical · 진료 상태 버튼 status=done",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-done-border-pressed)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14189:4547",
+          "key": "f81b196cb65313755ef889dc61a2120c44dd9894",
+          "name": "color/border/critical",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109144",
+      "key": "45d31da26def1791d61bb660192cd41359cdb436",
+      "name": "color/care-status-button/done/bg/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/bg/disabled · 진료 상태 버튼 status=done",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-done-bg-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3658",
+          "key": "48eb8ebe8fdac282df475c3b5e91047cf6d5c645",
+          "name": "color/bg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109145",
+      "key": "696f31f5cc715a249b6d452543232db004439bc3",
+      "name": "color/care-status-button/done/text/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/fg/disabled · 진료 상태 버튼 status=done",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-done-text-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3683",
+          "key": "babdce8d18197be701a8d391f9da92debe3fd465",
+          "name": "color/fg/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22172:109146",
+      "key": "6ff99543fa548ddd2bbbd454ac65bc68106c93bc",
+      "name": "color/care-status-button/done/border/disabled",
+      "resolvedType": "COLOR",
+      "description": "→ color/border/disabled · 진료 상태 버튼 status=done",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-care-status-button-done-border-disabled)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3675",
+          "key": "090c69de5ded3fe9745df55cca6ad202077c3da7",
+          "name": "color/border/disabled",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:37983",
+      "key": "caf8564fa49ebd3360a81f6624fcf8f6b107e4cf",
+      "name": "number/switch/md/track/width",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xl (= 40) · 스위치 md 트랙 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-switch-md-track-width)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3715",
+          "key": "d64a1698ad59cdea96691ef8b91d9e3f389dbc00",
+          "name": "number/size/xl",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:37984",
+      "key": "6924c8b524adb5553c72cb84ed81e40d2d8f184c",
+      "name": "number/switch/lg/track/width",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/3xl (= 52) · 스위치 lg 트랙 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-switch-lg-track-width)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19437:59408",
+          "key": "d4ffc9b3003fd89c3e5c387bc1989dafd5bd52d6",
+          "name": "number/size/3xl",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:37985",
+      "key": "35ace27f5da6007a823ec3987fa6c330e939472f",
+      "name": "number/time-button/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 시간 버튼 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-time-button-width)"
+      },
+      "valuesByMode": {
+        "light": 56
+      }
+    },
+    {
+      "id": "VariableID:22194:37986",
+      "key": "1c46ceb8e88ec3ce70be374821f61b667e4a8294",
+      "name": "number/time-button/height",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xl (= 40) · 시간 버튼 높이 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-time-button-height)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3715",
+          "key": "d64a1698ad59cdea96691ef8b91d9e3f389dbc00",
+          "name": "number/size/xl",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:37987",
+      "key": "f9678b09c3c337c8a89da603ffa5dde4699a5565",
+      "name": "number/patient-search/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 환자 검색 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-patient-search-width)"
+      },
+      "valuesByMode": {
+        "light": 340
+      }
+    },
+    {
+      "id": "VariableID:22194:38319",
+      "key": "1d2f305d263b2a331f68fb14a8cb08793e9197c8",
+      "name": "number/dialog/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 다이얼로그 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-dialog-width)"
+      },
+      "valuesByMode": {
+        "light": 460
+      }
+    },
+    {
+      "id": "VariableID:22194:38912",
+      "key": "341848aa544d7bf772a972baef09fe2ebdec4737",
+      "name": "number/badge/xs/size",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 배지 xs 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-badge-xs-size)"
+      },
+      "valuesByMode": {
+        "light": 14
+      }
+    },
+    {
+      "id": "VariableID:22194:38913",
+      "key": "f7867507d60fafba97dd703b55d88e2d32e854db",
+      "name": "number/badge/sm/size",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 배지 sm 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-badge-sm-size)"
+      },
+      "valuesByMode": {
+        "light": 18
+      }
+    },
+    {
+      "id": "VariableID:22194:38914",
+      "key": "33dbf39d88864a31dd2e5b93f9fa34c4f463ec89",
+      "name": "number/badge/md/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xs (= 24) · 배지 md 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-badge-md-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3712",
+          "key": "56dc6df0db577c72f3923de52ff1c07523b0e93a",
+          "name": "number/size/xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:38915",
+      "key": "2046a24adb4bf36ed77aa053f6bf0a0648df24ce",
+      "name": "number/badge/xs/dot/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/spacing/x2 (= 4) · 배지 xs 점 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-badge-xs-dot-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:38916",
+      "key": "fb567c94599ae08fa8d1a747026e088ac4ee79e6",
+      "name": "number/badge/sm/dot/size",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 배지 sm 점 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-badge-sm-dot-size)"
+      },
+      "valuesByMode": {
+        "light": 6
+      }
+    },
+    {
+      "id": "VariableID:22194:38917",
+      "key": "97a7b16a9f2d514633055a326af4c9b2f934d14b",
+      "name": "number/badge/md/dot/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/4xs (= 8) · 배지 md 점 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-badge-md-dot-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19530:682",
+          "key": "89df7b0f6a598f11f2e0e928009928e092a44256",
+          "name": "number/size/4xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47043",
+      "key": "a18917fe22c1f969b93c0eaa325ff0bf403dcfc7",
+      "name": "number/floating-button/xs/height",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xs (= 24) · 플로팅 버튼 xs height · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-xs-height)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3712",
+          "key": "56dc6df0db577c72f3923de52ff1c07523b0e93a",
+          "name": "number/size/xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47044",
+      "key": "54e1e824894727f11afe9993b231dd01f7dbd140",
+      "name": "number/floating-button/xs/padding-x",
+      "resolvedType": "FLOAT",
+      "description": "→ number/spacing/x4 (= 8) · 플로팅 버튼 xs padding-x · 2026-12-09",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-xs-padding-x)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3725",
+          "key": "2db9ef0d0662dba39a24eed21ee06a03d4bbaba0",
+          "name": "number/spacing/x4",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47045",
+      "key": "0577429f2b4dee0860d525150ea05486b97acb98",
+      "name": "number/floating-button/xs/gap",
+      "resolvedType": "FLOAT",
+      "description": "→ number/spacing/x2 (= 4) · 플로팅 버튼 xs gap · 2026-12-09",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-xs-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47046",
+      "key": "d44e12b862a36771ee16501dbed015c8323c2b95",
+      "name": "number/floating-button/xs/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm (= 4) · 플로팅 버튼 xs radius · 2026-12-09",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-xs-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47047",
+      "key": "d282c26cff1c4d2d8e110431ad95341570c52310",
+      "name": "number/floating-button/sm/height",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/sm (= 28) · 플로팅 버튼 sm height · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-sm-height)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3713",
+          "key": "bff0c3493c03b8fe69e8222e28b0f50c72230b43",
+          "name": "number/size/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47048",
+      "key": "879bf034a9aa16b2907446484c81e532ba0323c6",
+      "name": "number/floating-button/sm/padding-x",
+      "resolvedType": "FLOAT",
+      "description": "→ number/spacing/x4 (= 8) · 플로팅 버튼 sm padding-x · 2026-12-09",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-sm-padding-x)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3725",
+          "key": "2db9ef0d0662dba39a24eed21ee06a03d4bbaba0",
+          "name": "number/spacing/x4",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47049",
+      "key": "2fc1df2bc509d103258436103f9a7a522215f1f2",
+      "name": "number/floating-button/sm/gap",
+      "resolvedType": "FLOAT",
+      "description": "→ number/spacing/x2 (= 4) · 플로팅 버튼 sm gap · 2026-12-09",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-sm-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47050",
+      "key": "e549c369536d049f8cd06207481c6ca3d92e22e6",
+      "name": "number/floating-button/sm/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm (= 4) · 플로팅 버튼 sm radius · 2026-12-09",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-sm-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47051",
+      "key": "e05f3e4387adf40fb993c3369803eb815b9ede70",
+      "name": "number/floating-button/md/height",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/md (= 32) · 플로팅 버튼 md height · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-md-height)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3714",
+          "key": "841eec8642086a59c410a90e4b7e8710c63eb974",
+          "name": "number/size/md",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47052",
+      "key": "ef284715551da9fd9efc21cfd183ee649e9d2723",
+      "name": "number/floating-button/md/padding-x",
+      "resolvedType": "FLOAT",
+      "description": "→ number/spacing/x4 (= 8) · 플로팅 버튼 md padding-x · 2026-12-09",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-md-padding-x)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3725",
+          "key": "2db9ef0d0662dba39a24eed21ee06a03d4bbaba0",
+          "name": "number/spacing/x4",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47053",
+      "key": "fe183091ab816fb8e163b27046b03c1714226404",
+      "name": "number/floating-button/md/gap",
+      "resolvedType": "FLOAT",
+      "description": "→ number/spacing/x2 (= 4) · 플로팅 버튼 md gap · 2026-12-09",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-md-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47054",
+      "key": "2ff8b77568b73d6abd6047937b2520471eb73d5e",
+      "name": "number/floating-button/md/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/sm (= 4) · 플로팅 버튼 md radius · 2026-12-09",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-md-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3705",
+          "key": "83f31441afaeef0339a70860cb4fbead291ca692",
+          "name": "number/radius/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47055",
+      "key": "c0e87e662831d69f744a9860d73dab8d54af4666",
+      "name": "number/floating-button/xl/height",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xl (= 40) · 플로팅 버튼 xl height · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-xl-height)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3715",
+          "key": "d64a1698ad59cdea96691ef8b91d9e3f389dbc00",
+          "name": "number/size/xl",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47056",
+      "key": "a04443f8bc5edeb261af8b4e23a3997bf262c105",
+      "name": "number/floating-button/xl/padding-x",
+      "resolvedType": "FLOAT",
+      "description": "→ number/spacing/x6 (= 12) · 플로팅 버튼 xl padding-x · 2026-12-09",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-xl-padding-x)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3726",
+          "key": "6ee24874c832c378e50d5be8701f38fb5d3a5568",
+          "name": "number/spacing/x6",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47057",
+      "key": "12e20013380c6c0157829a92f9ac5c36b940f0ef",
+      "name": "number/floating-button/xl/gap",
+      "resolvedType": "FLOAT",
+      "description": "→ number/spacing/x2 (= 4) · 플로팅 버튼 xl gap · 2026-12-09",
+      "scopes": [
+        "GAP"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-xl-gap)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3723",
+          "key": "fd544ffc92fe2579049e5e5528ae4e06566ddee6",
+          "name": "number/spacing/x2",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47058",
+      "key": "4575dae64ef643cc68f3ca4661f005cb63ef4581",
+      "name": "number/floating-button/xl/radius",
+      "resolvedType": "FLOAT",
+      "description": "→ number/radius/md (= 6) · 플로팅 버튼 xl radius · 2026-12-09",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-button-xl-radius)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3706",
+          "key": "c6995eb15d3aa2f4b6c8b6dca32ac8411e6d6eef",
+          "name": "number/radius/md",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47139",
+      "key": "dbc57d6cc8c809736ae60d357033d3521d389547",
+      "name": "number/floating-nav/xs/width",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xs (= 24) · 플로팅 내비 xs 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-nav-xs-width)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3712",
+          "key": "56dc6df0db577c72f3923de52ff1c07523b0e93a",
+          "name": "number/size/xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47140",
+      "key": "98b6ddf42879bca887041ace58afed29ed3fd136",
+      "name": "number/floating-nav/sm/width",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/sm (= 28) · 플로팅 내비 sm 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-nav-sm-width)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3713",
+          "key": "bff0c3493c03b8fe69e8222e28b0f50c72230b43",
+          "name": "number/size/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47141",
+      "key": "f630781acfb0a6d3f0e3546ea57be90b8c2a4f39",
+      "name": "number/floating-nav/md/width",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/md (= 32) · 플로팅 내비 md 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-nav-md-width)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3714",
+          "key": "841eec8642086a59c410a90e4b7e8710c63eb974",
+          "name": "number/size/md",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47142",
+      "key": "7c0af4381e073cd5964e2ef4230ab1c1e2b20031",
+      "name": "number/floating-nav/xl/width",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xl (= 40) · 플로팅 내비 xl 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-floating-nav-xl-width)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3715",
+          "key": "d64a1698ad59cdea96691ef8b91d9e3f389dbc00",
+          "name": "number/size/xl",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47521",
+      "key": "e2ac28bb3291027442a2e078f9f8e9533c5981c3",
+      "name": "number/colorpicker/field/selector/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/3xs (= 16) · 색상 필드 선택점 바깥 지름 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-colorpicker-field-selector-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19414:2",
+          "key": "dd137e45d8682fc63632d70b66173f1cb3c4ed69",
+          "name": "number/size/3xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47522",
+      "key": "d21be096926b24691f56791b848afcb00670cf03",
+      "name": "number/colorpicker/field/selector/inner/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/spacing/x6 (= 12) · 색상 필드 선택점 안쪽 지름 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-colorpicker-field-selector-inner-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3726",
+          "key": "6ee24874c832c378e50d5be8701f38fb5d3a5568",
+          "name": "number/spacing/x6",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:47553",
+      "key": "22ddd2941693cd9f4dce59d6873259c872f85a0a",
+      "name": "number/document-thumbnail/image/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 서류 이미지 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-document-thumbnail-image-width)"
+      },
+      "valuesByMode": {
+        "light": 110
+      }
+    },
+    {
+      "id": "VariableID:22194:47554",
+      "key": "fc4a68c06e1e6bf7e4d26affe88f1a6ac718c700",
+      "name": "number/document-thumbnail/image/height",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 서류 이미지 높이 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-document-thumbnail-image-height)"
+      },
+      "valuesByMode": {
+        "light": 130
+      }
+    },
+    {
+      "id": "VariableID:22194:47555",
+      "key": "6a4ff703c7d1da0de795580bc90660dd1ac9252d",
+      "name": "number/document-thumbnail/count-badge/size",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 이미지 개수 배지 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-document-thumbnail-count-badge-size)"
+      },
+      "valuesByMode": {
+        "light": 22
+      }
+    },
+    {
+      "id": "VariableID:22194:47565",
+      "key": "ebde4045efb7f383e36cbe6ca0a87c0a39b701c7",
+      "name": "number/graphic-chart/tooth/height",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/md (= 32) · 그래픽 차트 치아 높이 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-graphic-chart-tooth-height)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3714",
+          "key": "841eec8642086a59c410a90e4b7e8710c63eb974",
+          "name": "number/size/md",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:48419",
+      "key": "0b4dad114369f0c766fb76661e21b319780e77e9",
+      "name": "number/date-picker/weekday/height",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xs (= 24) · 요일 행 높이 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-date-picker-weekday-height)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3712",
+          "key": "56dc6df0db577c72f3923de52ff1c07523b0e93a",
+          "name": "number/size/xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:48420",
+      "key": "00f44a79fdce55836566179a755325586ebdf5e6",
+      "name": "number/date-picker/cell/md/state-layer/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/sm (= 28) · 날짜 칸 md 상태 레이어 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-date-picker-cell-md-state-layer-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3713",
+          "key": "bff0c3493c03b8fe69e8222e28b0f50c72230b43",
+          "name": "number/size/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:48421",
+      "key": "7a2184d2b8a700d5ef513408c0aab2673277cdfb",
+      "name": "number/date-picker/cell/sm/state-layer/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/xs (= 24) · 날짜 칸 sm 상태 레이어 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-date-picker-cell-sm-state-layer-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3712",
+          "key": "56dc6df0db577c72f3923de52ff1c07523b0e93a",
+          "name": "number/size/xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:48422",
+      "key": "44c9385eb25595161b99785b7d7f05eb0813b283",
+      "name": "number/date-picker/unit-cell/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 월·년 선택 칸 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-date-picker-unit-cell-width)"
+      },
+      "valuesByMode": {
+        "light": 50
+      }
+    },
+    {
+      "id": "VariableID:22194:48423",
+      "key": "5a03dd0c6fb187faf7eab1e9e8ef4974b08a8bfc",
+      "name": "number/date-picker/field/input/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 날짜 필드 입력 모드 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-date-picker-field-input-width)"
+      },
+      "valuesByMode": {
+        "light": 160
+      }
+    },
+    {
+      "id": "VariableID:22194:48424",
+      "key": "6e8160c744f4dfa94a14546993cd352f875c18a8",
+      "name": "number/date-picker/field/display/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 날짜 필드 표시 모드 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-date-picker-field-display-width)"
+      },
+      "valuesByMode": {
+        "light": 112
+      }
+    },
+    {
+      "id": "VariableID:22194:49827",
+      "key": "92daa569d64de6fc69681f6c72016135246c395f",
+      "name": "number/periodontal-chart/tooth/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 치주 차트 치아 칸 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-periodontal-chart-tooth-width)"
+      },
+      "valuesByMode": {
+        "light": 52
+      }
+    },
+    {
+      "id": "VariableID:22194:49828",
+      "key": "bc6e9044943766e78b23df83d54a10ab5bdb4e47",
+      "name": "number/periodontal-chart/tooth/height",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 치주 차트 치아 칸 높이 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-periodontal-chart-tooth-height)"
+      },
+      "valuesByMode": {
+        "light": 64
+      }
+    },
+    {
+      "id": "VariableID:22194:49829",
+      "key": "35f9d7855177e06c3a64e620708f4550a57744df",
+      "name": "number/periodontal-chart/tooth/header/height",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 치주 차트 치아 번호 줄 높이 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-periodontal-chart-tooth-header-height)"
+      },
+      "valuesByMode": {
+        "light": 14
+      }
+    },
+    {
+      "id": "VariableID:22194:49830",
+      "key": "fd666ccf49f0e7d4a5c31518542422d017bb08a5",
+      "name": "number/periodontal-chart/tooth/pocket-depth/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xl (= 48) · 치주 포켓 깊이 영역 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-periodontal-chart-tooth-pocket-depth-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19437:53239",
+          "key": "d2ccf5af848e7044c1baa123b3ab563b66d313b6",
+          "name": "number/size/2xl",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:49831",
+      "key": "3b274b20ac6965ebceb2efe44f71cfd29df67243",
+      "name": "number/periodontal-chart/tooth/pocket-depth/center/size",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 치주 포켓 깊이 중앙점 지름 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-periodontal-chart-tooth-pocket-depth-center-size)"
+      },
+      "valuesByMode": {
+        "light": 10
+      }
+    },
+    {
+      "id": "VariableID:22194:49832",
+      "key": "42276e07978517d719781799066c65b6f3e55b06",
+      "name": "number/periodontal-chart/site/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xl (= 48) · 치주 측정 부위(사이트) 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-periodontal-chart-site-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19437:53239",
+          "key": "d2ccf5af848e7044c1baa123b3ab563b66d313b6",
+          "name": "number/size/2xl",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:49872",
+      "key": "1548e3bc273656d4d6ec24690fbaff3dfc844066",
+      "name": "number/gnb/expanded/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] GNB 펼침 상태 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-gnb-expanded-width)"
+      },
+      "valuesByMode": {
+        "light": 120
+      }
+    },
+    {
+      "id": "VariableID:22194:49937",
+      "key": "a0befd6899f55932e08e36417651946a1a83a519",
+      "name": "number/timeline/month/gauge/height",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/sm (= 28) · 타임라인 월 눈금 영역 높이 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-timeline-month-gauge-height)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3713",
+          "key": "bff0c3493c03b8fe69e8222e28b0f50c72230b43",
+          "name": "number/size/sm",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:49938",
+      "key": "b9920bf7c0b28ffd93a0b0cda1a1097bf1a870bd",
+      "name": "number/timeline/day/dot-area/height",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xs (= 20) · 타임라인 일 점 영역 높이 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-timeline-day-dot-area-height)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14427:446",
+          "key": "3075a79083137583928d038fc73fea5beee514c7",
+          "name": "number/size/2xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:50588",
+      "key": "b8508ddb735dab792cbeadfeb7368331176c1799",
+      "name": "number/reservation-time/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 예약 시간 라벨 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-reservation-time-width)"
+      },
+      "valuesByMode": {
+        "light": 60
+      }
+    },
+    {
+      "id": "VariableID:22194:50589",
+      "key": "ca0d940ce0a712acd659365203b96de0a15b8001",
+      "name": "number/reservation-time/height",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 예약 시간 라벨 높이 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-reservation-time-height)"
+      },
+      "valuesByMode": {
+        "light": 80
+      }
+    },
+    {
+      "id": "VariableID:22194:50590",
+      "key": "732bccf0c7b73e6dbe3067a2e8804c3466c85edd",
+      "name": "number/reservation-cell/height",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 예약 슬롯 칸 높이 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-reservation-cell-height)"
+      },
+      "valuesByMode": {
+        "light": 80
+      }
+    },
+    {
+      "id": "VariableID:22194:56865",
+      "key": "271336dd6730122d2cbce724a4e63ffb356860fc",
+      "name": "number/segmented-control/divider/height",
+      "resolvedType": "FLOAT",
+      "description": "→ number/spacing/x6 (= 12) · 구분선 세로 길이 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-segmented-control-divider-height)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3726",
+          "key": "6ee24874c832c378e50d5be8701f38fb5d3a5568",
+          "name": "number/spacing/x6",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:57180",
+      "key": "e66e6a18e990a9525fa9a7f0c406ef9bf3dc8fbe",
+      "name": "number/value-stepper/xs/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 값 스테퍼 xs 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-value-stepper-xs-width)"
+      },
+      "valuesByMode": {
+        "light": 160
+      }
+    },
+    {
+      "id": "VariableID:22194:57181",
+      "key": "7b58c1885a57ca63dc57f48fbd05cc9256e9f0d0",
+      "name": "number/value-stepper/sm/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 값 스테퍼 sm 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-value-stepper-sm-width)"
+      },
+      "valuesByMode": {
+        "light": 160
+      }
+    },
+    {
+      "id": "VariableID:22194:57182",
+      "key": "d5b30dd64726aa5241558e7c457c57f18d2112c8",
+      "name": "number/value-stepper/md/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 값 스테퍼 md 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-value-stepper-md-width)"
+      },
+      "valuesByMode": {
+        "light": 160
+      }
+    },
+    {
+      "id": "VariableID:22194:57183",
+      "key": "1d7ddec10bce297dcf8de2f5a3300e9460f32562",
+      "name": "number/value-stepper/xl/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 값 스테퍼 xl 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-value-stepper-xl-width)"
+      },
+      "valuesByMode": {
+        "light": 182
+      }
+    },
+    {
+      "id": "VariableID:22194:57184",
+      "key": "c42138b54bc39086ac1b8bd8768ed0773f023024",
+      "name": "number/quantity-stepper/xs/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 수량 스테퍼 xs 폭(값 칸은 남는 폭) · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-quantity-stepper-xs-width)"
+      },
+      "valuesByMode": {
+        "light": 172
+      }
+    },
+    {
+      "id": "VariableID:22194:57185",
+      "key": "74b3a59ad30318e392efc43df7f3a2d6b206229b",
+      "name": "number/quantity-stepper/sm/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 수량 스테퍼 sm 폭(값 칸은 남는 폭) · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-quantity-stepper-sm-width)"
+      },
+      "valuesByMode": {
+        "light": 180
+      }
+    },
+    {
+      "id": "VariableID:22194:57186",
+      "key": "5d210f11fe9dea23813f7e9c6ffa4dde1ad724ab",
+      "name": "number/quantity-stepper/md/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 수량 스테퍼 md 폭(값 칸은 남는 폭) · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-quantity-stepper-md-width)"
+      },
+      "valuesByMode": {
+        "light": 188
+      }
+    },
+    {
+      "id": "VariableID:22194:57187",
+      "key": "c4bd088fa79fb24129577137bfc971d3b7def2b6",
+      "name": "number/quantity-stepper/xl/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 수량 스테퍼 xl 폭(값 칸은 남는 폭) · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-quantity-stepper-xl-width)"
+      },
+      "valuesByMode": {
+        "light": 218
+      }
+    },
+    {
+      "id": "VariableID:22194:59284",
+      "key": "ec109284167b117cd366190264eafa272a0073c4",
+      "name": "number/tag/close-button/icon/size",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/3xs (= 16) · 태그 닫기 버튼 아이콘 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-tag-close-button-icon-size)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19414:2",
+          "key": "dd137e45d8682fc63632d70b66173f1cb3c4ed69",
+          "name": "number/size/3xs",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22194:60521",
+      "key": "37e2270b0571f7f18c484b9e6fcaba7a8313b15c",
+      "name": "number/textarea/resize-handle/size",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 텍스트 영역 크기 조절 손잡이 크기 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-textarea-resize-handle-size)"
+      },
+      "valuesByMode": {
+        "light": 10
+      }
+    },
+    {
+      "id": "VariableID:22194:7007",
+      "key": "74c9f3b3d654689e6fa4c3aff9d7177cff7fef0f",
+      "name": "number/button/min-width",
+      "resolvedType": "FLOAT",
+      "description": "→ number/size/2xl (= 48) · 버튼 최소 폭 · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-button-min-width)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:19437:53239",
+          "key": "d2ccf5af848e7044c1baa123b3ab563b66d313b6",
+          "name": "number/size/2xl",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22199:10",
+      "key": "11ecd6864760c0132d52756135cf5271aaddc971",
+      "name": "color/reservation-cell/card/no-show/text",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-reservation-cell-card-no-show-text)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3682",
+          "key": "f5431015437ae0882a50b1633f77b5b8a976fe3e",
+          "name": "color/fg/critical",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22199:11",
+      "key": "296c9f76bd8581277ba646538b541cbb55e71bb4",
+      "name": "color/reservation-cell/card/changed/text",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-reservation-cell-card-changed-text)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14481:296",
+          "key": "d8add16fe2982c50abd219c13763f260ad1d9982",
+          "name": "color/fg/neutral-faint",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22199:12",
+      "key": "0885eb20a1b8c8b62947d36eab45707a133c985c",
+      "name": "color/reservation-cell/card/changed/bg",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-reservation-cell-card-changed-bg)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3667",
+          "key": "7b17b1c79b6cc68d89ce0029abfa3bdbd80a505a",
+          "name": "color/bg/neutral/subtle/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22199:13",
+      "key": "f996772223f7c4cb9d684b5571fb28314c899bfb",
+      "name": "color/reservation-cell/card/cancelled/text",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-reservation-cell-card-cancelled-text)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14481:296",
+          "key": "d8add16fe2982c50abd219c13763f260ad1d9982",
+          "name": "color/fg/neutral-faint",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22199:14",
+      "key": "baa3e78b6adddfaa14bcbed6e1824e2c219d763e",
+      "name": "color/reservation-cell/card/cancelled/bg",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-reservation-cell-card-cancelled-bg)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3667",
+          "key": "7b17b1c79b6cc68d89ce0029abfa3bdbd80a505a",
+          "name": "color/bg/neutral/subtle/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22199:15",
+      "key": "0e66605a85b1ae85fd535222813e1238c2243bf4",
+      "name": "color/reservation-cell/card/status-mark/border",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-reservation-cell-card-status-mark-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3678",
+          "key": "5ae4af46291d6a1057c91b5b2209299599d2707d",
+          "name": "color/border/neutral-strong",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22199:16",
+      "key": "f05a1ddf211ba983d23f166aa225c5e35c883042",
+      "name": "number/reservation-cell/card/status-mark/border",
+      "resolvedType": "FLOAT",
+      "description": "",
+      "scopes": [
+        "STROKE_FLOAT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-reservation-cell-card-status-mark-border)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14152:3691",
+          "key": "e335b77bdfb016dcd94be370dedec27315924c93",
+          "name": "number/border/default",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22199:9",
+      "key": "6ca1cfedff528681ba9d81d3a7cab207f7d35ec8",
+      "name": "color/reservation-cell/card/fulfilled/text",
+      "resolvedType": "COLOR",
+      "description": "",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--color-reservation-cell-card-fulfilled-text)"
+      },
+      "valuesByMode": {
+        "light": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:14481:296",
+          "key": "d8add16fe2982c50abd219c13763f260ad1d9982",
+          "name": "color/fg/neutral-faint",
+          "collection": "semantic"
+        }
+      }
+    },
+    {
+      "id": "VariableID:22201:109454",
+      "key": "e28783fd2be150a4cdccb4da6f1a3314143a56c2",
+      "name": "number/timeline/month/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 타임라인 월 칸 폭(37.62를 짝수 정수로 정리) · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-timeline-month-width)"
+      },
+      "valuesByMode": {
+        "light": 38
+      }
+    },
+    {
+      "id": "VariableID:22201:109455",
+      "key": "83b8c2aa1c4815dd45eabad4e63c683dc1009860",
+      "name": "number/timeline/day/width",
+      "resolvedType": "FLOAT",
+      "description": "[primitive 직결 허용 · 스케일 밖 치수] 타임라인 일 칸 폭(22.4를 짝수 정수로 정리) · 2026-12-09",
+      "scopes": [
+        "WIDTH_HEIGHT"
+      ],
+      "hiddenFromPublishing": false,
+      "codeSyntax": {
+        "WEB": "var(--number-timeline-day-width)"
+      },
+      "valuesByMode": {
+        "light": 22
       }
     }
   ]
