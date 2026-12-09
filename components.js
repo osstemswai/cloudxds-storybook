@@ -263,7 +263,7 @@ function enhanceDialog(el, { onChange } = {}) {
   el.querySelectorAll('.dialog__actions .btn').forEach(btn => btn.addEventListener('click', () => {
     if (onChange) onChange({ value: 'action', label: btn.textContent.trim() });
   }));
-  buttons()[0]?.focus({ preventScroll: true });
+  (el.querySelector('[autofocus]:not(:disabled)') || buttons()[0])?.focus({ preventScroll: true });
 }
   B["Dialog"] = { enhance: enhanceDialog, selector: ".dialog", events: ["change"] };
   })();
@@ -494,7 +494,7 @@ function enhanceModal(el, { onChange } = {}) {
   el.querySelectorAll('.modal__actions .btn').forEach(btn => btn.addEventListener('click', () => {
     if (onChange) onChange({ value: 'action', label: btn.textContent.trim() });
   }));
-  focusables()[0]?.focus({ preventScroll: true });
+  (el.querySelector('[autofocus]:not(:disabled)') || focusables()[0])?.focus({ preventScroll: true });
 }
   B["Modal"] = { enhance: enhanceModal, selector: ".modal", events: ["change"] };
   })();
@@ -504,8 +504,8 @@ function enhanceModal(el, { onChange } = {}) {
 /**
  * Notification 동작. 닫기·버튼 줄 클릭과 진행 막대 시간에 맞춰 카드를 숨기고 신호(onChange)를 냅니다.
  * duration(ms)을 넘기면 진행 막대(--ntf-progress)를 1에서 0으로 줄인 뒤 닫습니다.
- * 저절로 닫히는 시간은 정하지 않아 기본값이 없습니다.
- *   enhanceNotification(document.querySelector('.ntf'), { duration: 노출 시간, onChange: o => console.log(o.value) });
+ * 저절로 닫히는 시간은 5초입니다(2026-12-09 결정). 스토리북 진열이 닫히지 않도록 기본값은 두지 않습니다.
+ *   enhanceNotification(document.querySelector('.ntf'), { duration: 5000, onChange: o => console.log(o.value) });
  */
 function enhanceNotification(el, { duration, onChange } = {}) {
   if (el.dataset.enhanced) return;
@@ -1053,8 +1053,8 @@ function enhanceTag(el, { onChange } = {}) {
   (function () {
 /**
  * Toast 동작. 이미 그려진 .toast를 duration(ms)이 지나면 숨깁니다.
- * 노출 시간은 정하지 않아 기본값이 없습니다. duration을 넘기지 않으면 숨기지 않습니다.
- *   enhanceToast(document.querySelector('.toast'), { duration: 노출 시간, onChange: o => console.log(o.label) });
+ * 노출 시간은 5초입니다(2026-12-09 결정). 스토리북 진열이 사라지지 않도록 기본값은 두지 않습니다. duration을 넘기지 않으면 숨기지 않습니다.
+ *   enhanceToast(document.querySelector('.toast'), { duration: 5000, onChange: o => console.log(o.label) });
  */
 function enhanceToast(el, { duration, onChange } = {}) {
   if (el.dataset.enhanced) return;
@@ -1096,8 +1096,8 @@ function enhanceTooltip(wrap, { onChange } = {}) {
   (function () {
 /**
  * ToothChart 동작 — 치아(.tch__item) 클릭마다 aria-pressed를 토글합니다.
- * 배타적이지 않은 다중 토글입니다. 한 화면에서 하나만 고르게 하려면
- * onChange에서 다른 치아의 aria-pressed를 화면 코드가 직접 false로 내립니다.
+ * 기본은 하나만 고릅니다. 새로 고르면 다른 치아의 aria-pressed를 false로 내립니다.
+ * 묶음(.tch)에 data-multiple이 있으면 여러 치아를 함께 고르는 다중 토글입니다.
  *   enhanceToothChart(document.querySelector('.tch'), {
  *     onChange: o => console.log(o.quadrant, o.tooth, o.selected)
  *   });
@@ -1109,6 +1109,9 @@ function enhanceToothChart(root, { onChange } = {}) {
     const item = e.target.closest('.tch__item');
     if (!item || !root.contains(item)) return;
     const next = item.getAttribute('aria-pressed') !== 'true';
+    if (next && !('multiple' in root.dataset)) {
+      root.querySelectorAll('.tch__item[aria-pressed="true"]').forEach(o => o.setAttribute('aria-pressed', 'false'));
+    }
     item.setAttribute('aria-pressed', String(next));
     const tooth = item.querySelector('.tch__num')?.textContent;
     const quadrant = item.closest('[data-quadrant]')?.dataset.quadrant;
